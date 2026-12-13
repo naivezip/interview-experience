@@ -3,8 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>面经深度学习台</title>
+  <title>面经深度学习台 · pstack teach</title>
   <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./styles-teach.css">
 </head>
 <body>
   <div class="app-shell">
@@ -16,7 +17,7 @@
           <div class="brand-mark" aria-hidden="true">TL</div>
           <div class="brand-copy">
             <h1 class="brand-title">面经深度学习台</h1>
-            <p class="brand-subtitle">61 场真实面经 · 题目 / 具体回答 / 相关知识</p>
+            <p class="brand-subtitle">61 场真实面经 · 分层精讲与延伸资料</p>
           </div>
           <button id="sidebar-close-btn" class="icon-btn mobile-only" type="button" aria-label="关闭侧边栏">
             <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
@@ -58,6 +59,11 @@
               <input id="search-input" class="search-input" type="search" placeholder="搜索题目、具体回答、知识点、公司或复盘..." autocomplete="off" aria-label="搜索题目、具体回答、知识点、公司或复盘">
               <kbd class="search-kbd" aria-hidden="true">/</kbd>
             </div>
+
+            <button id="btn-toggle-filters" class="btn btn-subtle btn-sm filter-toggle-btn" type="button" aria-expanded="true" aria-controls="filter-bar">
+              筛选
+              <span id="active-filter-badge" class="filter-count-badge" hidden>0</span>
+            </button>
 
             <button id="theme-toggle-btn" class="btn btn-subtle btn-sm theme-btn" type="button" aria-label="切换主题"></button>
           </div>
@@ -117,6 +123,7 @@
   <div id="toast-container" class="toast-container" aria-live="polite" aria-atomic="true"></div>
 
   <script src="./data/schema.js"></script>
+  <script src="./data/resources.js"></script>
   <script src="./data/interviews.js"></script>
   <script src="./data/topics/agent-arch.js"></script>
   <script src="./data/topics/agent-infra.js"></script>
@@ -134,5 +141,6 @@
   <script src="./data/topics/system-design.js"></script>
   <script src="./data/topics/behavioral.js"></script>
   <script src="./app.js"></script>
+  <script src="./ui-teach.js"></script>
 </body>
 </html>
