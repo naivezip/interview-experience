@@ -66,6 +66,23 @@ if (errors.length > 0) {
   process.exit(1);
 }
 
+const OVERLAY_FILES = [
+  'data/teach-overlays/loader.js',
+  'data/teach-overlays/part-1.js',
+  'data/teach-overlays/part-2.js',
+  'data/teach-overlays/part-3.js',
+  'data/teach-overlays/part-4.js',
+  'data/teach-overlays/part-5.js'
+];
+for (const rel of OVERLAY_FILES) {
+  loadScript(rel, { required: !allowPartial });
+}
+
+if (errors.length > 0) {
+  console.error('OVERLAY LOAD ERRORS:\n' + errors.join('\n'));
+  process.exit(1);
+}
+
 const { TOPICS } = schema;
 const topicIds = new Set(TOPICS.map(t => t.id));
 const interviews = Array.isArray(sandbox.STUDY_INTERVIEWS) ? sandbox.STUDY_INTERVIEWS : [];
@@ -276,9 +293,11 @@ for (const q of questions) {
     ...(kp?.followUps || []),
     ...(kp?.pitfalls || [])
   ].filter(Boolean);
-  if (proseFields.some(s => /[—]/.test(s))) {
+  if (proseFields.some(s => /[—―]/.test(s))) {
     emDashViolations++;
-    warnings.push(`${tag}: prose contains em-dash (run node scripts/unslop-topics.mjs)`);
+    const msg = `${tag}: prose contains em-dash`;
+    if (allowPartial) warnings.push(msg);
+    else errors.push(msg);
   }
 }
 
@@ -320,6 +339,12 @@ console.log(`Curated learning resources: ${totalResources} across ${TOPICS.lengt
 console.log(`Total knowledge cards: ${questions.length}`);
 console.log(`Cards with full valid answer: ${cardsWithValidAnswer}/${questions.length}` + (cardsMissingAnswer ? ` (${cardsMissingAnswer} missing answer)` : ''));
 console.log(`Cards with >= 3 learning resources: ${cardsWithResources}/${questions.length}`);
+const overlayIds = (sandbox.STUDY_TEACH_OVERLAY_IDS && typeof sandbox.STUDY_TEACH_OVERLAY_IDS.has === "function") ? sandbox.STUDY_TEACH_OVERLAY_IDS : new Set();
+if (!allowPartial && overlayIds.size !== questions.length) {
+  const missing = questions.filter(q => !overlayIds.has(q.id)).map(q => q.id);
+  errors.push(`Missing pstack teach overlays (${missing.length}): ${missing.slice(0, 15).join(', ')}`);
+}
+console.log(`Cards with pstack teach overlay: ${overlayIds.size}/${questions.length}`);
 console.log(`Cards with banned em-dashes: ${emDashViolations}`);
 console.log('Cards per topic:');
 for (const t of TOPICS) {
