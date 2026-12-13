@@ -1,0 +1,83 @@
+{
+  "seq": 12,
+  "noteId": "6b0d6a530000000009021704",
+  "category": "Agent 开发",
+  "companyHint": "阿里",
+  "isReject": true,
+  "title": "阿里agent开发实习一面凉经",
+  "author": "黄毛哥布林",
+  "likes": "235",
+  "published_at": "2026-11-30",
+  "url": "https://www.xiaohongshu.com/search_result/6b0d6a530000000009021704?xsec_token=ABLyLg1LsubXF1mS6HEAv0-IBKllYdC1C5uuXfBaBEn54=&xsec_source=",
+  "noteDir": "d:\\TalkToLearn\\xhs-interviews\\notes\\12_6b0d6a530000000009021704",
+  "noteDetail": {
+    "ok": true,
+    "data": [
+      {
+        "field": "title",
+        "value": "阿里agent开发实习一面凉经"
+      },
+      {
+        "field": "author",
+        "value": "黄毛哥布林"
+      },
+      {
+        "field": "content",
+        "value": "主要暴露的问题是自己对算法的细节记不牢，RRF 公式权重和 F1 计算方式被追问时讲不清楚。同时工程可靠性考虑不足，Redis 与向量库的数据一致性、Redis 宕机后的恢复方案都没有设计；还有就是评测也不够严谨，数据集全靠自己编造 #凉经 #面试复盘 #淘天实习 #agent开发"
+      },
+      {
+        "field": "likes",
+        "value": "235"
+      },
+      {
+        "field": "collects",
+        "value": "351"
+      },
+      {
+        "field": "comments",
+        "value": "21"
+      },
+      {
+        "field": "tags",
+        "value": "#凉经, #面试复盘, #淘天实习, #agent开发"
+      }
+    ]
+  },
+  "noteErr": null,
+  "dlResult": {
+    "ok": true,
+    "data": [
+      {
+        "index": 1,
+        "type": "image",
+        "status": "success",
+        "size": "27.6 KB"
+      },
+      {
+        "index": 2,
+        "type": "image",
+        "status": "success",
+        "size": "173.5 KB"
+      },
+      {
+        "index": 3,
+        "type": "image",
+        "status": "success",
+        "size": "154.6 KB"
+      },
+      {
+        "index": 4,
+        "type": "image",
+        "status": "success",
+        "size": "130.8 KB"
+      }
+    ]
+  },
+  "dlErr": null,
+  "imageFiles": [
+    "d:\\TalkToLearn\\xhs-interviews\\notes\\12_6b0d6a530000000009021704\\images\\6b0d6a530000000009021704\\6b0d6a530000000009021704_1.jpg",
+    "d:\\TalkToLearn\\xhs-interviews\\notes\\12_6b0d6a530000000009021704\\images\\6b0d6a530000000009021704\\6b0d6a530000000009021704_2.jpg",
+    "d:\\TalkToLearn\\xhs-interviews\\notes\\12_6b0d6a530000000009021704\\images\\6b0d6a530000000009021704\\6b0d6a530000000009021704_3.jpg",
+    "d:\\TalkToLearn\\xhs-interviews\\notes\\12_6b0d6a530000000009021704\\images\\6b0d6a530000000009021704\\6b0d6a530000000009021704_4.jpg"
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "seq": 2,
+  "noteId": "6ab61fe70000000014010118",
+  "category": "Agent Infra",
+  "companyHint": "字节跳动",
+  "isReject": false,
+  "title": "字节跳动 Agent Infra 岗｜2026-09-17 面经",
+  "author": "噜噜蹲面经",
+  "likes": "64",
+  "published_at": "2026-09-25",
+  "url": "https://www.xiaohongshu.com/search_result/6ab61fe70000000014010118?xsec_token=AB-5VmBzZla-a1syx7eQasgoJi49iJqg8Lr51TJ4HrRG4=&xsec_source=",
+  "noteDir": "d:\\TalkToLearn\\xhs-interviews\\notes\\02_6ab61fe70000000014010118",
+  "noteDetail": {
+    "ok": true,
+    "data": [
+      {
+        "field": "title",
+        "value": "字节跳动 Agent Infra 岗｜2026-09-17 面经"
+      },
+      {
+        "field": "author",
+        "value": "噜噜蹲面经"
+      },
+      {
+        "field": "content",
+        "value": "这是一份字节跳动 AI Agent 研发工程师（AI 算力基础设施）的单场个人面试记录，共 22 道可见原题 【原题】 1～3. Agent Loop 是什么、由哪些模块组成？Harness 最重要解决什么？ 4～7. 了解哪些 Agent 框架？LangChain 与 LangGraph 的关系？LangChain Agent 有哪些模块？Memory 怎样分类？ 8～10. MCP 了解多少、解决什么问题？是否了解 Skill？ 11～12. E2B 是什么？是否用过 E2B SDK 或类似 Sandbox？ 13～14. 平时主要用 Go 吗？是否用过 MySQL、Redis？ 15～19. MySQL 四种隔离级别？索引怎样分类？主键外用过哪些索引？唯一索引能否插入多个 NULL？哪些场景索引可能失效？ 20. 联合索引哪些场景可能失效？ 21～22. 手撕 LRU Cache，并说明思路。 【准备重点】 Agent Loop 要讲状态、决策、工具、观察和停止条件；Harness 要落到权限、沙箱、追踪、预算与恢复。MCP 是客户端与服务端交互协议，Skill 是可复用工作流，不能混为一谈。MySQL 题不要只背结论，要结合版本、执行计划和真实项目。LRU 常用哈希表配合双向链表实现平均 O(1) 的查询、更新与淘汰。 来源：牛客网用户自述，发布及面试日期为 2026-09-17 如果你也在准备 AI / Agent / 产品 / 研发岗，可以先收藏，面试前按这份清单逐题过一遍。想看哪个岗位的近期面经，评论区告诉我。 #面经 #Agent开发 #后端开发 #MySQL #秋招"
+      },
+      {
+        "field": "likes",
+        "value": "64"
+      },
+      {
+        "field": "collects",
+        "value": "97"
+      },
+      {
+        "field": "comments",
+        "value": "0"
+      },
+      {
+        "field": "tags",
+        "value": "#面经, #Agent开发, #后端开发, #MySQL, #秋招"
+      }
+    ]
+  },
+  "noteErr": null,
+  "dlResult": {
+    "ok": true,
+    "data": [
+      {
+        "index": 1,
+        "type": "image",
+        "status": "success",
+        "size": "47.7 KB"
+      },
+      {
+        "index": 2,
+        "type": "image",
+        "status": "success",
+        "size": "38.9 KB"
+      },
+      {
+        "index": 3,
+        "type": "image",
+        "status": "success",
+        "size": "47.3 KB"
+      },
+      {
+        "index": 4,
+        "type": "image",
+        "status": "success",
+        "size": "32.2 KB"
+      },
+      {
+        "index": 5,
+        "type": "image",
+        "status": "success",
+        "size": "44.8 KB"
+      },
+      {
+        "index": 6,
+        "type": "image",
+        "status": "success",
+        "size": "55.4 KB"
+      },
+      {
+        "index": 7,
+        "type": "image",
+        "status": "success",
+        "size": "37.0 KB"
+      },
+      {
+        "index": 8,
+        "type": "image",
+        "status": "success",
+        "size": "57.3 KB"
+      },
+      {
+        "index": 9,
+        "type": "image",
+        "status": "success",
+        "size": "61.1 KB"
+      },
+      {
+        "index": 10,
+        "type": "image",
+        "status": "success",
+        "size": "45.3 KB"
+      },
+      {
+        "index": 11,
+        "type": "image",
+        "status": "success",
+        "size": "61.4 KB"
+      },
+      {
+        "index": 12,
+        "type": "image",
+        "status": "success",
+        "size": "57.0 KB"
+      },
+      {
+        "index": 13,
+        "type": "image",
+        "status": "success",
+        "size": "59.0 KB"
+      },
+      {
+        "index": 14,
+        "type": "image",
+        "status": "success",
+        "size": "56.2 KB"
+      },
+      {
+        "index": 15,
+        "type": "image",
+        "status": "success",
+        "size": "41.0 KB"
+      }
+    ]
+  },
+  "dlErr": null,
+  "imageFiles": [
+    "d:\\TalkToLearn\\xhs-interviews\\notes\\02_6ab61fe70000000014010118\\images\\6ab61fe70000000014010118\\6ab61fe70000000014010118_1.jpg",
+    "d:\\TalkToLearn\\xhs-interviews\\notes\\02_6ab61fe70000000014010118\\images\\6ab61fe70000000014010118\\6ab61fe70000000014010118_10.jpg",
+    "d:\\TalkToLearn\\xhs-interviews\\notes\\02_6ab61fe70000000014010118\\images\\6ab61fe70000000014010118\\6ab61fe70000000014010118_11.jpg",
+    "d:\\TalkToLearn\\xhs-interviews\\notes\\02_6ab61fe70000000014010118\\images\\6ab61fe70000000014010118\\6ab61fe70000000014010118_12.jpg",
+    "d:\\TalkToLearn\\xhs-interviews\\notes\\02_6ab61fe70000000014010118\\images\\6ab61fe70000000014010118\\6ab61fe70000000014010118_13.jpg",
+    "d:\\TalkToLearn\\xhs-interviews\\notes\\02_6ab61fe70000000014010118\\images\\6ab61fe70000000014010118\\6ab61fe70000000014010118_14.jpg",
+    "d:\\TalkToLearn\\xhs-interviews\\notes\\02_6ab61fe70000000014010118\\images\\6ab61fe70000000014010118\\6ab61fe70000000014010118_15.jpg",
+    "d:\\TalkToLearn\\xhs-interviews\\notes\\02_6ab61fe70000000014010118\\images\\6ab61fe70000000014010118\\6ab61fe70000000014010118_2.jpg",
+    "d:\\TalkToLearn\\xhs-interviews\\notes\\02_6ab61fe70000000014010118\\images\\6ab61fe70000000014010118\\6ab61fe70000000014010118_3.jpg",
+    "d:\\TalkToLearn\\xhs-interviews\\notes\\02_6ab61fe70000000014010118\\images\\6ab61fe70000000014010118\\6ab61fe70000000014010118_4.jpg",
+    "d:\\TalkToLearn\\xhs-interviews\\notes\\02_6ab61fe70000000014010118\\images\\6ab61fe70000000014010118\\6ab61fe70000000014010118_5.jpg",
+    "d:\\TalkToLearn\\xhs-interviews\\notes\\02_6ab61fe70000000014010118\\images\\6ab61fe70000000014010118\\6ab61fe70000000014010118_6.jpg",
+    "d:\\TalkToLearn\\xhs-interviews\\notes\\02_6ab61fe70000000014010118\\images\\6ab61fe70000000014010118\\6ab61fe70000000014010118_7.jpg",
+    "d:\\TalkToLearn\\xhs-interviews\\notes\\02_6ab61fe70000000014010118\\images\\6ab61fe70000000014010118\\6ab61fe70000000014010118_8.jpg",
+    "d:\\TalkToLearn\\xhs-interviews\\notes\\02_6ab61fe70000000014010118\\images\\6ab61fe70000000014010118\\6ab61fe70000000014010118_9.jpg"
+  ]
+}

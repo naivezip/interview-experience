@@ -1,0 +1,4007 @@
+[
+  {
+    "seq": 1,
+    "noteId": "6aabb8e2000000002802deff",
+    "category": "Agent Infra",
+    "company": "字节跳动（AI算力基础设施）",
+    "role": "AI Agent研发工程师（Agent Infra / Agent Runtime，27秋招，单轮技术面）",
+    "outcome": "未知",
+    "title": "字节跳动Agent研发工程师基础设施27面经",
+    "author": "孤飞",
+    "likes": "104",
+    "published_at": "2026-09-17",
+    "url": "https://www.xiaohongshu.com/search_result/6aabb8e2000000002802deff?xsec_token=ABMD2Zpwqi3e1qqwJeeaVcUCsyfD3IWFlpml9sW70WfFM=&xsec_source=",
+    "imageCount": 4,
+    "noteBodyText": "整体面试偏 Agent Infra + 后端基础，Agent 相关的问题问得比较系统，后面又集中考察了 MySQL，最后一道手撕 LRU。 整体流程大概是： 自我介绍 → 项目经历 → Agent Infra / Runtime → 后端基础 → MySQL → 手撕算法 → 反问 个人感觉这一轮对 Agent 方向的考察还是比较成体系的，不是简单问「用没用过 LangChain」，而是会继续往下追： Agent Loop 怎么跑 → Runtime 提供什么能力 → Harness 解决什么问题 → Memory 怎么设计 → MCP / Skill 怎么接入 → Sandbox 怎么提供执行环境。 如果准备类似的 Agent Infra / Agent Runtime / AI 基础设施 岗位，除了传统后端八股之外，建议把 Agent 的完整运行链路真正串起来理解一遍。 MySQL 和算法也不能完全放掉，这轮后半段基本就是比较标准的后端基础考察。 #字节跳动 #秋招 #27秋招 #面经 #AgentInfra #AgentRuntime #AIInfra #后端开发#面试经验howto #24h新鲜面经",
+    "imageTranscripts": [
+      {
+        "file": "6aabb8e2000000002802deff_1.jpg",
+        "summary": "牛客原帖截图第1页：岗位信息（AI Agent研发工程师-AI算力基础设施，27秋招）与第一部分 Agent Infra / Agent Runtime 的前7题",
+        "extractedText": "孤飞onefly LV.5 自然语言处理\n字节跳动 AI Agent研发工程师 | AI算力基础设施 27...\n岗位：AI Agent研发工程师 - AI算力基础设施\n方向：Agent Infra / Agent Runtime\n届别：27秋招\n整体面试偏 Agent Infra + 后端基础，Agent 相关的问题问得比较系统，后面又集中考察了 MySQL，最后一道手撕 LRU。\n项目深挖部分涉及个人实习经历，这里就不展开了，主要整理一下比较通用的技术问题。\n一、Agent Infra / Agent Runtime\n1. 什么是 Agent Loop?\n2. 构造一个 Agent Loop 主要需要哪些模块?\n3. Agent Harness 最重要需要解决的问题是什么?\n4. 了解哪些 Agent 开发框架?\n5. LangChain 和 LangGraph 有什么区别和关联?\n6. 使用 LangChain 构建 Agent 时主要有哪些模块?\n7. Agent Memory 通常如何分类?"
+      },
+      {
+        "file": "6aabb8e2000000002802deff_2.jpg",
+        "summary": "牛客原帖截图第2页：Agent Infra 8-12题、后端基础1-2题、MySQL 1-5题",
+        "extractedText": "8. 对 MCP 了解多少?\n9. MCP 主要解决什么问题?\n10. 是否了解 Skill?\n10.（原图编号重复，实为11）对 E2B 了解多少?\n12. 是否使用过 E2B SDK 或类似的 Sandbox 方案?\n这部分基本是沿着 Agent Runtime -> Agent Loop -> Harness -> Framework -> Memory -> Tool/Protocol -> Sandbox 一路往下问。\n感觉面试官比较关注的不只是会不会用 Agent 框架，而是有没有真正理解一个 Agent Runtime 底层到底需要哪些基础设施能力。\n二、后端基础\n1. 平时主要使用 Golang 吗?\n2. 是否使用过 MySQL、Redis 等数据库?\n这一部分没有特别纠结 Go 语言八股，后面主要集中到了 MySQL。\n三、MySQL\n1. MySQL 有哪四种事务隔离级别?\n2. MySQL 从逻辑角度可以分为哪些索引类型?\n3. 除了主键索引，还使用过哪些索引?\n4. 唯一索引是否允许插入多个 NULL?\n5. 哪些场景会导致索引失效?"
+      },
+      {
+        "file": "6aabb8e2000000002802deff_3.jpg",
+        "summary": "牛客原帖截图第3页：MySQL第6题、手撕算法 LRU Cache 及其核心考察点、整体感受开头",
+        "extractedText": "6. 联合索引在哪些场景下会失效?\nMySQL 问得比较连续，尤其是索引、联合索引、索引失效，建议准备的时候不要只背「最左匹配原则」这一句话，最好把范围查询、函数操作、隐式类型转换、LIKE、OR 等常见情况都过一遍。\n四、手撕算法\n1. 手撕 LRU Cache。\n2. 写完之后介绍一下整体解题思路。\n经典的 HashMap + 双向链表。\n除了写出来之外，需要能够解释：\n- 为什么要同时使用哈希表和双向链表；\n- get / put 为什么能够做到 O(1)；\n- 如何维护最近使用顺序；\n- 容量满了以后淘汰哪个节点；\n- 更新已有 key 时应该怎么处理。\n五、整体感受\n整体流程大概是：自我介绍 -> 项目经历 -> Agent Infra / Runtime -> 后端基础 -> MySQL -> 手撕算法 -> 反问\n个人感觉这一轮对 Agent 方向的考察还是比较成体系的，不是简单问「用没用过 LangChain」，而是会继续往下追：Agent Loop 怎么跑 -> Runtime 提供什么能力 ->"
+      },
+      {
+        "file": "6aabb8e2000000002802deff_4.jpg",
+        "summary": "牛客原帖截图第4页：整体感受续篇与准备建议",
+        "extractedText": "- 更新已有 key 时应该怎么处理。\n五、整体感受\n整体流程大概是：自我介绍 -> 项目经历 -> Agent Infra / Runtime -> 后端基础 -> MySQL -> 手撕算法 -> 反问\n个人感觉这一轮对 Agent 方向的考察还是比较成体系的，不是简单问「用没用过 LangChain」，而是会继续往下追：Agent Loop 怎么跑 -> Runtime 提供什么能力 -> Harness 解决什么问题 -> Memory 怎么设计 -> MCP / Skill 怎么接入 -> Sandbox 怎么提供执行环境。\n如果准备类似的 Agent Infra / Agent Runtime / AI 基础设施岗位，除了传统后端八股之外，建议把 Agent 的完整运行链路真正串起来理解一遍。\nMySQL 和算法也不能完全放掉，这轮后半段基本就是比较标准的后端基础考察。"
+      }
+    ],
+    "questions": [
+      {
+        "round": "通用",
+        "topic": "Agent Infra",
+        "question": "什么是 Agent Loop？",
+        "source": "both",
+        "candidateNotes": ""
+      },
+      {
+        "round": "通用",
+        "topic": "Agent Infra",
+        "question": "构造一个 Agent Loop 主要需要哪些模块？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "通用",
+        "topic": "Agent Infra",
+        "question": "Agent Harness 最重要需要解决的问题是什么？",
+        "source": "both",
+        "candidateNotes": ""
+      },
+      {
+        "round": "通用",
+        "topic": "Agent 架构",
+        "question": "了解哪些 Agent 开发框架？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "通用",
+        "topic": "Agent 架构",
+        "question": "LangChain 和 LangGraph 有什么区别和关联？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "通用",
+        "topic": "Agent 架构",
+        "question": "使用 LangChain 构建 Agent 时主要有哪些模块？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "通用",
+        "topic": "Agent 架构",
+        "question": "Agent Memory 通常如何分类？",
+        "source": "both",
+        "candidateNotes": ""
+      },
+      {
+        "round": "通用",
+        "topic": "Agent Infra",
+        "question": "对 MCP 了解多少？",
+        "source": "both",
+        "candidateNotes": ""
+      },
+      {
+        "round": "通用",
+        "topic": "Agent Infra",
+        "question": "MCP 主要解决什么问题？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "通用",
+        "topic": "Agent 架构",
+        "question": "是否了解 Skill？",
+        "source": "both",
+        "candidateNotes": ""
+      },
+      {
+        "round": "通用",
+        "topic": "Agent Infra",
+        "question": "对 E2B 了解多少？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "通用",
+        "topic": "Agent Infra",
+        "question": "是否使用过 E2B SDK 或类似的 Sandbox 方案？",
+        "source": "both",
+        "candidateNotes": ""
+      },
+      {
+        "round": "通用",
+        "topic": "后端/中间件",
+        "question": "平时主要使用 Golang 吗？",
+        "source": "image",
+        "candidateNotes": "没有特别纠结 Go 语言八股，后面主要集中到了 MySQL。"
+      },
+      {
+        "round": "通用",
+        "topic": "后端/中间件",
+        "question": "是否使用过 MySQL、Redis 等数据库？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "通用",
+        "topic": "后端/中间件",
+        "question": "MySQL 有哪四种事务隔离级别？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "通用",
+        "topic": "后端/中间件",
+        "question": "MySQL 从逻辑角度可以分为哪些索引类型？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "通用",
+        "topic": "后端/中间件",
+        "question": "除了主键索引，还使用过哪些索引？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "通用",
+        "topic": "后端/中间件",
+        "question": "唯一索引是否允许插入多个 NULL？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "通用",
+        "topic": "后端/中间件",
+        "question": "哪些场景会导致索引失效？",
+        "source": "image",
+        "candidateNotes": "建议准备时不要只背最左匹配原则，要把范围查询、函数操作、隐式类型转换、LIKE、OR 等常见情况都过一遍。"
+      },
+      {
+        "round": "通用",
+        "topic": "后端/中间件",
+        "question": "联合索引在哪些场景下会失效？",
+        "source": "image",
+        "candidateNotes": "MySQL 索引与联合索引失效问得比较连续。"
+      },
+      {
+        "round": "通用",
+        "topic": "算法手撕",
+        "question": "手撕 LRU Cache，写完之后介绍一下整体解题思路（追问/考察点：为什么同时使用哈希表和双向链表、get/put 为什么能做到 O(1)、如何维护最近使用顺序、容量满后淘汰哪个节点、更新已有 key 时如何处理）。",
+        "source": "both",
+        "candidateNotes": "经典的 HashMap + 双向链表实现，除了写出代码外还需要讲清结构选型与 O(1) 原理及边界处理。"
+      }
+    ],
+    "takeaways": "面试流程为：自我介绍 -> 项目经历（作者未展开）-> Agent Infra / Runtime -> 后端基础 -> MySQL -> 手撕 LRU -> 反问。Agent 方向考察非常系统，沿着 Agent Runtime -> Agent Loop -> Harness -> Framework -> Memory -> Tool/Protocol (MCP/Skill) -> Sandbox (E2B) 完整链路往下追问，关注的是对 Agent Runtime 底层基础设施能力的真正理解；后半段回归标准后端基础（MySQL 连续深挖索引与失效场景 + 手撕 LRU），传统后端八股与算法同样不可忽视。",
+    "isAuthenticInterview": true
+  },
+  {
+    "seq": 2,
+    "noteId": "6ab61fe70000000014010118",
+    "category": "Agent Infra",
+    "company": "字节跳动（AI算力基础设施）",
+    "role": "AI Agent 研发工程师 / Agent Infra 岗（单场技术面，二次整理版）",
+    "outcome": "未知",
+    "title": "字节跳动 Agent Infra 岗｜2026-09-17 面经",
+    "author": "噜噜蹲面经",
+    "likes": "64",
+    "published_at": "2026-09-25",
+    "url": "https://www.xiaohongshu.com/search_result/6ab61fe70000000014010118?xsec_token=AB-5VmBzZla-a1syx7eQasgoJi49iJqg8Lr51TJ4HrRG4=&xsec_source=",
+    "imageCount": 15,
+    "noteBodyText": "这是一份字节跳动 AI Agent 研发工程师（AI 算力基础设施）的单场个人面试记录，共 22 道可见原题 【原题】 1～3. Agent Loop 是什么、由哪些模块组成？Harness 最重要解决什么？ 4～7. 了解哪些 Agent 框架？LangChain 与 LangGraph 的关系？LangChain Agent 有哪些模块？Memory 怎样分类？ 8～10. MCP 了解多少、解决什么问题？是否了解 Skill？ 11～12. E2B 是什么？是否用过 E2B SDK 或类似 Sandbox？ 13～14. 平时主要用 Go 吗？是否用过 MySQL、Redis？ 15～19. MySQL 四种隔离级别？索引怎样分类？主键外用过哪些索引？唯一索引能否插入多个 NULL？哪些场景索引可能失效？ 20. 联合索引哪些场景可能失效？ 21～22. 手撕 LRU Cache，并说明思路。 【准备重点】 Agent Loop 要讲状态、决策、工具、观察和停止条件；Harness 要落到权限、沙箱、追踪、预算与恢复。MCP 是客户端与服务端交互协议，Skill 是可复用工作流，不能混为一谈。MySQL 题不要只背结论，要结合版本、执行计划和真实项目。LRU 常用哈希表配合双向链表实现平均 O(1) 的查询、更新与淘汰。 来源：牛客网用户自述，发布及面试日期为 2026-09-17 如果你也在准备 AI / Agent / 产品 / 研发岗，可以先收藏，面试前按这份清单逐题过一遍。想看哪个岗位的近期面经，评论区告诉我。 #面经 #Agent开发 #后端开发 #MySQL #秋招",
+    "imageTranscripts": [
+      {
+        "file": "6ab61fe70000000014010118_1.jpg",
+        "summary": "第1页封面：字节跳动 Agent Infra 岗 2026-09-17 面经复盘与重点目录",
+        "extractedText": "噜噜的面经备忘录 1/15\n字节跳动 Agent Infra 岗 2026-09-17 面经复盘\n这份面经重点：Agent Runtime、MCP、MySQL、LRU\n阅读方式：先看原题范围，再用自己的真实项目补充回答"
+      },
+      {
+        "file": "6ab61fe70000000014010118_2.jpg",
+        "summary": "第2页原题 01：Agent Loop 与 Harness（第1-3题）",
+        "extractedText": "01 / 原题 Agent Loop 与 Harness\n1. 什么是 Agent Loop？\n2. 构造 Loop 需要哪些模块？\n3. Harness 最重要解决什么？"
+      },
+      {
+        "file": "6ab61fe70000000014010118_3.jpg",
+        "summary": "第3页原题 02：框架与 Memory（第4-7题）",
+        "extractedText": "02 / 原题 框架与 Memory\n4. 了解哪些 Agent 开发框架？\n5. LangChain 与 LangGraph 的关系？\n6. LangChain Agent 有哪些模块？\n7. Memory 通常怎样分类？"
+      },
+      {
+        "file": "6ab61fe70000000014010118_4.jpg",
+        "summary": "第4页原题 03：MCP 与 Skill（第8-10题）",
+        "extractedText": "03 / 原题 MCP 与 Skill\n8. 对 MCP 了解多少？\n9. MCP 主要解决什么问题？\n10. 是否了解 Skill？"
+      },
+      {
+        "file": "6ab61fe70000000014010118_5.jpg",
+        "summary": "第5页原题 04：Sandbox 与后端经历（第11-14题）",
+        "extractedText": "04 / 原题 Sandbox 与后端经历\n11. 对 E2B 了解多少？\n12. 用过 E2B SDK 或类似 Sandbox 吗？\n13. 平时主要使用 Go 吗？\n14. 用过 MySQL、Redis 吗？"
+      },
+      {
+        "file": "6ab61fe70000000014010118_6.jpg",
+        "summary": "第6页原题 05：MySQL 事务与索引（第15-19题）",
+        "extractedText": "05 / 原题 MySQL 事务与索引\n15. 四种事务隔离级别？\n16. 索引从逻辑角度怎样分类？\n17. 主键外用过哪些索引？\n18. 唯一索引允许多个 NULL 吗？\n19. 哪些场景索引可能未被使用？"
+      },
+      {
+        "file": "6ab61fe70000000014010118_7.jpg",
+        "summary": "第7页原题 06：联合索引与 LRU（第20-22题）",
+        "extractedText": "06 / 原题 联合索引与 LRU\n20. 联合索引何时可能未被使用？\n21. 手撕 LRU Cache。\n22. 介绍整体解题思路。"
+      },
+      {
+        "file": "6ab61fe70000000014010118_8.jpg",
+        "summary": "第8页参考回答 07：Agent Loop 与 Harness 流程图解",
+        "extractedText": "07 / 参考回答 Agent Loop 与 Harness\nLoop 负责反复决策和执行；Harness 负责把它可靠地运行起来。\n重点图解：1. 读取任务、上下文与状态 -> 2. 模型决策并选择工具 -> 3. 执行后写回观察结果 -> 4. 满足停止条件或触发保护"
+      },
+      {
+        "file": "6ab61fe70000000014010118_9.jpg",
+        "summary": "第9页参考回答 08：框架与 Memory 重点对比",
+        "extractedText": "08 / 参考回答 框架与 Memory\nLangChain 快速构建，LangGraph 负责细粒度流程控制。\n重点对比：\n框架：LangChain Agent 使用 LangGraph 原语；LangGraph 提供细粒度工作流控制。\nMemory：先分线程内与跨线程，再定义写入、检索、更新和删除。"
+      },
+      {
+        "file": "6ab61fe70000000014010118_10.jpg",
+        "summary": "第10页参考回答 09：MCP 与 Skill 重点对比",
+        "extractedText": "09 / 参考回答 MCP 与 Skill\nMCP 规范连接与能力暴露；Skill 封装可重复执行的工作方法。\n重点对比：\nMCP：提示模板 / 资源 / 工具\nSkill：SKILL.md 说明适用条件、步骤与边界"
+      },
+      {
+        "file": "6ab61fe70000000014010118_11.jpg",
+        "summary": "第11页参考回答 10：Sandbox 与真实经历回答框架",
+        "extractedText": "10 / 参考回答 Sandbox 与真实经历\nSandbox 先讲隔离边界；技术经历只讲自己真正使用和验证过的部分。\n重点图解：1. 说明文件、进程和网络边界 -> 2. 限定凭据、权限与生命周期 -> 3. 给出真实 Go / 数据库场景 -> 4. 补充故障、监控与验证结果"
+      },
+      {
+        "file": "6ab61fe70000000014010118_12.jpg",
+        "summary": "第12页参考回答 11：MySQL 事务与索引重点对比",
+        "extractedText": "11 / 参考回答 MySQL 事务与索引\n先限定 MySQL / InnoDB 版本，再说明隔离级别和索引分类口径。\n重点对比：\n事务隔离：读未提交 / 读已提交 / 可重复读 / 串行化\n索引口径：主键与二级索引；唯一、普通、联合等用途分类"
+      },
+      {
+        "file": "6ab61fe70000000014010118_13.jpg",
+        "summary": "第13页参考回答 12：索引未使用分析流程",
+        "extractedText": "12 / 参考回答 索引未使用怎么分析\n不要把“索引失效”当固定口诀，要用真实 SQL 和 EXPLAIN 验证。\n重点图解：1. 检查联合索引最左前缀 -> 2. 检查函数、转换与范围条件 -> 3. 查看选择性和优化器估算 -> 4. 用 EXPLAIN 验证访问路径"
+      },
+      {
+        "file": "6ab61fe70000000014010118_14.jpg",
+        "summary": "第14页参考回答 13：LRU Cache 解题思路图解",
+        "extractedText": "13 / 参考回答 LRU Cache 解题思路\n哈希表定位节点，双向链表维护最近使用顺序。\n重点图解：1. get：命中后移到链表头 -> 2. put：更新或插入到头部 -> 3. 超容量：淘汰链表尾节点 -> 4. 处理容量 0、覆盖与重复访问"
+      },
+      {
+        "file": "6ab61fe70000000014010118_15.jpg",
+        "summary": "第15页来源说明：牛客网用户自述（2026-09-17）",
+        "extractedText": "14 / 来源 来源说明\n公开信息记录：发布来源：牛客网用户自述；发布时间：2026-09-17。\n信息边界：来源于网络上公开信息，不能最终证明真实出现的频率。"
+      }
+    ],
+    "questions": [
+      {
+        "round": "通用",
+        "topic": "Agent Infra",
+        "question": "什么是 Agent Loop？构造 Agent Loop 需要哪些模块？",
+        "source": "both",
+        "candidateNotes": "参考回答：Loop 负责反复决策和执行，要讲状态、决策、工具、观察和停止条件（1.读取任务/上下文/状态 -> 2.模型决策并选择工具 -> 3.执行后写回观察结果 -> 4.满足停止条件或触发保护）。"
+      },
+      {
+        "round": "通用",
+        "topic": "Agent Infra",
+        "question": "Harness 最重要解决什么？",
+        "source": "both",
+        "candidateNotes": "参考回答：Harness 负责把 Agent Loop 可靠地运行起来，要落到权限、沙箱、追踪、预算与恢复。"
+      },
+      {
+        "round": "通用",
+        "topic": "Agent 架构",
+        "question": "了解哪些 Agent 开发框架？LangChain 与 LangGraph 的关系是什么？LangChain Agent 有哪些模块？",
+        "source": "both",
+        "candidateNotes": "参考回答：LangChain 快速构建，LangChain Agent 使用 LangGraph 原语；LangGraph 负责细粒度工作流控制。"
+      },
+      {
+        "round": "通用",
+        "topic": "Agent 架构",
+        "question": "Memory 通常怎样分类？",
+        "source": "both",
+        "candidateNotes": "参考回答：先分线程内（短期/会话内）与跨线程（长期），再定义写入、检索、更新和删除。"
+      },
+      {
+        "round": "通用",
+        "topic": "Agent Infra",
+        "question": "对 MCP 了解多少？MCP 主要解决什么问题？",
+        "source": "both",
+        "candidateNotes": "参考回答：MCP 是客户端与服务端交互协议，规范连接与能力暴露（提示模板 / 资源 / 工具）。"
+      },
+      {
+        "round": "通用",
+        "topic": "Agent 架构",
+        "question": "是否了解 Skill？",
+        "source": "both",
+        "candidateNotes": "参考回答：Skill 是可复用工作流/可重复执行的工作方法，通过 SKILL.md 说明适用条件、步骤与边界，不能与 MCP 混为一谈。"
+      },
+      {
+        "round": "通用",
+        "topic": "Agent Infra",
+        "question": "对 E2B 了解多少？是否用过 E2B SDK 或类似 Sandbox？",
+        "source": "both",
+        "candidateNotes": "参考回答：Sandbox 先讲隔离边界（文件、进程、网络边界），再限定凭据、权限与生命周期，技术经历只讲自己真正使用和验证过的部分。"
+      },
+      {
+        "round": "通用",
+        "topic": "后端/中间件",
+        "question": "平时主要使用 Go 吗？用过 MySQL、Redis 吗？",
+        "source": "both",
+        "candidateNotes": "参考回答：给出真实 Go / 数据库场景，补充故障、监控与验证结果。"
+      },
+      {
+        "round": "通用",
+        "topic": "后端/中间件",
+        "question": "MySQL 四种事务隔离级别是什么？",
+        "source": "both",
+        "candidateNotes": "参考回答：先限定 MySQL / InnoDB 版本，再说明读未提交、读已提交、可重复读、串行化。"
+      },
+      {
+        "round": "通用",
+        "topic": "后端/中间件",
+        "question": "MySQL 索引从逻辑角度怎样分类？主键外用过哪些索引？唯一索引是否允许插入多个 NULL？",
+        "source": "both",
+        "candidateNotes": "参考回答：明确索引分类口径：主键与二级索引，以及唯一、普通、联合等用途分类。"
+      },
+      {
+        "round": "通用",
+        "topic": "后端/中间件",
+        "question": "哪些场景索引可能未被使用（失效）？联合索引何时可能未被使用（失效）？",
+        "source": "both",
+        "candidateNotes": "参考回答：不要把“索引失效”当固定口诀，要结合版本、真实 SQL 和 EXPLAIN 验证：1.检查联合索引最左前缀 -> 2.检查函数、转换与范围条件 -> 3.查看选择性和优化器估算 -> 4.用 EXPLAIN 验证访问路径。"
+      },
+      {
+        "round": "通用",
+        "topic": "算法手撕",
+        "question": "手撕 LRU Cache，并介绍整体解题思路。",
+        "source": "both",
+        "candidateNotes": "参考回答：哈希表定位节点 + 双向链表维护最近使用顺序，实现平均 O(1) 查询、更新与淘汰；get 命中移到表头，put 更新或插入表头，超容量淘汰表尾，注意处理容量为 0、覆盖与重复访问。"
+      }
+    ],
+    "takeaways": "本帖为博主对 seq 1 同源牛客网 2026-09-17 字节跳动 AI Agent 研发工程师（AI 算力基础设施）面经的二次结构化整理版，补充了每类题目的参考回答框架与踩坑提醒：Agent Loop 需讲清闭环与停止条件、Harness 需落到权限/沙箱/追踪/预算/恢复、严格区分 MCP（协议）与 Skill（工作流）、MySQL 不能死背口诀需结合版本和 EXPLAIN 验证。",
+    "isAuthenticInterview": true
+  },
+  {
+    "seq": 3,
+    "noteId": "6a087141000000000702f05f",
+    "category": "Agent Infra",
+    "company": "阿里云",
+    "role": "Agent Infra 暑期实习（二面 & HRG面）",
+    "outcome": "待定",
+    "title": "阿里云agentinfra暑期实习二面＆hrg面面经",
+    "author": "Aloha",
+    "likes": "36",
+    "published_at": "2026-05-16",
+    "url": "https://www.xiaohongshu.com/search_result/6a087141000000000702f05f?xsec_token=ABuJInJmlZxQ-zm0DoFkwcmOjJAdPr34SFsH0Xsj2VFgU=&xsec_source=",
+    "imageCount": 1,
+    "noteBodyText": "二面 自我介绍 5min bg、实习经历和项目。 实习 & 项目拷打 25min 1. 广告引擎架构和链路，以及召回、过滤、排序的流程。 2. 缓存层设计与优化，为什么要把黑白名单逻辑从在线服务抽离到独立的离线缓存层？ 3. 倒排表与 BitSet 优化，这种优化对 CPU 和内存的具体收益是什么？ 4. 全量更新和增量更新的策略设计。 5. 简单问了一下横向和苍穹外卖，没有深挖 技术视野 20min 聊天形式没有固定问你答案就是说你的了解 1. 谈谈对 AI Agent 发展的理解（从纯 LM 到引入 Tools/MCP，思维链思维树，fewshot,rag，多agent，skill）。 2. 场景：如何用 AI Agent 实现系统的智能运维？（日志分析、系统状态。切分代码结构存入向量库，用于异常检索， MCP 自动查询配置是否异常，长期记忆总结经验形成知识库） 八股 & 基础设施 20min 1. 容器原理 ， 容器与虚拟机的区别。2.Namespace和 Cgroups机制。 3. K8s 架构Master/Node 节点组件。 4.Pod 的概念及生命周期。 5. kube-proxy 的负载均衡机制。 Service 的网络模型。 6. 容器网络模型 ，存储卷挂载。 7. K8s 的横向扩展能力，自定义资源 （这部分如果没答好，面试官会引导）。 手撕15min 二分查找变种，给你一个数组，输出任意一个峰值，峰值定定义为a[x]＞a[x-1]且a[x]＞a[x+1]，要求时间复杂度logn * 题目描述：在一个数组中寻找满足特定条件的点（如局部峰值或非严格单调序列中的特定值）。 反问 5min ————————————————— hrg面 1.你未来规划，对大厂的意向 2.问实习相关，相处方式，离职原因 3.本科竞赛经历，任务分配，队友合作 4.保研相关经历 5.研究生期间经历 6.性格相关，平常做决定的方式之类的 #互联网大厂 #面经 #互联网大厂实习 #找实习 #阿里 #阿里巴巴 #阿里云 #大厂 #agent #AI",
+    "imageTranscripts": [
+      {
+        "file": "6a087141000000000702f05f_1.jpg",
+        "summary": "纯文字标题封面图，无额外面试题目",
+        "extractedText": "阿里云agent infra二面面经"
+      }
+    ],
+    "questions": [
+      {
+        "round": "二面",
+        "topic": "项目深挖",
+        "question": "广告引擎的架构和链路是怎样的？召回、过滤、排序的流程是什么？",
+        "source": "text",
+        "candidateNotes": ""
+      },
+      {
+        "round": "二面",
+        "topic": "项目深挖",
+        "question": "缓存层设计与优化：为什么要把黑白名单逻辑从在线服务抽离到独立的离线缓存层？",
+        "source": "text",
+        "candidateNotes": ""
+      },
+      {
+        "round": "二面",
+        "topic": "项目深挖",
+        "question": "倒排表与 BitSet 优化：这种优化对 CPU 和内存的具体收益是什么？",
+        "source": "text",
+        "candidateNotes": ""
+      },
+      {
+        "round": "二面",
+        "topic": "项目深挖",
+        "question": "全量更新和增量更新的策略是如何设计的？",
+        "source": "text",
+        "candidateNotes": ""
+      },
+      {
+        "round": "二面",
+        "topic": "项目深挖",
+        "question": "简单询问横向项目和苍穹外卖项目（未深挖）。",
+        "source": "text",
+        "candidateNotes": ""
+      },
+      {
+        "round": "二面",
+        "topic": "Agent 架构",
+        "question": "谈谈你对 AI Agent 发展的理解。",
+        "source": "text",
+        "candidateNotes": "聊天形式无固定答案；候选人涵盖：从纯 LM 到引入 Tools/MCP、思维链（CoT）/思维树（ToT）、few-shot、RAG、多 Agent、Skill。"
+      },
+      {
+        "round": "二面",
+        "topic": "系统设计",
+        "question": "场景题：如何用 AI Agent 实现系统的智能运维？",
+        "source": "text",
+        "candidateNotes": "候选人思路：日志分析、系统状态监控；切分代码结构存入向量库用于异常检索；通过 MCP 自动查询配置是否异常；用长期记忆总结经验形成知识库。"
+      },
+      {
+        "round": "二面",
+        "topic": "OS/网络",
+        "question": "容器的原理是什么？容器与虚拟机有什么区别？",
+        "source": "text",
+        "candidateNotes": ""
+      },
+      {
+        "round": "二面",
+        "topic": "OS/网络",
+        "question": "Linux Namespace 和 Cgroups 机制分别是什么？",
+        "source": "text",
+        "candidateNotes": ""
+      },
+      {
+        "round": "二面",
+        "topic": "Agent Infra",
+        "question": "K8s 架构中 Master 节点和 Node 节点有哪些核心组件？",
+        "source": "text",
+        "candidateNotes": ""
+      },
+      {
+        "round": "二面",
+        "topic": "Agent Infra",
+        "question": "Pod 的概念及生命周期是什么？",
+        "source": "text",
+        "candidateNotes": ""
+      },
+      {
+        "round": "二面",
+        "topic": "Agent Infra",
+        "question": "kube-proxy 的负载均衡机制是什么？K8s Service 的网络模型是怎样的？",
+        "source": "text",
+        "candidateNotes": ""
+      },
+      {
+        "round": "二面",
+        "topic": "OS/网络",
+        "question": "容器网络模型与存储卷挂载机制是如何实现的？",
+        "source": "text",
+        "candidateNotes": ""
+      },
+      {
+        "round": "二面",
+        "topic": "Agent Infra",
+        "question": "K8s 的横向扩展能力（HPA 等）和自定义资源（CRD）是如何工作的？",
+        "source": "text",
+        "candidateNotes": "K8s 这部分如果没答好，面试官会给予引导。"
+      },
+      {
+        "round": "二面",
+        "topic": "算法手撕",
+        "question": "二分查找变种（寻找峰值）：给定一个数组，输出任意一个峰值，峰值定义为 a[x] > a[x-1] 且 a[x] > a[x+1]，要求时间复杂度 O(log n)。",
+        "source": "text",
+        "candidateNotes": "限时 15min，考察在非严格单调序列中用二分定位局部峰值。"
+      },
+      {
+        "round": "HRG",
+        "topic": "HR/复盘",
+        "question": "你的未来规划和对大厂的意向是什么？",
+        "source": "text",
+        "candidateNotes": ""
+      },
+      {
+        "round": "HRG",
+        "topic": "HR/复盘",
+        "question": "之前实习的团队相处方式和离职原因是什么？",
+        "source": "text",
+        "candidateNotes": ""
+      },
+      {
+        "round": "HRG",
+        "topic": "HR/复盘",
+        "question": "本科竞赛经历中的任务分配与队友合作情况，以及保研经历和研究生期间的经历。",
+        "source": "text",
+        "candidateNotes": ""
+      },
+      {
+        "round": "HRG",
+        "topic": "HR/复盘",
+        "question": "个人性格特点以及平常做决定的方式是什么？",
+        "source": "text",
+        "candidateNotes": ""
+      }
+    ],
+    "takeaways": "阿里云 Agent Infra 暑期实习二面全程约 90 分钟：自我介绍(5min) -> 实习/项目深挖(25min，偏广告引擎/缓存/数据结构收益) -> AI Agent 技术视野与智能运维场景设计(20min，偏开放交流) -> 容器/K8s 云原生基础设施八股(20min，答不上来面试官会引导) -> 手撕寻找峰值(15min) -> 反问(5min)。二面通过并进入 HRG 面，最终录用结果文中未披露。",
+    "isAuthenticInterview": true
+  },
+  {
+    "seq": 4,
+    "noteId": "6a9e6bfc0000000029014a5a",
+    "category": "Agent Infra",
+    "company": "阿里集团（智能引擎）",
+    "role": "Agent Infra 岗（社招，一面）",
+    "outcome": "未知",
+    "title": "阿里智能引擎AgentInfra岗一面",
+    "author": "十年踪迹十年心",
+    "likes": "35",
+    "published_at": "2026-09-07",
+    "url": "https://www.xiaohongshu.com/search_result/6a9e6bfc0000000029014a5a?xsec_token=ABRbpwbYurhex-5JyiYxLziwAFD9tYVdzRAibhCnyAUWc=&xsec_source=",
+    "imageCount": 1,
+    "noteBodyText": "社招",
+    "imageTranscripts": [
+      {
+        "file": "6a9e6bfc0000000029014a5a_1.jpg",
+        "summary": "阿里集团智能引擎 AgentInfra 一面完整 19 道题清单截图（含 Openhands 平台/Sandbox 池化/权限隔离/Checkpoint/RAG/Python VM/GIL/协程/手撕）",
+        "extractedText": "阿里集团智能引擎AgentInfra一面\n1. 介绍一下项目，偏底层技术一点\n2. 这个Openhands Agent平台的用户是什么？业务形态是什么样的？\n3. 有大规模用户使用的一些场景吗？\n4. 业务上是怎么用你们这个Agent产品呢？\n5. 这里面有哪些涉及到比较偏底层的工程？比如说有没有用到 sandbox？sandbox 有没有池化？然后会话状态有没有保存？或者 memory 存储这些的？\n6. 那这些技术点你们是具体怎么实现？像拦截之类的，你会用什么技术来实现？\n7. 你刚才提到了越权，一般越权或者隔离性是怎么来设计的？\n8. 工具权限的限制是靠什么机制来实现的？靠正则匹配吗？\n9. Sandbox会做池化吗，怎么能保证毫秒级拉起之类的特性？\n10. 如果 sandbox 运行中挂掉或下线了，或者要发布新版本让它重启之类的，这些地方怎么做处理的？\n11. 共享存储是怎么做的？比如某个对话正在进行，然后这时候sandbox 要重启了，这时候你们有做这些方面处理吗？\n12. 你说的checkpoint 是指的是哪个环节的？怎么做的？\n13. 我看还有个 RAG 问答系统的项目，你们有没有做一些效果上的调优？\n14. 下面问一些基础问题，比较偏底层一点。我们是希望这个找底层工程更扎实一些的，因为我们是比较偏底层的这样一个团队。比如说 Python VM 里面内存怎么管理？\n15. 内存方面，还有 GIL 和协程，你可以挑上一两个介绍一下吗？\n16. （回答上一个问题时，提到了Python3.14开始要去除GIL锁，所以面试官追问）最初为什么要设计这样一个锁？\n17. 他现在去掉了，难点是什么？为什么这么久还没去掉呢？\n18. Python 协程也讲一下\n19. 手撕代码：两数组找连续差值同号最长区间"
+      }
+    ],
+    "questions": [
+      {
+        "round": "一面",
+        "topic": "项目深挖",
+        "question": "介绍一下项目，偏底层技术一点。",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "项目深挖",
+        "question": "这个 Openhands Agent 平台的用户是什么？业务形态是什么样的？有大规模用户使用的场景吗？业务上是怎么用你们这个 Agent 产品的？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent Infra",
+        "question": "项目中哪些涉及到比较偏底层的工程？比如有没有用到 sandbox？sandbox 有没有池化？会话状态有没有保存？或者 memory 存储这些？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent Infra",
+        "question": "这些底层技术点具体怎么实现？像拦截之类的，你会用什么技术来实现？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent Infra",
+        "question": "刚才提到了越权，一般越权或者隔离性是怎么来设计的？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent Infra",
+        "question": "工具权限的限制是靠什么机制来实现的？靠正则匹配吗？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent Infra",
+        "question": "Sandbox 会做池化吗？怎么能保证毫秒级拉起之类的特性？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent Infra",
+        "question": "如果 sandbox 运行中挂掉或下线了，或者要发布新版本让它重启，这些地方怎么处理？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent Infra",
+        "question": "共享存储是怎么做的？比如某个对话正在进行，这时 sandbox 要重启了，有做这些方面的处理吗？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent Infra",
+        "question": "你说的 checkpoint 指的是哪个环节的？具体怎么做的？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "LLM/RAG/评测",
+        "question": "RAG 问答系统项目里，你们有没有做一些效果上的调优？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "后端/中间件",
+        "question": "Python VM 里面的内存是怎么管理的？",
+        "source": "image",
+        "candidateNotes": "面试官明确表示团队偏底层，希望找底层工程更扎实的候选人。"
+      },
+      {
+        "round": "一面",
+        "topic": "后端/中间件",
+        "question": "Python GIL 和协程挑一两个介绍一下。追问（针对提到 Python 3.14 去除 GIL）：最初为什么要设计 GIL 锁？现在去掉 GIL 的难点是什么？为什么这么久还没去掉？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "后端/中间件",
+        "question": "Python 协程也讲一下。",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "算法手撕",
+        "question": "手撕代码：两数组找连续差值同号最长区间。",
+        "source": "image",
+        "candidateNotes": ""
+      }
+    ],
+    "takeaways": "阿里集团智能引擎 Agent Infra 社招一面极其硬核且贴近真实生产基础设施：围绕 Openhands 类 Agent 平台连续深挖 Sandbox 池化与毫秒级拉起、故障/发版重启容灾、共享存储与状态持久化、Checkpoint 机制、工具权限与防越权隔离拦截；同时团队强调底层功底，连环追问 Python VM 内存管理、GIL 设计初衷与去 GIL 难点、Python 协程，最后配一道数组算法手撕。",
+    "isAuthenticInterview": true
+  },
+  {
+    "seq": 5,
+    "noteId": "6ae1bfcb000000002802b664",
+    "category": "Agent Infra",
+    "company": "阿里巴巴",
+    "role": "Agent Infra 岗（秋招，二面/主管面）",
+    "outcome": "未知",
+    "title": "阿里 Agent Infra 二面：一面挖三段，二面",
+    "author": "托马斯回旋",
+    "likes": "18",
+    "published_at": "2026-10-28",
+    "url": "https://www.xiaohongshu.com/search_result/6ae1bfcb000000002802b664?xsec_token=ABn6AtjOUPpnhd2G0eHl9EAUY7IVxuU_U45qfOJ-87zqE=&xsec_source=",
+    "imageCount": 4,
+    "noteBodyText": "上一面（一面）我复盘出个规律： 三段经历，面试官三种问法，最相关的那段会被追到死 二面验证了它，而且比我预想的还极端。面试内容见图片。 为啥要问这些，因为二面基本上是你未来的主管在面试，这个时候就要看你对于项目的理解程度和讲一些比较大的“故事”，还有你的一些思考（阿里系很喜欢这个），然后还要说到一些未来的设想。这一面基础基本上问的比较少，基本上围绕你和部门最相关的经验来展开的！建议重点准备！ #秋招每周复盘 #面试经验howto #面经 #阿里巴巴",
+    "imageTranscripts": [
+      {
+        "file": "6ae1bfcb000000002802b664_1.jpg",
+        "summary": "第1页：封面标题、一面与二面规律对比、①开场（自我介绍）",
+        "extractedText": "阿里 Agent Infra 二面：一面挖三段，二面只挖一段\n上一面（一面）我复盘出个规律：三段经历，面试官三种问法，最相关的那段会被追到死\n二面验证了它，而且比我预想的还极端\n一面 14 题，蚂蚁占了 6 题；二面技术环节，几乎全在问蚂蚁\n9 个题，我归一下类\n① 开场\n自我介绍 老规矩，不展开"
+      },
+      {
+        "file": "6ae1bfcb000000002802b664_2.jpg",
+        "summary": "第2页：②蚂蚁实习深潜（5题，含 Agent 观测、评测、自进化训练15分钟深挖）",
+        "extractedText": "② 蚂蚁实习深潜（5题）\n这块是绝对主场，占了技术环节的绝大部分：\n01 蚂蚁实习的工作链路，说一下\n02 agent 观测侧是怎么干的，链路是什么，有没有遇到难点\n03 agent 评测侧的指标和展示，是怎么定下来的\n04 agent 自进化训练是怎么做的 —— 拷打技术细节，持续 15 分钟\n05 还有没有觉得做得非常好的地方\n注意第 4 题，面试官自己说了原因：「因为和我们的工作很像」所以自进化这一个话题，单烤了 15 分钟\n这正好印证一面复盘说的：最相关的那段，会被往死里挖。准备深度要按「跟岗位的相关性」分配，不是按时间远近。"
+      },
+      {
+        "file": "6ae1bfcb000000002802b664_3.jpg",
+        "summary": "第3页：第3题反思、③一个很特别的题（如何驾驭 AI）、④动机与探底",
+        "extractedText": "第 3 题「评测侧展示怎么定下来」是新角度 一面只问了 DAU、指标这些「看什么」二面问的是「你为什么决定看这些」设计判断，比罗列指标深一层\n③ 一个很特别的题（1题）\n01 你平时怎么驾驭 AI\n我理解这是 AI-native 的人岗匹配度测试。Agent Infra 这个岗位，面试官自己也肯定做过实际落地的项目。他要确认你是「用 AI 思考干过实际业务的人」，不是「听说过 AI 的人」\n④ 动机与探底（1题）\n01 为啥要参加我们面试，还有别的 offer 吗"
+      },
+      {
+        "file": "6ae1bfcb000000002802b664_4.jpg",
+        "summary": "第4页：⑤反问（1题：反问业务）",
+        "extractedText": "⑤ 反问（1题）\n- 反问业务"
+      }
+    ],
+    "questions": [
+      {
+        "round": "二面",
+        "topic": "HR/复盘",
+        "question": "自我介绍。",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "二面",
+        "topic": "项目深挖",
+        "question": "蚂蚁实习的工作链路，说一下。",
+        "source": "image",
+        "candidateNotes": "二面技术环节几乎全部聚焦在与目标岗位最相关的蚂蚁实习经历。"
+      },
+      {
+        "round": "二面",
+        "topic": "Agent Infra",
+        "question": "Agent 观测侧是怎么干的？链路是什么？有没有遇到难点？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "二面",
+        "topic": "LLM/RAG/评测",
+        "question": "Agent 评测侧的指标和展示，是怎么定下来的？",
+        "source": "image",
+        "candidateNotes": "作者复盘：一面只问了 DAU、指标等“看什么”，二面追问的是“为什么决定看这些”的设计判断，比罗列指标更深一层。"
+      },
+      {
+        "round": "二面",
+        "topic": "LLM/RAG/评测",
+        "question": "Agent 自进化训练是怎么做的？（持续 15 分钟拷打技术细节）",
+        "source": "image",
+        "candidateNotes": "面试官明确表示“因为和我们的工作很像”，所以单一话题拷打了 15 分钟。"
+      },
+      {
+        "round": "二面",
+        "topic": "项目深挖",
+        "question": "在这段经历中，还有没有觉得做得非常好的地方？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "二面",
+        "topic": "Agent 架构",
+        "question": "你平时怎么驾驭 AI？",
+        "source": "image",
+        "candidateNotes": "作者复盘：这是 AI-native 的人岗匹配度测试，确认候选人是“用 AI 思考干过实际业务的人”而非“听说过 AI 的人”。"
+      },
+      {
+        "round": "二面",
+        "topic": "HR/复盘",
+        "question": "为什么参加我们面试？还有别的 offer 吗？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "二面",
+        "topic": "HR/复盘",
+        "question": "反问环节（反问业务）。",
+        "source": "image",
+        "candidateNotes": ""
+      }
+    ],
+    "takeaways": "阿里 Agent Infra 二面通常由未来主管面试，基础八股极少，核心围绕与目标部门业务最重合的一段实习经历（本题为 Agent 观测、评测指标设计判断、自进化训练）往死里深挖，重点考察项目理解深度、决策背后的思考逻辑、宏观叙事与未来设想，并会通过“平时如何驾驭 AI”检验 AI-native 实操思维。备考时间应按与岗位相关性分配而非按经历时间远近。",
+    "isAuthenticInterview": true
+  },
+  {
+    "seq": 6,
+    "noteId": "6afc74e9000000002303f1e6",
+    "category": "Agent Infra",
+    "company": "小红书（AI 搜索“点点” / MaaS 平台）",
+    "role": "AI Infra 岗（校招，一面）",
+    "outcome": "未知",
+    "title": "小红书 ai infra 一面",
+    "author": "十月海",
+    "likes": "164",
+    "published_at": "2026-11-17",
+    "url": "https://www.xiaohongshu.com/search_result/6afc74e9000000002303f1e6?xsec_token=ABZFgF0xLeA2_u5ZtLVMqxKR2Fv9NFx8tL7nwvlZHRCzQ=&xsec_source=",
+    "imageCount": 1,
+    "noteBodyText": "1.自我介绍 2.实习 介绍all gather和ring attention的区别 ring环状为什么导致ttft降低 pcp4的话 计算一次变成了四次 额外开销是多少 耗时上all gather通信和计算占比多少 ring呢 ds模型为什么要选cpp作为初始拓扑逻辑呢 为什么选择pp而不是pcp 你这个256k是长序列 你是如何取舍pp与pcp的 pp16吗 lm head是放在最后一个pp的rank上吗 pp16这样的复杂场景 如何做到负载均衡 可以详细说说吗 模型启动时候的动态调度策略怎么适配于后续的输入呢 举个例子解释一下 这个函数具于真实场景吗 有排除lmhead mtphead这样的影响吗 lmsys上关于动态cpp的方案和你的什么区别 dcp与mtp出现了什么问题 怎么理解mask形状不一致 kv为什么间隔存储 异构怎么理解 做计算的时候 这个不是走all gather吗 讲一下dcp的推理路径 mtp的影响是什么 这和softmax上加mask什么区别 讲一下kvcache管理这块做了什么 3.手撕 最大连续和 4.反问 业务 主干ai搜索业务点点 mass平台卖api类似百炼 要求 有基础大模型实践经验 有独立思考能力 做事主动性 建议 问题表达上卡壳 专有名词堆砌太多 #24h新鲜面经 #小红书校招 #AINEXT #小红书科技AMA #各行各业有mentor #小红书LINK创作伙伴周 #大模型 #面试求职 #群面 #面经",
+    "imageTranscripts": [
+      {
+        "file": "6afc74e9000000002303f1e6_1.jpg",
+        "summary": "纯文字标题封面图（带机器人小图标），无额外面试题目",
+        "extractedText": "小红书 ai infra 一面"
+      }
+    ],
+    "questions": [
+      {
+        "round": "一面",
+        "topic": "HR/复盘",
+        "question": "自我介绍。",
+        "source": "text",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent Infra",
+        "question": "介绍 All-Gather 和 Ring Attention 的区别；Ring 环状通信为什么会导致 TTFT 降低？",
+        "source": "text",
+        "candidateNotes": "围绕实习项目中的大模型推理并行优化展开连续追问。"
+      },
+      {
+        "round": "一面",
+        "topic": "Agent Infra",
+        "question": "PCP=4 的情况下，计算从一次变成了四次，额外开销是多少？耗时上 All-Gather 的通信和计算占比分别是多少？Ring Attention 呢？",
+        "source": "text",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent Infra",
+        "question": "DeepSeek（DS）模型为什么要选择 CPP 作为初始拓扑逻辑？",
+        "source": "text",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent Infra",
+        "question": "为什么选择 PP（Pipeline Parallelism）而不是 PCP？在 256k 长序列场景下，你是如何取舍 PP 与 PCP 的？",
+        "source": "text",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent Infra",
+        "question": "PP=16 吗？LM Head 是放在最后一个 PP 的 rank 上吗？PP=16 这样复杂的场景下如何做到负载均衡，可以详细说说吗？",
+        "source": "text",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent Infra",
+        "question": "模型启动时候的动态调度策略怎么适配于后续的输入？举个例子解释一下；这个函数是基于真实场景吗？有没有排除 LM Head、MTP Head 这样的影响？",
+        "source": "text",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent Infra",
+        "question": "LMSYS 上关于动态 CPP 的方案和你的方案有什么区别？",
+        "source": "text",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent Infra",
+        "question": "DCP 与 MTP 结合时出现了什么问题？怎么理解 Mask 形状不一致？",
+        "source": "text",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent Infra",
+        "question": "KV 为什么间隔存储？异构怎么理解？做计算的时候不是走 All-Gather 吗？讲一下 DCP 的推理路径。",
+        "source": "text",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "LLM/RAG/评测",
+        "question": "MTP 的影响是什么？这和在 Softmax 上加 Mask 有什么区别？",
+        "source": "text",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent Infra",
+        "question": "讲一下 KV Cache 管理这块做了什么？",
+        "source": "text",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "算法手撕",
+        "question": "手撕算法：最大连续和（最大子数组和）。",
+        "source": "text",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "HR/复盘",
+        "question": "反问环节（了解业务、岗位要求与面试反馈）。",
+        "source": "text",
+        "candidateNotes": "业务为主干 AI 搜索业务“点点”及类似百炼的 MaaS 卖 API 平台；岗位看重基础大模型实践经验、独立思考能力和做事主动性；面试官反馈候选人问题表达上卡壳、专有名词堆砌太多。"
+      }
+    ],
+    "takeaways": "小红书 AI Infra（大模型推理方向，支持“点点”AI搜索及 MaaS 平台）校招一面深度聚焦实习中的分布式推理并行与显存优化（All-Gather vs Ring Attention、PP/PCP/CPP/DCP 拓扑取舍、256k 长序列负载均衡、MTP 与 Mask/KV 间隔存储、KV Cache 管理、对比 LMSYS 开源方案），要求用真实耗时占比与实例讲透取舍逻辑；面试官明确踩坑提醒：表达不能卡壳、切忌堆砌专有名词，需清晰通俗讲清原理与动机。最后手撕最大连续和。",
+    "isAuthenticInterview": true
+  },
+  {
+    "seq": 7,
+    "noteId": "6b0fbe93000000002100f0d4",
+    "category": "Agent 开发",
+    "company": "字节跳动",
+    "role": "Agent 开发一面（标签含大模型应用开发/互联网大厂实习）",
+    "outcome": "未知",
+    "title": "字节Agent一面面经分享",
+    "author": "史迪仔博",
+    "likes": "298",
+    "published_at": "2026-12-02",
+    "url": "https://www.xiaohongshu.com/search_result/6b0fbe93000000002100f0d4?xsec_token=ABgs5NAV8XeR7on4nhB8rIWHjKGxePrEv68WWvpZnSNek=&xsec_source=",
+    "imageCount": 3,
+    "noteBodyText": "#面试经验howto #大模型应用开发 #AI大模型 #AI新手村 #程序员 #计算机专业 #面试 #互联网大厂实习 #agent",
+    "imageTranscripts": [
+      {
+        "file": "6b0fbe93000000002100f0d4_1.jpg",
+        "summary": "备忘录截图第1页：字节Agent一面（70min），包含第1至第6题（第6题前半部分）",
+        "extractedText": "字节Agent一面\n面试时间：70min\n1.简单介绍你做过的 Agent 项目，上线规模、QPS、核心链路。\n2.Agent 和原生 LLM 的区别，什么时候适合上 Agent，什么时候直接调用 LLM 即可？\n3.一套可上线的Agent系统包含哪些核心模块？\n4.讲一遍Function Calling完整流程；MCP和原生Function Calling的区别。\n5.Tool/Skill 怎么划分，什么能力适合封装成 Tool，什么不适合？\n6.Tool 的注册、参数 Schema 设计怎么做，"
+      },
+      {
+        "file": "6b0fbe93000000002100f0d4_2.jpg",
+        "summary": "备忘录截图第2页：续第6题，包含第7至第13题（第13题前半部分）",
+        "extractedText": "新增一个工具需要改动哪些地方？\n7.工具调用超时、报错、返回脏数据怎么处理；哪些场景可以重试，哪些禁止重试？\n8.多个工具支持并行调用时，并发控制、结果汇聚怎么实现？\n9.Context 漂移、上下文超限怎么处理，有哪些上下文压缩手段？\n10.大量工具描述放入System Prompt，导致Prompt过长，怎么优化？\n11.RAG完整链路讲一遍；Chunk切分有哪些策略，各自优缺点？\n12.RAG 怎么溯源、做引用，怎么降低检索幻觉\n13.Embedding 选型、向量库选型考量点，"
+      },
+      {
+        "file": "6b0fbe93000000002100f0d4_3.jpg",
+        "summary": "备忘录截图第3页：续第13题，包含第14至第17题（含Harness、成本、观测与手撕算法）",
+        "extractedText": "HNSW索引原理、召回取舍。\n14.什么是Harness，Harness和Orchestrator的区别？\n15.项目里怎么控制Token成本，有哪些降本手段？\n16.Agent观测链路需要埋哪些指标，Trace怎么设计？\n17.手撕算法：二叉树右视图"
+      }
+    ],
+    "questions": [
+      {
+        "round": "一面",
+        "topic": "项目深挖",
+        "question": "简单介绍你做过的 Agent 项目，上线规模、QPS、核心链路。",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent 架构",
+        "question": "Agent 和原生 LLM 的区别，什么时候适合上 Agent，什么时候直接调用 LLM 即可？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent 架构",
+        "question": "一套可上线的 Agent 系统包含哪些核心模块？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent 架构",
+        "question": "讲一遍 Function Calling 完整流程；MCP 和原生 Function Calling 的区别。",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent 架构",
+        "question": "Tool/Skill 怎么划分，什么能力适合封装成 Tool，什么不适合？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent 架构",
+        "question": "Tool 的注册、参数 Schema 设计怎么做，新增一个工具需要改动哪些地方？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent Infra",
+        "question": "工具调用超时、报错、返回脏数据怎么处理；哪些场景可以重试，哪些禁止重试？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent Infra",
+        "question": "多个工具支持并行调用时，并发控制、结果汇聚怎么实现？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent 架构",
+        "question": "Context 漂移、上下文超限怎么处理，有哪些上下文压缩手段？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent 架构",
+        "question": "大量工具描述放入 System Prompt，导致 Prompt 过长，怎么优化？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "LLM/RAG/评测",
+        "question": "RAG 完整链路讲一遍；Chunk 切分有哪些策略，各自优缺点？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "LLM/RAG/评测",
+        "question": "RAG 怎么溯源、做引用，怎么降低检索幻觉？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "LLM/RAG/评测",
+        "question": "Embedding 选型、向量库选型考量点，HNSW 索引原理、召回取舍。",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent Infra",
+        "question": "什么是 Harness，Harness 和 Orchestrator 的区别？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent Infra",
+        "question": "项目里怎么控制 Token 成本，有哪些降本手段？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent Infra",
+        "question": "Agent 观测链路需要埋哪些指标，Trace 怎么设计？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "算法手撕",
+        "question": "手撕算法：二叉树右视图",
+        "source": "image",
+        "candidateNotes": ""
+      }
+    ],
+    "takeaways": "70分钟高频工程导向一面，正文仅含标签，全部17题位于备忘录截图。重点覆盖 Agent 生产级核心链路：Tool/Skill/MCP/Function Calling、工具异常与重试/并发控制、Context 压缩与工具描述瘦身、RAG 完整链路与 HNSW 索引原理、Harness 与 Orchestrator 区别、Token 降本、Trace 可观测性，以及手撕二叉树右视图。原帖未披露个人作答与结果。",
+    "isAuthenticInterview": true
+  },
+  {
+    "seq": 8,
+    "noteId": "6a9559b5000000001803ec72",
+    "category": "Agent 开发",
+    "company": "字节跳动（含 Agent 测评相关业务部门）",
+    "role": "AI Agent 研发一面",
+    "outcome": "凉经",
+    "title": "字节AI Agent研发一面凉经",
+    "author": "用户已注销",
+    "likes": "133",
+    "published_at": "2026-08-31",
+    "url": "https://www.xiaohongshu.com/search_result/6a9559b5000000001803ec72?xsec_token=ABjN6LtROzWM7dH9XxGROKWt1QG0vVsM1l5r5I-xXb9lc=&xsec_source=",
+    "imageCount": 1,
+    "noteBodyText": "1.自我介绍 2.面试官介绍部门大概业务情况 3.实习介绍，因为部门有业务在做测评，所以重点问了benchmark构建思路，指标 4.MySQL索引 5.Redis缓存过期策略和更新策略 6.分布式锁 7.操作系统中栈和堆的区别 8.TCP和UDP协议区别 9.了解哪些Agent的Benchmark 10.如果让你从0到1去构建一个缺陷修复的Benchmark你的思路是什么样的 11.代码最长回文子串 12.反问：建议多了解一些通用类的Benchmark 中间几个八股没答上来，面试官和我都笑了，问我是不是没去背这些八股，Benchmark我只知道SWE，面试官问其中的一些指标也不太清楚，劳累了￼#互联网大厂 #大模型面试 #面经 #字节跳动",
+    "imageTranscripts": [
+      {
+        "file": "6a9559b5000000001803ec72_1.jpg",
+        "summary": "封面标题图，无额外面试题内容",
+        "extractedText": "字节AI Agent\n研发一面凉经"
+      }
+    ],
+    "questions": [
+      {
+        "round": "一面",
+        "topic": "项目深挖",
+        "question": "实习介绍，重点追问 Benchmark 构建思路与指标。",
+        "source": "text",
+        "candidateNotes": "因部门有业务在做测评，面试官重点围绕实习中的 Benchmark 构建思路和指标展开追问。"
+      },
+      {
+        "round": "一面",
+        "topic": "后端/中间件",
+        "question": "MySQL 索引。",
+        "source": "text",
+        "candidateNotes": "原帖反馈中间几个后端/基础八股没答上来，面试官笑着问是不是没去背这些八股。"
+      },
+      {
+        "round": "一面",
+        "topic": "后端/中间件",
+        "question": "Redis 缓存过期策略和更新策略。",
+        "source": "text",
+        "candidateNotes": "原帖反馈中间几个基础八股没答上来。"
+      },
+      {
+        "round": "一面",
+        "topic": "后端/中间件",
+        "question": "分布式锁。",
+        "source": "text",
+        "candidateNotes": "原帖反馈中间几个基础八股没答上来。"
+      },
+      {
+        "round": "一面",
+        "topic": "OS/网络",
+        "question": "操作系统中栈和堆的区别。",
+        "source": "text",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "OS/网络",
+        "question": "TCP 和 UDP 协议区别。",
+        "source": "text",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "LLM/RAG/评测",
+        "question": "了解哪些 Agent 的 Benchmark？（追问 SWE-bench 中的具体指标）",
+        "source": "text",
+        "candidateNotes": "挂因之一：候选人只知道 SWE-bench，面试官追问其中的一些指标也不太清楚；反问时面试官建议多了解一些通用类的 Benchmark。"
+      },
+      {
+        "round": "一面",
+        "topic": "系统设计",
+        "question": "如果让你从 0 到 1 去构建一个缺陷修复的 Benchmark，你的思路是什么样的？",
+        "source": "text",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "算法手撕",
+        "question": "代码手撕：最长回文子串。",
+        "source": "text",
+        "candidateNotes": ""
+      }
+    ],
+    "takeaways": "一面凉经（含自我介绍、面试官介绍部门业务、项目与评测深挖、基础八股、场景题、手撕与反问）。两大明确挂因：1) 后端/OS/网络八股（MySQL 索引、Redis 策略、分布式锁等）未准备充分，几个八股没答上来被面试官打趣；2) 部门涉及 Agent 测评业务，而候选人仅了解 SWE-bench 且对其具体指标不熟悉。反问阶段面试官给出明确改进建议：多了解通用类 Agent Benchmark。",
+    "isAuthenticInterview": true
+  },
+  {
+    "seq": 9,
+    "noteId": "6a76b6cd000000002c0011a6",
+    "category": "Agent 开发",
+    "company": "字节跳动（标题与图片标注本地生活；正文与图片不符）",
+    "role": "AI Agent 岗三轮技术面（图片）／四轮通用 SWE 面（正文）",
+    "outcome": "未知",
+    "title": "字节本地生活 AI Agent岗三轮技术面，贼难",
+    "author": "冒个泡泡.",
+    "likes": "296",
+    "published_at": "2026-08-08",
+    "url": "https://www.xiaohongshu.com/search_result/6a76b6cd000000002c0011a6?xsec_token=ABAMYyq_YDgKjEBjNG1bwDh3GJJrSjexr-6yjFmnm6_DY=&xsec_source=",
+    "imageCount": 9,
+    "noteBodyText": "Round 1：BQ 主要问了两个问题：一次简化复杂系统的经历；当用户体验和业务指标冲突时如何取舍。 我用 STAR 结构讲了推荐流去重服务的优化。当时通过调整架构和缓存策略降低了接口延迟与系统负载，并用优化前后的数据对比说明效果。面试官随后追问了技术选型和取舍依据。 Round 2：Coding 题目要求计算棋子在棋盘上的可达位置，共分三步。 第一步实现皇后的移动，沿横、竖和对角线扫描；第二步加入障碍物，用 HashSet 保存坐标，某个方向遇到障碍物后立即停止；第三步支持 Queen、Bishop 和 Rook，根据 pieceType 配置不同方向，其余扫描逻辑共用。 建立障碍物集合需要 O(b)，方向扫描需要 O(n)，总时间复杂度为 O(n+b)。 Round 3：System Design 第一题是广告事件聚合。广告事件包含 adId 和 servingId，用户事件包含 servingId、点击或曝光行为以及地区，要求按 (adId, action, region) 生成 Dashboard。方案是用 Kafka 接收事件，Flink 完成流式 Join 和聚合，Redis 保存 servingId 映射，结果写入 OLAP 数据库。 第二题是商品目录批量上传，单次最多 50 万件商品。更合理的设计是先把文件上传到对象存储，再通过任务 ID 异步解析、校验和批量入库，客户端可以查询进度并重试失败数据。这题提醒我，数据库选型前要先问清读取频率、更新方式和一致性要求。 Round 4：Coding 题目给出一组被打乱的车票，每张票记录出发地和目的地，要求恢复完整路线。 用 Map 保存出发地到目的地的映射，再用 Set 记录所有目的地。没有出现在目的地集合中的出发地就是起点，之后沿映射依次还原路线。 Follow-up 讨论了重复出发地、路线成环、多条不连通路线以及车票未全部使用等边界情况。 #互联网大厂 #agent #大厂人 #校招生 #春招#春招入口 #java编程 #大厂 #大模型面试 #互联网大厂实习",
+    "imageTranscripts": [
+      {
+        "file": "6a76b6cd000000002c0011a6_1.jpg",
+        "summary": "图片第1页：封面标题及一面第1-3题（第3题前半部分）",
+        "extractedText": "字节本地生活 AI Agent岗三轮技术面，贼难\n一面\n1. 做一下自我介绍，再讲一个你做过的 Agent 或 RAG 项目，你主要负责哪部分?\n2. 项目里的意图识别怎么做? 规则、分类模型和 LLM 路由分别有什么优缺点?\n3. 用户一句话里有多个意图，比如“查附近门店的"
+      },
+      {
+        "file": "6a76b6cd000000002c0011a6_2.jpg",
+        "summary": "图片第2页：一面续第3题及第4-8题（第8题前半部分）",
+        "extractedText": "套餐库存，再把结果发给朋友”，你怎么拆任务，保证不漏也不重复?\n4. LangChain 里的 Chain 和 Agent 有什么区别? 哪些场景你会明确选择 Chain，不用 Agent?\n5. `Retriever`、`DocumentCompressor` 和 `RunnablePassthrough` 在项目里分别解决什么问题?\n6. RAG 的 Chunk 大小和重叠窗口怎么定? 为什么不能只按固定字符数切分?\n7. Hybrid Search 怎么做? 向量检索和 BM25 的分数如何融合，Rerank 放在哪一层?\n8. Embedding 模型怎么选? 本地生活中的门店"
+      },
+      {
+        "file": "6a76b6cd000000002c0011a6_3.jpg",
+        "summary": "图片第3页：一面续第8题及第9-13题",
+        "extractedText": "名、菜品名、品牌别名和中英文混排怎么处理?\n9. Agent 调用订单、库存或优惠券工具时，如果生成了非法参数，怎么让它修复，而不是反复报错?\n10. Redis 在 Agent 系统里存什么? 会话上下文、分布式锁和检索缓存的过期时间怎么设置?\n11. MySQL 里的 Agent 执行轨迹怎么建表? 数据量上来以后，读写瓶颈怎么解决?\n12. 如果 Agent 服务出现 CPU 飙高或内存泄漏，你会先用哪些 Linux 命令排查?\n13. 最近用过哪些国产模型或推理框架? 在有限算力下部署 Agent，最容易卡在哪里?"
+      },
+      {
+        "file": "6a76b6cd000000002c0011a6_4.jpg",
+        "summary": "图片第4页：一面第14-15题及二面第1-3题",
+        "extractedText": "14. 手撕：输入一段用户对话，提取其中的多个意图标签，要求自己实现主要逻辑，不依赖现成分类库。\n15. 反问。\n二面\n1. 自我介绍，并讲一个你主导过的多 Agent 项目，能不能把整体拓扑画出来?\n2. LangGraph 的 State 为什么需要可序列化? 数据库连接、Socket 这类对象怎么处理?\n3. 普通边和条件边在 Agent 流程中分别怎么用? 执行中断后如何通过 Checkpoint 恢复?"
+      },
+      {
+        "file": "6a76b6cd000000002c0011a6_5.jpg",
+        "summary": "图片第5页：二面第4-9题（第9题前半部分）",
+        "extractedText": "4. Supervisor、Hierarchical 和 Peer-to-Peer 三种多 Agent 结构分别适合什么场景?\n5. 两个 Agent 给出的结论冲突时怎么处理? 你会选择投票、置信度判断还是人工介入?\n6. Agentic RAG 和普通 RAG 的边界在哪里? 什么时候值得让 Agent 自己决定是否继续检索?\n7. 长任务如何避免 Context Blowup? Summary Buffer 和 External Scratchpad 怎么选?\n8. Human-in-the-loop 在 LangGraph 中怎么实现? `interrupt_before`、Checkpoint 和人工超时如何配合?\n9. 固定 DAG 和 Agent 自主循环怎么放在同一条"
+      },
+      {
+        "file": "6a76b6cd000000002c0011a6_6.jpg",
+        "summary": "图片第6页：二面续第9题及第10-14题",
+        "extractedText": "业务链路中? 哪些步骤写死，哪些步骤交给模型?\n10. Kafka 或 RocketMQ 在 Agent 系统里承担什么角色? 是任务队列、事件总线还是审计流?\n11. 消息重复消费怎么办? 执行发券、退款或预约操作时如何保证幂等?\n12. Elasticsearch 存 RAG 正文还是元数据? 它和向量数据库怎么分工?\n13. Agent 上线前会测试哪些非功能指标? 如何统计尾延迟、工具失败率、循环次数和单次任务成本?\n14. 在 vLLM、SGLang 和自研适配层之间怎么选? 模型版本切换时如何避免影响线上请求?"
+      },
+      {
+        "file": "6a76b6cd000000002c0011a6_7.jpg",
+        "summary": "图片第7页：二面第15题手撕及三面第1-5题（第5题前半部分）",
+        "extractedText": "15. 手撕：实现一个简化的意图路由状态机，输入多轮对话，输出应该跳转的 Agent 及路由原因。\n三面\n1. 自我介绍，重点讲清楚你在项目里的职责边界。\n2. 你带人做过 Agent 项目吗? 团队有多少人，工期和模块是怎么拆的?\n3. 如果算法同学坚持做全自主 Agent，但你担心成本和可控性，怎么推动对方接受工作流约束?\n4. 项目做到一半突然增加图片、语音等多模态需求，你怎么保证进度，又不把原有链路全部推翻?\n5. 你怎么理解 Agent Harness? 它与"
+      },
+      {
+        "file": "6a76b6cd000000002c0011a6_8.jpg",
+        "summary": "图片第8页：三面续第5题及第6-10题",
+        "extractedText": "Orchestration、Scheduler 的边界在哪里?\n6. 上下文注入、错误隔离、状态持久化和可观测性这几块，你的项目哪一块最弱? 准备怎么补?\n7. 长任务执行到一半挂了，如何做到断点续跑? 恢复执行时怎么避免重复下单、发券或退款?\n8. 多租户场景下，商家知识库、会话上下文和工具权限怎么隔离? 算力紧张时如何排队和限流?\n9. 本地生活知识每天都在变化，门店营业时间、库存和活动下线后，增量索引与缓存失效怎么设计?\n10. 讲一个你在项目里判断失误或做得不够好的地方，后来怎么复盘和调整?"
+      },
+      {
+        "file": "6a76b6cd000000002c0011a6_9.jpg",
+        "summary": "图片第9页：三面第11-12题",
+        "extractedText": "11. 项目推进中和产品、算法或研发发生过分歧吗? 最后是怎么解决的?\n12. 为什么想做本地生活方向的 AI Agent? 你觉得这个场景最难落地的问题是什么?"
+      }
+    ],
+    "questions": [
+      {
+        "round": "一面",
+        "topic": "项目深挖",
+        "question": "做一下自我介绍，再讲一个你做过的 Agent 或 RAG 项目，你主要负责哪部分？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent 架构",
+        "question": "项目里的意图识别怎么做？规则、分类模型和 LLM 路由分别有什么优缺点？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent 架构",
+        "question": "用户一句话里有多个意图，比如“查附近门店的套餐库存，再把结果发给朋友”，你怎么拆任务，保证不漏也不重复？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent 架构",
+        "question": "LangChain 里的 Chain 和 Agent 有什么区别？哪些场景你会明确选择 Chain，不用 Agent？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "LLM/RAG/评测",
+        "question": "`Retriever`、`DocumentCompressor` 和 `RunnablePassthrough` 在项目里分别解决什么问题？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "LLM/RAG/评测",
+        "question": "RAG 的 Chunk 大小和重叠窗口怎么定？为什么不能只按固定字符数切分？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "LLM/RAG/评测",
+        "question": "Hybrid Search 怎么做？向量检索和 BM25 的分数如何融合，Rerank 放在哪一层？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "LLM/RAG/评测",
+        "question": "Embedding 模型怎么选？本地生活中的门店名、菜品名、品牌别名和中英文混排怎么处理？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent 架构",
+        "question": "Agent 调用订单、库存或优惠券工具时，如果生成了非法参数，怎么让它修复，而不是反复报错？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "后端/中间件",
+        "question": "Redis 在 Agent 系统里存什么？会话上下文、分布式锁和检索缓存的过期时间怎么设置？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "后端/中间件",
+        "question": "MySQL 里的 Agent 执行轨迹怎么建表？数据量上来以后，读写瓶颈怎么解决？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "OS/网络",
+        "question": "如果 Agent 服务出现 CPU 飙高或内存泄漏，你会先用哪些 Linux 命令排查？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent Infra",
+        "question": "最近用过哪些国产模型或推理框架？在有限算力下部署 Agent，最容易卡在哪里？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "算法手撕",
+        "question": "手撕：输入一段用户对话，提取其中的多个意图标签，要求自己实现主要逻辑，不依赖现成分类库。",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "二面",
+        "topic": "项目深挖",
+        "question": "自我介绍，并讲一个你主导过的多 Agent 项目，能不能把整体拓扑画出来？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "二面",
+        "topic": "Agent 架构",
+        "question": "LangGraph 的 State 为什么需要可序列化？数据库连接、Socket 这类对象怎么处理？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "二面",
+        "topic": "Agent 架构",
+        "question": "普通边和条件边在 Agent 流程中分别怎么用？执行中断后如何通过 Checkpoint 恢复？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "二面",
+        "topic": "Agent 架构",
+        "question": "Supervisor、Hierarchical 和 Peer-to-Peer 三种多 Agent 结构分别适合什么场景？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "二面",
+        "topic": "Agent 架构",
+        "question": "两个 Agent 给出的结论冲突时怎么处理？你会选择投票、置信度判断还是人工介入？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "二面",
+        "topic": "LLM/RAG/评测",
+        "question": "Agentic RAG 和普通 RAG 的边界在哪里？什么时候值得让 Agent 自己决定是否继续检索？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "二面",
+        "topic": "Agent 架构",
+        "question": "长任务如何避免 Context Blowup？Summary Buffer 和 External Scratchpad 怎么选？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "二面",
+        "topic": "Agent 架构",
+        "question": "Human-in-the-loop 在 LangGraph 中怎么实现？`interrupt_before`、Checkpoint 和人工超时如何配合？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "二面",
+        "topic": "Agent 架构",
+        "question": "固定 DAG 和 Agent 自主循环怎么放在同一条业务链路中？哪些步骤写死，哪些步骤交给模型？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "二面",
+        "topic": "后端/中间件",
+        "question": "Kafka 或 RocketMQ 在 Agent 系统里承担什么角色？是任务队列、事件总线还是审计流？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "二面",
+        "topic": "后端/中间件",
+        "question": "消息重复消费怎么办？执行发券、退款或预约操作时如何保证幂等？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "二面",
+        "topic": "LLM/RAG/评测",
+        "question": "Elasticsearch 存 RAG 正文还是元数据？它和向量数据库怎么分工？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "二面",
+        "topic": "Agent Infra",
+        "question": "Agent 上线前会测试哪些非功能指标？如何统计尾延迟、工具失败率、循环次数和单次任务成本？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "二面",
+        "topic": "Agent Infra",
+        "question": "在 vLLM、SGLang 和自研适配层之间怎么选？模型版本切换时如何避免影响线上请求？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "二面",
+        "topic": "算法手撕",
+        "question": "手撕：实现一个简化的意图路由状态机，输入多轮对话，输出应该跳转的 Agent 及路由原因。",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "三面",
+        "topic": "项目深挖",
+        "question": "自我介绍，重点讲清楚你在项目里的职责边界。",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "三面",
+        "topic": "HR/复盘",
+        "question": "你带人做过 Agent 项目吗？团队有多少人，工期和模块是怎么拆的？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "三面",
+        "topic": "HR/复盘",
+        "question": "如果算法同学坚持做全自主 Agent，但你担心成本和可控性，怎么推动对方接受工作流约束？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "三面",
+        "topic": "系统设计",
+        "question": "项目做到一半突然增加图片、语音等多模态需求，你怎么保证进度，又不把原有链路全部推翻？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "三面",
+        "topic": "Agent Infra",
+        "question": "你怎么理解 Agent Harness？它与 Orchestration、Scheduler 的边界在哪里？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "三面",
+        "topic": "项目深挖",
+        "question": "上下文注入、错误隔离、状态持久化和可观测性这几块，你的项目哪一块最弱？准备怎么补？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "三面",
+        "topic": "Agent Infra",
+        "question": "长任务执行到一半挂了，如何做到断点续跑？恢复执行时怎么避免重复下单、发券或退款？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "三面",
+        "topic": "系统设计",
+        "question": "多租户场景下，商家知识库、会话上下文和工具权限怎么隔离？算力紧张时如何排队和限流？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "三面",
+        "topic": "系统设计",
+        "question": "本地生活知识每天都在变化，门店营业时间、库存和活动下线后，增量索引与缓存失效怎么设计？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "三面",
+        "topic": "HR/复盘",
+        "question": "讲一个你在项目里判断失误或做得不够好的地方，后来怎么复盘和调整？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "三面",
+        "topic": "HR/复盘",
+        "question": "项目推进中和产品、算法或研发发生过分歧吗？最后是怎么解决的？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "三面",
+        "topic": "HR/复盘",
+        "question": "为什么想做本地生活方向的 AI Agent？你觉得这个场景最难落地的问题是什么？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "HR/复盘",
+        "question": "（正文 Round 1 BQ）讲一次简化复杂系统的经历；当用户体验和业务指标冲突时如何取舍？（追问技术选型和取舍依据）",
+        "source": "text",
+        "candidateNotes": "原帖正文与图片完全无关（正文为另一场四轮常规 SWE 面试）。正文参考回答：用 STAR 讲了推荐流去重服务优化，通过调整架构和缓存策略降低接口延迟与系统负载，并用优化前后数据对比说明效果。"
+      },
+      {
+        "round": "二面",
+        "topic": "算法手撕",
+        "question": "（正文 Round 2 Coding）计算棋子在棋盘上的可达位置，分三步：第一步实现皇后移动（沿横、竖和对角线扫描）；第二步加入障碍物，遇障碍物后立即停止；第三步支持 Queen、Bishop 和 Rook，根据 pieceType 配置不同方向并共用扫描逻辑。",
+        "source": "text",
+        "candidateNotes": "原帖正文与图片无关。正文参考解法：HashSet 保存障碍物坐标 O(b)，方向扫描 O(n)，总时间复杂度 O(n+b)。"
+      },
+      {
+        "round": "三面",
+        "topic": "系统设计",
+        "question": "（正文 Round 3 System Design 题1）广告事件聚合：广告事件包含 adId 和 servingId，用户事件包含 servingId、点击或曝光行为以及地区，要求按 (adId, action, region) 生成 Dashboard。",
+        "source": "text",
+        "candidateNotes": "原帖正文与图片无关。正文方案：Kafka 接收事件，Flink 完成流式 Join 和聚合，Redis 保存 servingId 映射，结果写入 OLAP 数据库。"
+      },
+      {
+        "round": "三面",
+        "topic": "系统设计",
+        "question": "（正文 Round 3 System Design 题2）商品目录批量上传，单次最多 50 万件商品。",
+        "source": "text",
+        "candidateNotes": "原帖正文与图片无关。正文方案：先上传文件到对象存储，通过任务 ID 异步解析、校验和批量入库，客户端可查询进度并重试失败数据；复盘提醒数据库选型前先问清读取频率、更新方式和一致性要求。"
+      },
+      {
+        "round": "通用",
+        "topic": "算法手撕",
+        "question": "（正文 Round 4 Coding）给出一组被打乱的车票，每张票记录出发地和目的地，要求恢复完整路线。Follow-up：重复出发地、路线成环、多条不连通路线以及车票未全部使用等边界情况。",
+        "source": "text",
+        "candidateNotes": "原帖正文与图片无关。正文解法：Map 保存出发地到目的地映射，Set 记录所有目的地，不在目的地集合中的出发地为起点，随后沿映射依次还原路线。"
+      }
+    ],
+    "takeaways": "【真实性告警：判定为非真实单场个人面经】1) 图文严重拼凑不符：9张配图展示的是“字节本地生活 AI Agent 岗三轮技术面”（一面15题、二面15题、三面12题），但正文却是完全无关的四轮常规 SWE 面试（Round 1 BQ 推荐流去重、Round 2 棋盘棋子 Coding、Round 3 广告聚合与50万商品批量上传 System Design、Round 4 车票路线还原 Coding）；2) 配图呈现明显 AI 生成/题库模板特征，包含未渲染的 Markdown 反引号（如 `Retriever`、`DocumentCompressor`、`RunnablePassthrough`、`interrupt_before`），题目高度工整且无任何个人作答或结果信息，同时三面问“带人做项目/拆工期”与帖子所打的 #校招生 #春招 #互联网大厂实习 标签矛盾。虽非真实面经，所有图文题目均已完整转录留档供参考。",
+    "isAuthenticInterview": false
+  },
+  {
+    "seq": 10,
+    "noteId": "6ac1c263000000000a020b3d",
+    "category": "Agent 开发",
+    "company": "腾讯",
+    "role": "Agent 开发日常实习一面",
+    "outcome": "未知",
+    "title": "腾讯日常实习agent开发一面面经",
+    "author": "屁瓜",
+    "likes": "451",
+    "published_at": "2026-10-04",
+    "url": "https://www.xiaohongshu.com/search_result/6ac1c263000000000a020b3d?xsec_token=ABAYBns3Y1gmbf7qFR4EYNRCMceoxggj9lL-iZ1pYmamI=&xsec_source=",
+    "imageCount": 1,
+    "noteBodyText": "1.请先做一下自我介绍。 2.你这个生活服务平台，从用户在页面点击，到后端处理、数据库存储，再到结果返回，整个数据流向是怎样的？ 3.你可以简单讲一下 HTTP 协议吗？ 4.HTTPS 主要解决什么问题？为什么要使用 HTTPS？它和 HTTP 有什么区别？ 5.你们后端是直接访问 MySQL，还是中间还有 Redis、消息队列等？整个系统的层次是怎么构建的？ 6.如果出现缓存雪崩，你会怎么处理？ 7.如果系统以后除了优惠券，还需要接入优惠包等其他业务形态，你会怎么设计，支持不同场景的接入？ 8.如果 APP 的 1.0、2.0 等多个版本同时存在，但后台只有一套服务，你会怎么处理不同版本的兼容问题？ 9.如果 2.0 版本的数据库增加了字段或者新表，怎么保证 1.0 版本还能正常运行？ 10.如果不同服务的登录体系、权限要求和权限粒度都不一样，你会怎么在当前系统中支持？ 11.如果要设计一套完整的角色权限体系，包括普通用户、商家、超级管理员等角色，你会怎么设计？ 12.你这个 Java 本地 AI Agent 是怎么一步一步搭建起来的？ 13.如果已经进行了很多轮对话，中途从模型 A 切换到模型 B，怎么保证上下文和任务还能继续？ 14.为什么需要 MCP？MCP 主要解决什么场景和问题？ 15.MCP 在 Agent 的生命周期中什么时候加载、发现并注册工具？ 16.你怎么理解 Skill？为什么会出现 Skill？它主要解决什么场景？如果接入你的编程助手，要怎么装载？ 17.怎样让大模型更好地识别用户意图，并正确触发对应的 Skill？ 18.如果 Skill 后续会不断增加、更换，除了写在 System Prompt 里，还有什么方式可以让模型正确找到和使用 Skill？ 19.如果让你设计一个多业务方接入的日志分析与异常告警系统，你会怎么设计整个系统？ 20.在日志分析阶段，不同业务场景的业务逻辑和错误含义不同，怎么利用大模型针对不同业务进行分析？ 21.如果要接入 10 个、20 个业务方，不同业务的 Skill 应该由平台方来写，还是业务方来提供？ 22.如果业务方把代码库也接入系统，你会怎么结合代码库去分析和定位日志中的异常？ 23.如果一个业务由四五个微服务、多个代码仓库组成，一个异常可能跨多个仓库，怎么分析这些仓库之间的关系？同时，如果代码量达到十万行、目录嵌套七八层，怎么解决检索效率和定位困难的问题？ 这次面试体验很好，面试官很年轻很健谈，对于问的问题给了很好的反馈启发，对于磕绊的问题也很耐心地解释和引导，和上次字节面试体验完全不同。#面经 #大厂",
+    "imageTranscripts": [
+      {
+        "file": "6ac1c263000000000a020b3d_1.jpg",
+        "summary": "原子笔记长图：按七大模块整理腾讯 agent 开发一面全部24道题（比正文多出第24题）",
+        "extractedText": "腾讯 agent 开发一面\n一、开场与后端基础\n1.请先做一下自我介绍。\n2.你这个生活服务平台，从用户在页面点击，到后端处理、数据库存储，再到结果返回，整个数据流向是怎样的？\n3.你可以简单讲一下 HTTP 协议吗？\n4.HTTPS 主要解决什么问题？为什么要使用 HTTPS？它和 HTTP 有什么区别？\n5.你们后端是直接访问 MySQL，还是中间还有 Redis、消息队列等？整个系统的层次是怎么构建的？\n6.如果出现缓存雪崩，你会怎么处理？\n二、后端系统设计与权限\n7.如果系统以后除了优惠券，还需要接入优惠包等其他业务形态，你会怎么设计，支持不同场景的接入？\n8.如果 APP 的 1.0、2.0 等多个版本同时存在，但后台只有一套服务，你会怎么处理不同版本的兼容问题？\n9.如果 2.0 版本的数据库增加了字段或者新表，怎么保证 1.0 版本还能正常运行？\n10.如果不同服务的登录体系、权限要求和权限粒度都不一样，你会怎么在当前系统中支持？\n11.如果要设计一套完整的角色权限体系，包括普通用户、商家、超级管理员等角色，你会怎么设计？\n三、Agent 核心架构与模型切换\n12.你这个 Java 本地 AI Agent 是怎么一步一步搭建起来的？\n13.如果已经进行了很多轮对话，中途从模型 A 切换到模型 B，怎么保证上下文和任务还能继续？\n四、MCP 与 Skill\n14.为什么需要 MCP？MCP 主要解决什么场景和问题？\n15.MCP 在 Agent 的生命周期中什么时候加载、发现并注册工具？\n16.你怎么理解 Skill？为什么会出现 Skill？它主要解决什么场景？如果接入你的编程助手，要怎么装载？\n17.怎样让大模型更好地识别用户意图，并正确触发对应的 Skill？\n18.如果 Skill 后续会不断增加、更换，除了写在 System Prompt 里，还有什么方式可以让模型正确找到和使用 Skill？\n五、日志分析与 AI 系统设计\n19.如果让你设计一个多业务方接入的日志分析与异常告警系统，你会怎么设计整个系统？\n20.在日志分析阶段，不同业务场景的业务逻辑和错误含义不同，怎么利用大模型针对不同业务进行分析？\n21.如果要接入 10 个、20 个业务方，不同业务的 Skill 应该由平台方来写，还是业务方来提供？\n六、RAG、代码库与异常定位\n22.如果业务方把代码库也接入系统，你会怎么结合代码库去分析和定位日志中的异常？\n23.如果一个业务由四五个微服务、多个代码仓库组成，一个异常可能跨多个仓库，怎么分析这些仓库之间的关系？同时，如果代码量达到十万行、目录嵌套七八层，怎么解决检索效率和定位困难的问题？\n七、大模型与 Agent 工程认知\n24.你认为大模型本质上是不是一个预测模型？\n来自原子笔记"
+      }
+    ],
+    "questions": [
+      {
+        "round": "一面",
+        "topic": "项目深挖",
+        "question": "你这个生活服务平台，从用户在页面点击，到后端处理、数据库存储，再到结果返回，整个数据流向是怎样的？",
+        "source": "both",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "OS/网络",
+        "question": "你可以简单讲一下 HTTP 协议吗？",
+        "source": "both",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "OS/网络",
+        "question": "HTTPS 主要解决什么问题？为什么要使用 HTTPS？它和 HTTP 有什么区别？",
+        "source": "both",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "后端/中间件",
+        "question": "你们后端是直接访问 MySQL，还是中间还有 Redis、消息队列等？整个系统的层次是怎么构建的？",
+        "source": "both",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "后端/中间件",
+        "question": "如果出现缓存雪崩，你会怎么处理？",
+        "source": "both",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "系统设计",
+        "question": "如果系统以后除了优惠券，还需要接入优惠包等其他业务形态，你会怎么设计，支持不同场景的接入？",
+        "source": "both",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "系统设计",
+        "question": "如果 APP 的 1.0、2.0 等多个版本同时存在，但后台只有一套服务，你会怎么处理不同版本的兼容问题？",
+        "source": "both",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "后端/中间件",
+        "question": "如果 2.0 版本的数据库增加了字段或者新表，怎么保证 1.0 版本还能正常运行？",
+        "source": "both",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "系统设计",
+        "question": "如果不同服务的登录体系、权限要求和权限粒度都不一样，你会怎么在当前系统中支持？",
+        "source": "both",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "系统设计",
+        "question": "如果要设计一套完整的角色权限体系，包括普通用户、商家、超级管理员等角色，你会怎么设计？",
+        "source": "both",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "项目深挖",
+        "question": "你这个 Java 本地 AI Agent 是怎么一步一步搭建起来的？",
+        "source": "both",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent 架构",
+        "question": "如果已经进行了很多轮对话，中途从模型 A 切换到模型 B，怎么保证上下文和任务还能继续？",
+        "source": "both",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent 架构",
+        "question": "为什么需要 MCP？MCP 主要解决什么场景和问题？",
+        "source": "both",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent Infra",
+        "question": "MCP 在 Agent 的生命周期中什么时候加载、发现并注册工具？",
+        "source": "both",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent 架构",
+        "question": "你怎么理解 Skill？为什么会出现 Skill？它主要解决什么场景？如果接入你的编程助手，要怎么装载？",
+        "source": "both",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent 架构",
+        "question": "怎样让大模型更好地识别用户意图，并正确触发对应的 Skill？",
+        "source": "both",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent 架构",
+        "question": "如果 Skill 后续会不断增加、更换，除了写在 System Prompt 里，还有什么方式可以让模型正确找到和使用 Skill？",
+        "source": "both",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "系统设计",
+        "question": "如果让你设计一个多业务方接入的日志分析与异常告警系统，你会怎么设计整个系统？",
+        "source": "both",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent 架构",
+        "question": "在日志分析阶段，不同业务场景的业务逻辑和错误含义不同，怎么利用大模型针对不同业务进行分析？",
+        "source": "both",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent 架构",
+        "question": "如果要接入 10 个、20 个业务方，不同业务的 Skill 应该由平台方来写，还是业务方来提供？",
+        "source": "both",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "LLM/RAG/评测",
+        "question": "如果业务方把代码库也接入系统，你会怎么结合代码库去分析和定位日志中的异常？",
+        "source": "both",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "LLM/RAG/评测",
+        "question": "如果一个业务由四五个微服务、多个代码仓库组成，一个异常可能跨多个仓库，怎么分析这些仓库之间的关系？同时，如果代码量达到十万行、目录嵌套七八层，怎么解决检索效率和定位困难的问题？",
+        "source": "both",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "LLM/RAG/评测",
+        "question": "你认为大模型本质上是不是一个预测模型？",
+        "source": "image",
+        "candidateNotes": "该题仅出现在原子笔记长图末尾“七、大模型与 Agent 工程认知”中，正文未收录。"
+      }
+    ],
+    "takeaways": "非常扎实且体验极佳的腾讯日常实习 Agent 开发一面：前半场从候选人的生活服务平台项目切入，考察网络基础、缓存雪崩、多业务扩展、多版本 API/DB 兼容与多租户/角色权限体系；后半场深度考察 Java 本地 AI Agent 架构、多轮对话跨模型切换、MCP 生命周期、Skill 装载/意图触发/动态发现机制，以及高阶场景题（多业务方日志分析与告警、跨多微服务十万行代码库异常定位）和大模型本质认知（仅图片补充第24题）。作者反馈面试官年轻健谈、启发与引导性强，体验远好于之前的字节面试。",
+    "isAuthenticInterview": true
+  },
+  {
+    "seq": 11,
+    "noteId": "6af321cd000000002a00e63c",
+    "category": "Agent 开发",
+    "company": "腾讯 WXG",
+    "role": "Agent 开发实习（三面）",
+    "outcome": "凉经",
+    "title": "腾讯wxg agent开发实习，三面凉经",
+    "author": "AI Love",
+    "likes": "115",
+    "published_at": "2026-11-10",
+    "url": "https://www.xiaohongshu.com/search_result/6af321cd000000002a00e63c?xsec_token=ABh-2oaI9ZPsBAVybaC8-goR4xa8NfXd8BPPxn15fSLu4=&xsec_source=",
+    "imageCount": 4,
+    "noteBodyText": "如图凉两#面试经验howto #秋招邪修版 #24h新鲜面经",
+    "imageTranscripts": [
+      {
+        "file": "6af321cd000000002a00e63c_1.jpg",
+        "summary": "标题及项目拷打第1-4题（Agent Harness 架构、与 DeepSeek Harness 对比、任务完成判定与评估指标）",
+        "extractedText": "腾讯wxg agent开发实习，三面凉了。\n\n项目拷打\n1. harness有几层，怎么构成的？\n2. 你做的harness和deepseek harness有什么区别，优势在哪，为什么做？\n3. 怎么判断一个任务是否完成？只是人工吗？\n4. 这个harness系统你用了哪些指标？"
+      },
+      {
+        "file": "6af321cd000000002a00e63c_2.jpg",
+        "summary": "项目拷打第5-10题前半（长程任务恢复、Agent vs Workflow、测试集构建、云端容错、延迟优化、QPS 扩容）",
+        "extractedText": "5. 长程任务是如何恢复的？如何保证数据一致？\n6. 你这个看着像workflow，agent有什么用？\n7. 你如何构建一个数据集来测试？怎么测试？观察哪些？怎么判断？\n8. 如果上线到云端，云端挂掉了，怎么继续任务？怎么状态一致？\n9. 具体说说各个阶段的延迟？如何降低延迟？\n10. 假设系统QPS是500，怎么设计"
+      },
+      {
+        "file": "6af321cd000000002a00e63c_3.jpg",
+        "summary": "项目拷打第10题后半及第11-15题（QPS 提升到 800、MCP 工具采纳问题、单机改多用户、高并发设计、业务项目需求满足、推理框架认识）",
+        "extractedText": "agent系统提升到800?\n11. 用户不愿意使用你提供的mcp工具，可能有哪些原因？\n12. 你做的是单机系统，假设有多个用户要来访问这个agent系统，应该怎么处理？\n13. 怎么提高agent系统的并发数？\n14. 说说你做过的agent业务项目，你是怎么满足客户需求的？\n15. 说说你对agent常用推理框架的认识"
+      },
+      {
+        "file": "6af321cd000000002a00e63c_4.jpg",
+        "summary": "后端拷打第1-6题（语言栈、Java/Python GC、Python 队列阻塞、HTTP/HTTPS、WebSocket 与 HTTP 双向通信）",
+        "extractedText": "后端拷打\n1. 你会go、rust、c++吗？\n2. java和python的垃圾回收机制有什么区别？\n3. python的队列阻塞了该怎么办？\n4. http和https有什么区别？\n5. websocket的原理？和http的区别？\n6. 如果我要http像websocket一样双向通信怎么做？"
+      }
+    ],
+    "questions": [
+      {
+        "round": "三面",
+        "topic": "Agent Infra",
+        "question": "harness有几层，怎么构成的？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "三面",
+        "topic": "Agent Infra",
+        "question": "你做的harness和deepseek harness有什么区别，优势在哪，为什么做？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "三面",
+        "topic": "Agent 架构",
+        "question": "怎么判断一个任务是否完成？只是人工吗？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "三面",
+        "topic": "LLM/RAG/评测",
+        "question": "这个harness系统你用了哪些指标？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "三面",
+        "topic": "Agent Infra",
+        "question": "长程任务是如何恢复的？如何保证数据一致？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "三面",
+        "topic": "Agent 架构",
+        "question": "你这个看着像workflow，agent有什么用？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "三面",
+        "topic": "LLM/RAG/评测",
+        "question": "你如何构建一个数据集来测试？怎么测试？观察哪些？怎么判断？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "三面",
+        "topic": "系统设计",
+        "question": "如果上线到云端，云端挂掉了，怎么继续任务？怎么状态一致？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "三面",
+        "topic": "Agent Infra",
+        "question": "具体说说各个阶段的延迟？如何降低延迟？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "三面",
+        "topic": "系统设计",
+        "question": "假设系统QPS是500，怎么设计agent系统提升到800？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "三面",
+        "topic": "Agent 架构",
+        "question": "用户不愿意使用你提供的mcp工具，可能有哪些原因？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "三面",
+        "topic": "系统设计",
+        "question": "你做的是单机系统，假设有多个用户要来访问这个agent系统，应该怎么处理？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "三面",
+        "topic": "系统设计",
+        "question": "怎么提高agent系统的并发数？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "三面",
+        "topic": "项目深挖",
+        "question": "说说你做过的agent业务项目，你是怎么满足客户需求的？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "三面",
+        "topic": "Agent Infra",
+        "question": "说说你对agent常用推理框架的认识",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "三面",
+        "topic": "后端/中间件",
+        "question": "你会go、rust、c++吗？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "三面",
+        "topic": "后端/中间件",
+        "question": "java和python的垃圾回收机制有什么区别？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "三面",
+        "topic": "后端/中间件",
+        "question": "python的队列阻塞了该怎么办？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "三面",
+        "topic": "OS/网络",
+        "question": "http和https有什么区别？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "三面",
+        "topic": "OS/网络",
+        "question": "websocket的原理？和http的区别？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "三面",
+        "topic": "OS/网络",
+        "question": "如果我要http像websocket一样双向通信怎么做？",
+        "source": "image",
+        "candidateNotes": ""
+      }
+    ],
+    "takeaways": "腾讯 WXG Agent 开发实习三面凉经，正文仅写「如图凉两」，全部 21 题均在图片中。上半场高强度拷打 Agent Harness 工程化落地能力（分层架构、与 DeepSeek Harness 差异、任务完成判定、指标与测试集、长程任务恢复与云端容灾状态一致、延迟拆解、QPS 500 提升至 800、单机转多租户高并发、MCP 工具采纳原因及推理框架认知），下半场补问后端与网络基础（Go/Rust/C++ 语言栈、Java vs Python GC、Python 队列阻塞、HTTP/HTTPS、WebSocket 原理及 HTTP 双向通信方案）。",
+    "isAuthenticInterview": true
+  },
+  {
+    "seq": 12,
+    "noteId": "6b0d6a530000000009021704",
+    "category": "Agent 开发",
+    "company": "阿里（淘天）",
+    "role": "Agent 开发实习（一面）",
+    "outcome": "凉经",
+    "title": "阿里agent开发实习一面凉经",
+    "author": "黄毛哥布林",
+    "likes": "235",
+    "published_at": "2026-11-30",
+    "url": "https://www.xiaohongshu.com/search_result/6b0d6a530000000009021704?xsec_token=ABLyLg1LsubXF1mS6HEAv0-IBKllYdC1C5uuXfBaBEn54=&xsec_source=",
+    "imageCount": 4,
+    "noteBodyText": "主要暴露的问题是自己对算法的细节记不牢，RRF 公式权重和 F1 计算方式被追问时讲不清楚。同时工程可靠性考虑不足，Redis 与向量库的数据一致性、Redis 宕机后的恢复方案都没有设计；还有就是评测也不够严谨，数据集全靠自己编造 #凉经 #面试复盘 #淘天实习 #agent开发",
+    "imageTranscripts": [
+      {
+        "file": "6b0d6a530000000009021704_1.jpg",
+        "summary": "封面图：阿里 agent 开发实习一面凉经",
+        "extractedText": "阿里agent开发\n实习一面凉经\n右划查看全文"
+      },
+      {
+        "file": "6b0d6a530000000009021704_2.jpg",
+        "summary": "一面第1-7题前半（自我介绍、项目真实性、Skill 生命周期与去重冲突检测、Skill 测评与 replay 上线决策、三级记忆架构流转）",
+        "extractedText": "1. 自我介绍\n2. 这两个项目都是你自己线下练手的项目，是真实做的还是设想的？\n3. Coding Agent 项目：一个 Skill 从用户反馈中被发现，到最后写入、合并再到丢弃，完整生命周期是怎样的？每一步的大致步骤和判断逻辑？\n4. 维护器判断两个 Skill 是否重复 / 冲突时，用什么相似度阈值去做判断？\n5. 现在做 Skill 测评的核心关注点是哪些？\n6. 如果一个 Skill 在 replay 时得分 60%，会考虑上线试用吗？做这个决策时核心关注点是哪些方面？\n7. 三级记忆架构（Redis 工作记忆、情景记忆、用户画像）之间数据是怎么流传的？什么时候触发从工作记忆写入情景记"
+      },
+      {
+        "file": "6b0d6a530000000009021704_3.jpg",
+        "summary": "一面第7题后半及第8-13题（记忆压缩策略与评估、长对话指代定位、Redis 与 ChromaDB 一致性、Redis 宕机恢复、加权 RRF 公式、测试集构造）",
+        "extractedText": "忆？\n8. 记忆压缩具体是哪种策略？压缩之后有没有做过相关评估？关键节点信息有没有丢失？\n9. 长对话后期用户提出 \"上面给的方案不行\"，系统怎么定位 \"上次的方案\" 是哪个场景、哪一次的？\n10. 数据同步过程中，怎么保证 Redis 和 ChromaDB 的数据是一致的？\n11. 工作记忆直接用 Redis 存，如果 Redis 挂了，工作记忆有没有什么恢复方案？\n12. 加权 RRF 的具体公式是什么？权重是怎么确定的？\n13. 测试数据集是怎么构造的？原始知识库文档从哪里来？构造的是单一意图还是复合意图？"
+      },
+      {
+        "file": "6b0d6a530000000009021704_4.jpg",
+        "summary": "一面第14-19题（端到端成功率判定、熔断器状态机、客服系统工具熔断保护、LongMemo 500 题记忆评测与 F1、记忆机制 vs BM25、关键信息丢失评测维度设计）",
+        "extractedText": "14. 端到端成功率的标准是怎么判定的？\n15. 熔断器的状态机是怎么设计的？\n16. 客服系统里面，具体有哪些工具需要做这种熔断保护？\n17. 记忆评测在 LongMemo 500 题长对话上做过，基准到底评的是什么能力？F1 的具体计算方式是怎样的？\n18. 按照评测来看，记忆机制相比 BM25 有优势，本质优势体现在哪里？\n19. 如果让你增加一个评测维度来衡量记忆有没有丢掉关键信息，你会怎么设计？"
+      }
+    ],
+    "questions": [
+      {
+        "round": "一面",
+        "topic": "HR/复盘",
+        "question": "自我介绍",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "项目深挖",
+        "question": "这两个项目都是你自己线下练手的项目，是真实做的还是设想的？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent 架构",
+        "question": "Coding Agent 项目：一个 Skill 从用户反馈中被发现，到最后写入、合并再到丢弃，完整生命周期是怎样的？每一步的大致步骤和判断逻辑？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent 架构",
+        "question": "维护器判断两个 Skill 是否重复 / 冲突时，用什么相似度阈值去做判断？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "LLM/RAG/评测",
+        "question": "现在做 Skill 测评的核心关注点是哪些？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "LLM/RAG/评测",
+        "question": "如果一个 Skill 在 replay 时得分 60%，会考虑上线试用吗？做这个决策时核心关注点是哪些方面？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent 架构",
+        "question": "三级记忆架构（Redis 工作记忆、情景记忆、用户画像）之间数据是怎么流传的？什么时候触发从工作记忆写入情景记忆？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent 架构",
+        "question": "记忆压缩具体是哪种策略？压缩之后有没有做过相关评估？关键节点信息有没有丢失？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent 架构",
+        "question": "长对话后期用户提出 \"上面给的方案不行\"，系统怎么定位 \"上次的方案\" 是哪个场景、哪一次的？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "后端/中间件",
+        "question": "数据同步过程中，怎么保证 Redis 和 ChromaDB 的数据是一致的？",
+        "source": "both",
+        "candidateNotes": "挂因之一：工程可靠性考虑不足，Redis 与向量库的数据一致性没有设计。"
+      },
+      {
+        "round": "一面",
+        "topic": "后端/中间件",
+        "question": "工作记忆直接用 Redis 存，如果 Redis 挂了，工作记忆有没有什么恢复方案？",
+        "source": "both",
+        "candidateNotes": "挂因之一：工程可靠性考虑不足，Redis 宕机后的恢复方案没有设计。"
+      },
+      {
+        "round": "一面",
+        "topic": "LLM/RAG/评测",
+        "question": "加权 RRF 的具体公式是什么？权重是怎么确定的？",
+        "source": "both",
+        "candidateNotes": "挂因之一：对算法细节记不牢，RRF 公式权重被追问时讲不清楚。"
+      },
+      {
+        "round": "一面",
+        "topic": "LLM/RAG/评测",
+        "question": "测试数据集是怎么构造的？原始知识库文档从哪里来？构造的是单一意图还是复合意图？",
+        "source": "both",
+        "candidateNotes": "挂因之一：评测不够严谨，数据集全靠自己编造。"
+      },
+      {
+        "round": "一面",
+        "topic": "LLM/RAG/评测",
+        "question": "端到端成功率的标准是怎么判定的？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent Infra",
+        "question": "熔断器的状态机是怎么设计的？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "项目深挖",
+        "question": "客服系统里面，具体有哪些工具需要做这种熔断保护？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "LLM/RAG/评测",
+        "question": "记忆评测在 LongMemo 500 题长对话上做过，基准到底评的是什么能力？F1 的具体计算方式是怎样的？",
+        "source": "both",
+        "candidateNotes": "挂因之一：对算法/指标细节记不牢，F1 计算方式被追问时讲不清楚。"
+      },
+      {
+        "round": "一面",
+        "topic": "LLM/RAG/评测",
+        "question": "按照评测来看，记忆机制相比 BM25 有优势，本质优势体现在哪里？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "LLM/RAG/评测",
+        "question": "如果让你增加一个评测维度来衡量记忆有没有丢掉关键信息，你会怎么设计？",
+        "source": "image",
+        "candidateNotes": ""
+      }
+    ],
+    "takeaways": "阿里（淘天）Agent 开发实习一面凉经，全程围绕简历中的 Coding Agent（Skill 生命周期与评测）和三级记忆架构/客服系统项目极限深挖。候选人复盘三大核心挂因：1）算法与评测指标细节不扎实（加权 RRF 公式与权重确定、LongMemo 评测的 F1 计算方式讲不清楚）；2）工程可靠性缺失（Redis 与 ChromaDB 数据一致性、Redis 宕机后工作记忆恢复方案均未设计）；3）评测不严谨（测试数据集全靠自己编造）。",
+    "isAuthenticInterview": true
+  },
+  {
+    "seq": 13,
+    "noteId": "6acc4c530000000015011b68",
+    "category": "Agent 开发",
+    "company": "美团",
+    "role": "Agent 开发（秋招一面）",
+    "outcome": "未知",
+    "title": "美团Agent一面",
+    "author": "土豆天使怒种西红柿",
+    "likes": "237",
+    "published_at": "2026-10-12",
+    "url": "https://www.xiaohongshu.com/search_result/6acc4c530000000015011b68?xsec_token=AB2VT8rGuxzm-n1wOiEiIdCcF9ho9xiRHzIKuD8Hi4BTU=&xsec_source=",
+    "imageCount": 1,
+    "noteBodyText": "⌛️1h10min 1. 可以详细介绍一下项目：项目场景、设计方案、开发内容？ 2. 选取一个真实问题单，完整描述从Agent接收输入，走完全流程，到产出最终结果的整条链路？ 3. 测试报告/测试用例设计，如何判断符合本次新需求改动？新功能无历史问题单，怎么设计测试用例？ 4. 需求文档、技术方案为什么没有作为输入信息纳入系统？ 5. 最终产出的报告只是文本，是否会执行真实测试？哪些环节需要人工确认？ 6. 问题单信息如何持续积累、迭代更新？测试执行失败后的结果如何回流到问题单系统？ 7. 提到将测试用例设计耗时从1小时压缩到3分钟，耗时瓶颈在哪，哪些环节快、哪些慢？ 8. 项目使用Python+FastAPI，数据库层如何接入？数据库表是否由你设计？ 9. 两个QA同时输入相同查询，Agent给出的报告是否一致？ 10. 整体Agent流程使用workflow，为什么该场景适合workflow？Agent执行流程有哪些形式，相互差异是什么？ 11. 外部环境、参数变化，会不会导致相同测试任务执行结果不一样？如何处理？ 12. Agent项目2，对比项目1，在Agent设计层面有什么差异？ 13. 你主要负责哪些模块、哪些具体开发工作？ 14. 项目里封装了CLI工具，介绍下CLI的实际开发内容？ 15. 为什么要把skill/工具执行流程封装成CLI，这种方案有什么好处？ 16. 用户输入不完整的信息，系统如何校验、补全参数并继续执行？哪些参数必须用户确认？ 17. 残缺信息无法唯一确定资源，系统如何选择？ 18. 讲讲你对skill的理解，skill只包含流程说明，还是包含完整设计？ 19. 项目3整体架构、模块分层？ 20. 该项目存储层如何设计？ 21. Skill、MCP、Function Calling、Workflow、SubAgent，分别解决什么问题，你在项目中如何组合使用？ 22. 介绍下AICoding笔试题，拿到题目后如何解读、实现？ 23. Agent开发中，知识维护、记忆模块（短期/长期记忆）你是怎么考虑设计的？ 24. Redis在Java开发中的作用、适用场景，底层原理考量？ 25. 你通过哪些渠道学习AI、Java相关知识，如何跟进技术发展？ 26. 岗位base，城市方面有没有特殊需求？ #面经 #秋招 #秋招有路子",
+    "imageTranscripts": [
+      {
+        "file": "6acc4c530000000015011b68_1.jpg",
+        "summary": "纯标题封面图：美团Agent 一面",
+        "extractedText": "Text Note\n美团Agent\n一面"
+      }
+    ],
+    "questions": [
+      {
+        "round": "一面",
+        "topic": "项目深挖",
+        "question": "可以详细介绍一下项目：项目场景、设计方案、开发内容？",
+        "source": "text",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "项目深挖",
+        "question": "选取一个真实问题单，完整描述从Agent接收输入，走完全流程，到产出最终结果的整条链路？",
+        "source": "text",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "项目深挖",
+        "question": "测试报告/测试用例设计，如何判断符合本次新需求改动？新功能无历史问题单，怎么设计测试用例？",
+        "source": "text",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "项目深挖",
+        "question": "需求文档、技术方案为什么没有作为输入信息纳入系统？",
+        "source": "text",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "项目深挖",
+        "question": "最终产出的报告只是文本，是否会执行真实测试？哪些环节需要人工确认？",
+        "source": "text",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "项目深挖",
+        "question": "问题单信息如何持续积累、迭代更新？测试执行失败后的结果如何回流到问题单系统？",
+        "source": "text",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "项目深挖",
+        "question": "提到将测试用例设计耗时从1小时压缩到3分钟，耗时瓶颈在哪，哪些环节快、哪些慢？",
+        "source": "text",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "后端/中间件",
+        "question": "项目使用Python+FastAPI，数据库层如何接入？数据库表是否由你设计？",
+        "source": "text",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent 架构",
+        "question": "两个QA同时输入相同查询，Agent给出的报告是否一致？",
+        "source": "text",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent 架构",
+        "question": "整体Agent流程使用workflow，为什么该场景适合workflow？Agent执行流程有哪些形式，相互差异是什么？",
+        "source": "text",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent 架构",
+        "question": "外部环境、参数变化，会不会导致相同测试任务执行结果不一样？如何处理？",
+        "source": "text",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "项目深挖",
+        "question": "Agent项目2，对比项目1，在Agent设计层面有什么差异？",
+        "source": "text",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "项目深挖",
+        "question": "你主要负责哪些模块、哪些具体开发工作？",
+        "source": "text",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent Infra",
+        "question": "项目里封装了CLI工具，介绍下CLI的实际开发内容？",
+        "source": "text",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent Infra",
+        "question": "为什么要把skill/工具执行流程封装成CLI，这种方案有什么好处？",
+        "source": "text",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent 架构",
+        "question": "用户输入不完整的信息，系统如何校验、补全参数并继续执行？哪些参数必须用户确认？",
+        "source": "text",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent 架构",
+        "question": "残缺信息无法唯一确定资源，系统如何选择？",
+        "source": "text",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent 架构",
+        "question": "讲讲你对skill的理解，skill只包含流程说明，还是包含完整设计？",
+        "source": "text",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "项目深挖",
+        "question": "项目3整体架构、模块分层？",
+        "source": "text",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "后端/中间件",
+        "question": "该项目存储层如何设计？",
+        "source": "text",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent 架构",
+        "question": "Skill、MCP、Function Calling、Workflow、SubAgent，分别解决什么问题，你在项目中如何组合使用？",
+        "source": "text",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "项目深挖",
+        "question": "介绍下AICoding笔试题，拿到题目后如何解读、实现？",
+        "source": "text",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent 架构",
+        "question": "Agent开发中，知识维护、记忆模块（短期/长期记忆）你是怎么考虑设计的？",
+        "source": "text",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "后端/中间件",
+        "question": "Redis在Java开发中的作用、适用场景，底层原理考量？",
+        "source": "text",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "HR/复盘",
+        "question": "你通过哪些渠道学习AI、Java相关知识，如何跟进技术发展？",
+        "source": "text",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "HR/复盘",
+        "question": "岗位base，城市方面有没有特殊需求？",
+        "source": "text",
+        "candidateNotes": ""
+      }
+    ],
+    "takeaways": "美团 Agent 开发秋招一面，全程 1 小时 10 分钟，共 26 问（未披露面试结果）。几乎全程围绕三个 Agent 项目及 AI Coding 笔试题做端到端链路拆解与方案对比，高频考察 Workflow vs Agent 选型、确定性/一致性、Human-in-the-loop 参数校验与确认、Skill/CLI 封装优势、Skill/MCP/Function Calling/Workflow/SubAgent 组合边界、知识维护与短期/长期记忆设计，并穿插 FastAPI 数据库接入与 Java Redis 基础。",
+    "isAuthenticInterview": true
+  },
+  {
+    "seq": 14,
+    "noteId": "6b06d32c0000000023010648",
+    "category": "Agent 开发",
+    "company": "小红书",
+    "role": "AI Coding 方向实习（一面）",
+    "outcome": "凉经",
+    "title": "小红书AICoding面经",
+    "author": "momo",
+    "likes": "348",
+    "published_at": "2026-11-25",
+    "url": "https://www.xiaohongshu.com/search_result/6b06d32c0000000023010648?xsec_token=ABq68BAd87OUa4oVPWy80I0BclUzOD-iF2JjDhcFHWBhs=&xsec_source=",
+    "imageCount": 1,
+    "noteBodyText": "整理了一下小红书 AI Coding 方向实习面试中遇到的问题，对涉及个人项目的内容进行了脱敏。 全程1个小时，对项目的某些点深挖没扛住拷打，很局促，稀里糊涂地回答。面试官人很好，问不出来项目之后就问我八股，但是我没接住，答得都很简单。 os的知识凭借408的背景答出来大概，但是编译原理好久没看只记得词法分析，语法分析了。。。 1、目前有哪些主流的上下文摘要与压缩策略？ 2、上下文压缩具体应该如何实现？上下文压缩应该在什么时机触发？如果重新开启一个历史会话，应该在什么时机加载历史上下文？ 3、如何判断一个 Coding Agent 是否需要采用 Multi-Agent 架构？ 4、Agent Harness 中的 SubAgent 应该如何设计？ 5、Multi-Agent 架构相比 Single Agent 架构有哪些优势？ 6、目前有哪些主流的文档分块策略？ 7、Overlap 重叠分块主要是为了解决什么问题？ 8、相比 Markdown 文档，PDF 文档在解析、分块和向量化过程中需要进行哪些特殊处理？ 9、是否了解 MCP Tool 的动态加载机制？ 10、在 Multi-Agent 架构中，如果某个 Agent 陷入死循环，不断重复执行某些任务，应该如何处理？在 Multi-Agent 架构中，不同 Agent 之间如何进行交互和通信？ 11、在使用 Claude Code 或 Codex 这类 Coding Agent 产品时，从用户输入 Prompt、按下回车开始，一直到 AI 将所有内容展示在屏幕上，整个过程中可能经历哪些步骤？ 12、进程和线程有什么区别？死锁产生的四个必要条件是什么？如何解决死锁问题？ 13、是否了解编译原理？按自己的理解介绍一下编译的过程。编译器中的分词（词法分析）具体是如何实现的？ #24h新鲜面经 #Agent开发 #实习 #找实习 #面经",
+    "imageTranscripts": [
+      {
+        "file": "6b06d32c0000000023010648_1.jpg",
+        "summary": "封面图：明确指出为小红书 AI Coding 一面且结果挂掉（一面坠机）",
+        "extractedText": "小红书AICoding\n面经\n一面坠机"
+      }
+    ],
+    "questions": [
+      {
+        "round": "一面",
+        "topic": "Agent 架构",
+        "question": "目前有哪些主流的上下文摘要与压缩策略？",
+        "source": "text",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent 架构",
+        "question": "上下文压缩具体应该如何实现？上下文压缩应该在什么时机触发？如果重新开启一个历史会话，应该在什么时机加载历史上下文？",
+        "source": "text",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent 架构",
+        "question": "如何判断一个 Coding Agent 是否需要采用 Multi-Agent 架构？",
+        "source": "text",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent Infra",
+        "question": "Agent Harness 中的 SubAgent 应该如何设计？",
+        "source": "text",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent 架构",
+        "question": "Multi-Agent 架构相比 Single Agent 架构有哪些优势？",
+        "source": "text",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "LLM/RAG/评测",
+        "question": "目前有哪些主流的文档分块策略？",
+        "source": "text",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "LLM/RAG/评测",
+        "question": "Overlap 重叠分块主要是为了解决什么问题？",
+        "source": "text",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "LLM/RAG/评测",
+        "question": "相比 Markdown 文档，PDF 文档在解析、分块和向量化过程中需要进行哪些特殊处理？",
+        "source": "text",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent Infra",
+        "question": "是否了解 MCP Tool 的动态加载机制？",
+        "source": "text",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent 架构",
+        "question": "在 Multi-Agent 架构中，如果某个 Agent 陷入死循环，不断重复执行某些任务，应该如何处理？在 Multi-Agent 架构中，不同 Agent 之间如何进行交互和通信？",
+        "source": "text",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent 架构",
+        "question": "在使用 Claude Code 或 Codex 这类 Coding Agent 产品时，从用户输入 Prompt、按下回车开始，一直到 AI 将所有内容展示在屏幕上，整个过程中可能经历哪些步骤？",
+        "source": "text",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "OS/网络",
+        "question": "进程和线程有什么区别？死锁产生的四个必要条件是什么？如何解决死锁问题？",
+        "source": "text",
+        "candidateNotes": "候选人凭 408 基础答出了大概。"
+      },
+      {
+        "round": "一面",
+        "topic": "OS/网络",
+        "question": "是否了解编译原理？按自己的理解介绍一下编译的过程。编译器中的分词（词法分析）具体是如何实现的？",
+        "source": "text",
+        "candidateNotes": "编译原理太久没看，只记得词法分析、语法分析，未能深入展开分词实现。"
+      }
+    ],
+    "takeaways": "小红书 AI Coding 方向实习一面凉经（封面图标注「一面坠机」），全程 1 小时。候选人项目深挖没扛住拷打、回答局促，面试官转问 Coding Agent 专项八股（上下文压缩与历史会话加载、Multi-Agent vs Single-Agent 与 SubAgent Harness 设计、死循环治理与 Agent 通信、Claude Code/Codex 端到端全链路、MCP Tool 动态加载、文档分块/Overlap/PDF 解析）及 CS 基础（OS 进程线程与死锁、编译原理及词法分析实现），但候选人回答过于浅显、编译原理答不出而挂掉。",
+    "isAuthenticInterview": true
+  },
+  {
+    "seq": 15,
+    "noteId": "69fd74f9000000002003835f",
+    "category": "AI 初创/独角兽",
+    "company": "MiniMax（算法服务和推理平台稳定性组）",
+    "role": "AI Infra 研发工程师-稳定性方向（社招一面）",
+    "outcome": "凉经",
+    "title": "二战Minimax（已挂版",
+    "author": "久经考验的五月花号船员",
+    "likes": "87",
+    "published_at": "2026-05-08",
+    "url": "https://www.xiaohongshu.com/search_result/69fd74f9000000002003835f?xsec_token=ABiJQvsTqppygPV4_TYJ7SRoow_UaWfVmMgGJYcNkZfIE=&xsec_source=",
+    "imageCount": 1,
+    "noteBodyText": "两年前面过一次Minimax ，当时被一道模拟的矩阵旋转挂掉了……这次有猎头connect ，所以再试了一下，依旧高攀了 以下为面经部分 ———————————— 自我介绍、离职原因 讲一下项目 追问1：apollo动态配置的热更新流程、K8s有状态部署的时候如何确保流量会被转发到对应的主从服务上、如何实现蓝绿部署、项目中的非常多的细节（包括数据面的一致性、使用到的数据库选型）….. 追问2：观测了哪些GPU指标、如何获取这些指标、具体的GPU部署形态、请求形状及优化策略、碰到的常见的问题及排查过程….. Coding：按字典序返回范围[1,n]内所有整数（DFS即可，A了） Review： 感觉面试官是非常扎实的一线工程师，提问的内容不仅仅是八股，而是围绕着你负责的业务非常细节地去了解，对于hands-on的要求比较高，强调工程能力，同时对知识面的广度要求比较高。反问环节了解到这个组主要是负责算法服务和推理平台的稳定性，主包不太清楚minimax底层具体部署的GPU集群的形态，但是聊下来感觉是自己有购买机房以及做一些优化。 #nus #26fall #面经 #LLM #留学生找工作 #求职辅导",
+    "imageTranscripts": [
+      {
+        "file": "69fd74f9000000002003835f_1.jpg",
+        "summary": "两次 MiniMax 飞书视频面试邀请邮件截图对比，展示了两年前 2023 校招后端开发工程师和本次 AI Infra 研发工程师-稳定性方向的面试通知。",
+        "extractedText": "你好，MiniMax诚邀你参加后端开发工程师-2023校招职位的\n【面试信息】\n• 面试形式：视频面试\n• 面试时间：[打码]\n• 面试链接：https://vrfi1sk8a0.feishu.cn/hire/short_ur...\n• 视频面试开始前，请先下载对应视频软件，下载链接...\n\n[MINIMAX Logo 横幅]\n\n你好，MiniMax诚邀你参加AI Infra研发工程师-稳定性方向\n【面试信息】\n• 面试形式：视频面试\n• 面试时间：[打码] China...\n• 面试链接：[打码]\n• 视频面试开始前，请先下载对应视频软件，下载链接..."
+      }
+    ],
+    "questions": [
+      {
+        "round": "一面",
+        "topic": "HR/复盘",
+        "question": "自我介绍、离职原因。",
+        "source": "text",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "项目深挖",
+        "question": "讲一下项目；追问：Apollo 动态配置的热更新流程是什么？项目中的数据面一致性如何保证、数据库选型等大量业务细节。",
+        "source": "text",
+        "candidateNotes": "面试官围绕候选人负责的业务非常细节地追问，对 hands-on 工程能力要求高。"
+      },
+      {
+        "round": "一面",
+        "topic": "后端/中间件",
+        "question": "K8s 有状态部署的时候如何确保流量会被转发到对应的主从服务上？如何实现蓝绿部署？",
+        "source": "text",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent Infra",
+        "question": "观测了哪些 GPU 指标？如何获取这些指标？具体的 GPU 部署形态、请求形状及优化策略是什么？碰到的常见问题及排查过程有哪些？",
+        "source": "text",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "算法手撕",
+        "question": "按字典序返回范围 [1, n] 内所有整数。",
+        "source": "text",
+        "candidateNotes": "DFS 即可，候选人已 AC。"
+      }
+    ],
+    "takeaways": "候选人二战 MiniMax（两年前首次参加 2023 校招后端开发岗面试时因一道模拟矩阵旋转题挂掉，本次经猎头联系面试 AI Infra 研发工程师-稳定性方向仍未通过）。面试官是非常扎实的一线工程师，不只问八股，而是紧密围绕负责业务深挖工程细节，对动手实践（hands-on）能力和知识面广度要求都很高。反问了解到该团队主要负责算法服务和推理平台的稳定性，推测公司底层有自购机房并进行针对性优化。",
+    "isAuthenticInterview": true
+  },
+  {
+    "seq": 16,
+    "noteId": "6a96ecfe000000000b00d192",
+    "category": "AI 初创/独角兽",
+    "company": "MiniMax",
+    "role": "Agent Infra / Agent 应用后端（秋招一面）",
+    "outcome": "未知",
+    "title": "✨ 秋招第一面 | minimax公司面经分享",
+    "author": "托马斯回旋",
+    "likes": "28",
+    "published_at": "2026-09-01",
+    "url": "https://www.xiaohongshu.com/search_result/6a96ecfe000000000b00d192?xsec_token=AB3cXNPESVT0jvgaE7H8IcMfSvKKHZGl8hRON53J5mTRo=&xsec_source=",
+    "imageCount": 4,
+    "noteBodyText": "哈喽大家好呀👋 秋招第一面投了大模型公司minimax，网上经验比较少。没想到面试体验超级好！面试官很尊重人，全程和我的实习经历高度对口，来记录和分享一下～ 🎯 📌 我的背景：有蚂蚁agent infra开发和腾讯后端开发相关实习，主投agent infra/Agent应用后端 👇 面试流程全记录（9个环节）👇 1️⃣ 自我介绍 🎤 简单说下学校+实习+技术栈，1-2分钟快速开场 2️⃣ 深挖蚂蚁实习全链路 🐜 被问在蚂蚁做的agent infra的内容，从输入到输出的完整流程，这里建议大家提前梳理自己项目的\"端到端链路图\"，说到细节面试官会追问 3️⃣ agent数据采集 & 防丢失 💾 这个和我实习完全对口！问了采集方案、如何确保大规模场景下数据不丢失？ 4️⃣ 数据不丢失：有没有更优方案？🤔 面试官给了几种方案后反问我有没有更好的思路，考察方案设计和权衡能力，建议从\"可靠性 + 性能 + 复杂度\"三个维度分析 5️⃣ Agent探索进化的全流程 🤖 从数据→策略→迭代→上线，一步步被拆解询问，和我筑波的实习强相关，这里能讲得很细 6️⃣ 如何判断Agent用户反馈的有效性？📊 考察指标设计能力，需要做过相关的内容 7️⃣ Go八股：GMP模型 🏗️ 经典中的经典，直接背诵GMP调度流程，注意讲清楚M、G、P各自职责以及调度时机 8️⃣ 手撕代码：LRU缓存 💻 哈希表+双向链表实现，注意边界条件 9️⃣ 反问环节 🙋 问了业务方向和团队技术栈，面试官详细解答，感觉团队氛围不错 #互联网大厂 #面经 #minimax校招 #面试问题",
+    "imageTranscripts": [
+      {
+        "file": "6a96ecfe000000000b00d192_1.jpg",
+        "summary": "封面页，标题为秋招第一面大模型 MiniMax 公司面经分享。",
+        "extractedText": "✨ 秋招第一面 | 大模型minimax公司面经分享来啦！✨\n右划查看全文"
+      },
+      {
+        "file": "6a96ecfe000000000b00d192_2.jpg",
+        "summary": "候选人背景及面试流程第 1 至 3 环节记录（含蚂蚁 Agent Infra 实习全链路与 Agent 数据观测防丢失）。",
+        "extractedText": "哈喽大家好呀👋 秋招第一面投了大模型公司，没想到面试体验超级好！面试官很尊重人，全程和我的实习经历高度对口，来记录和分享一下～ 🎯\n📌 我的背景：有蚂蚁Agent infra开发经验和腾讯后端开发经验，主投agent infra/Agent应用后端方向。\n👇 面试流程全记录（9个环节）👇\n1 自我介绍 🎤 简单说下学校+实习+技术栈，1-2分钟快速开场\n2 深挖蚂蚁实习全链路 🐜 被问在蚂蚁做的agent infra内容，从输入到输出的完整流程，这里建议大家提前梳理自己项目的\"端到端链路图\"，说到细节面试官会追问\n3 agent数据观测 & 防丢失 💾 这个和我实习完全对口！问了采集方案、如何确保大规模"
+      },
+      {
+        "file": "6a96ecfe000000000b00d192_3.jpg",
+        "summary": "面试流程第 3 环节续及第 4 至 8 环节记录（方案权衡、Agent 探索进化、用户反馈有效性、Go GMP 八股、手撕 LRU）。",
+        "extractedText": "场景下数据不丢?\n4 数据不丢失：有没有更优方案？🤔 面试官给了几种方案后反问我有没有更好的思路，考察方案设计和权衡能力，建议从\"可靠性 + 性能 + 复杂度\"三个维度分析\n5 Agent探索进化的全流程 🤖 从数据→策略→迭代→上线，一步步被拆解询问，和我筑波的实习强相关\n6 如何判断Agent用户反馈的有效性？📊 考察指标设计能力，需要做过相关的内容\n7 Go八股：GMP模型 🏗️ 经典中的经典，直接背诵GMP调度流程，注意讲清楚M、G、P各自职责以及调度时机，没想到还是有传统后端八股。\n8 手撕代码：LRU缓存 💻 哈希表+双向链表实现，注意边界条件"
+      },
+      {
+        "file": "6a96ecfe000000000b00d192_4.jpg",
+        "summary": "面试流程第 9 环节反问及正文未包含的整体感受与面试占比总结。",
+        "extractedText": "9 反问环节 🙋 问了业务方向和团队技术栈，面试官详细解答，感觉团队氛围不错\n💡 整体感受与总结\n✅ 面试构成：AI项目实习经历（60%）+ 八股文（20%）+ 手撕代码（20%）\n✅ 个人感受：因为蚂蚁的实习刚好和岗位要求高度对口，比较顺利！面试官人也超级nice，全程交流感很强，没有压迫感\n✅ 划重点：感觉秋招到现在10+场面试，岗位真的很看重相关实习经历（都搞成社招了），相关项目的同学一定要把细节吃透，准备好被全链路追问！\n💬 大家秋招都面到哪里啦？有问题评论区交流～ 祝大家都能拿到心仪的offer！🍀🎉"
+      }
+    ],
+    "questions": [
+      {
+        "round": "一面",
+        "topic": "HR/复盘",
+        "question": "自我介绍（学校 + 实习 + 技术栈）。",
+        "source": "both",
+        "candidateNotes": "1-2 分钟快速开场。"
+      },
+      {
+        "round": "一面",
+        "topic": "项目深挖",
+        "question": "深挖蚂蚁 Agent Infra 实习全链路：介绍在蚂蚁做的 Agent Infra 内容以及从输入到输出的完整流程（含细节追问）。",
+        "source": "both",
+        "candidateNotes": "建议提前梳理自己项目的“端到端链路图”，说到细节面试官会追问。"
+      },
+      {
+        "round": "一面",
+        "topic": "Agent Infra",
+        "question": "Agent 数据观测/采集与防丢失：采集方案是怎么做的？如何确保大规模场景下数据不丢失？",
+        "source": "both",
+        "candidateNotes": "与候选人实习经历完全对口（图2写作“agent数据观测 & 防丢失”，正文写作“agent数据采集 & 防丢失”）。"
+      },
+      {
+        "round": "一面",
+        "topic": "系统设计",
+        "question": "在大规模场景下保障数据不丢失，面试官给出几种方案后反问：有没有更优的方案和思路？",
+        "source": "both",
+        "candidateNotes": "考察方案设计和权衡能力，建议从“可靠性 + 性能 + 复杂度”三个维度分析。"
+      },
+      {
+        "round": "一面",
+        "topic": "Agent 架构",
+        "question": "Agent 探索进化的全流程：从数据 → 策略 → 迭代 → 上线，逐步拆解询问。",
+        "source": "both",
+        "candidateNotes": "与候选人在筑波的实习强相关，可以讲得很细。"
+      },
+      {
+        "round": "一面",
+        "topic": "LLM/RAG/评测",
+        "question": "如何判断 Agent 用户反馈的有效性？",
+        "source": "both",
+        "candidateNotes": "考察指标设计能力，需要做过相关的内容。"
+      },
+      {
+        "round": "一面",
+        "topic": "后端/中间件",
+        "question": "Go 八股：GMP 调度模型（M、G、P 各自职责以及调度时机和流程）。",
+        "source": "both",
+        "candidateNotes": "经典后端八股，需要讲清楚 M、G、P 各自职责及调度时机；候选人感叹大模型公司一面仍然会考传统后端八股。"
+      },
+      {
+        "round": "一面",
+        "topic": "算法手撕",
+        "question": "手撕代码：实现 LRU 缓存。",
+        "source": "both",
+        "candidateNotes": "哈希表 + 双向链表实现，注意边界条件。"
+      },
+      {
+        "round": "一面",
+        "topic": "HR/复盘",
+        "question": "反问环节：询问了业务方向和团队技术栈。",
+        "source": "both",
+        "candidateNotes": "面试官详细解答，团队氛围不错。"
+      }
+    ],
+    "takeaways": "面试整体构成为 AI 项目实习经历（60%）+ 八股文（20%）+ 手撕代码（20%）。候选人因具备蚂蚁 Agent Infra 和腾讯后端实习经历，与岗位高度对口，面试体验非常好、交流感强无压迫感。核心复盘：秋招 10+ 场面试下来，Agent Infra/应用后端岗位非常看重相关实习经历（堪比社招要求），必须把相关项目细节吃透，提前梳理端到端链路图，准备好应对全链路追问与方案权衡，同时不能忽视 Go 等传统后端八股和手撕 LRU。",
+    "isAuthenticInterview": true
+  },
+  {
+    "seq": 17,
+    "noteId": "6ad07ce0000000001c01f697",
+    "category": "AI 初创/独角兽",
+    "company": "月之暗面 (Kimi)",
+    "role": "Agent 开发工程师（校招/实习一面）",
+    "outcome": "未知",
+    "title": "月之暗面面经",
+    "author": "烧灯续昼",
+    "likes": "167",
+    "published_at": "2026-10-15",
+    "url": "https://www.xiaohongshu.com/search_result/6ad07ce0000000001c01f697?xsec_token=ABkdJcHTlmQpy8P9eJ4vZov9F0L7aBn_3rRAztFfaGaxQ=&xsec_source=",
+    "imageCount": 1,
+    "noteBodyText": "面到现在体验感最好的一集🥹 面试官非常和善叫我别紧张而且也会引导回答问题 1. 请做自我介绍。 2. 实习项目具体做什么？ 3. 长期记忆怎样实现？ 4. 哪些内容值得写入长期记忆，怎样筛选？ 5. 记忆提取是否异步执行？ 6. 向量召回有哪些问题？ 7. 项目的来源与性质是什么？ 8. 平时 AI 编程用得多吗？ 9. 如果学弟学妹请你分享 AI 编程经验，请讲三个技巧。 10. 在旅游app场景中，怎样设计一个完成旅行预订的 Agent？ 11. 短信通知环节怎样接入？为什么需要你提到的接口？ 12. 你定义的tool的输入是什么，输出是什么？ 13. 怎样确定具体预订哪张机票、哪家酒店？ 14. 如何满足题目要求的自动完成条件？ 15. 用户画像怎样获取，又怎样传给后续环节？ 16. 最终需要几个工具，各自叫什么？ 17. 各个工具具体承担什么职责？ 我的反问 18. 公司校招 Agent 开发岗位对本科生的要求大概怎样？ 19. 后续招聘是否仍会考察手写或共享 IDE 编码？ #24h新鲜面经 #面试经验howto #面经 #互联网大厂实习 #互联网大厂 #月之暗面 #kimi",
+    "imageTranscripts": [
+      {
+        "file": "6ad07ce0000000001c01f697_1.jpg",
+        "summary": "封面图，明确标明本次面试岗位和轮次为月之暗面 Agent 开发工程师一面。",
+        "extractedText": "月之暗面agent开发工程师 一面面经"
+      }
+    ],
+    "questions": [
+      {
+        "round": "一面",
+        "topic": "HR/复盘",
+        "question": "请做自我介绍。",
+        "source": "text",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "项目深挖",
+        "question": "实习项目具体做什么？追问：项目的来源与性质是什么？",
+        "source": "text",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent 架构",
+        "question": "长期记忆怎样实现？追问：哪些内容值得写入长期记忆、怎样筛选？记忆提取是否异步执行？",
+        "source": "text",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "LLM/RAG/评测",
+        "question": "向量召回有哪些问题？",
+        "source": "text",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "HR/复盘",
+        "question": "平时 AI 编程用得多吗？如果学弟学妹请你分享 AI 编程经验，请讲三个技巧。",
+        "source": "text",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "系统设计",
+        "question": "在旅游 App 场景中，怎样设计一个完成旅行预订的 Agent？",
+        "source": "text",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent 架构",
+        "question": "（旅游预订 Agent 追问）短信通知环节怎样接入？为什么需要你提到的接口？",
+        "source": "text",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent 架构",
+        "question": "（旅游预订 Agent 追问）你定义的 Tool 的输入是什么，输出是什么？最终需要几个工具，各自叫什么？各个工具具体承担什么职责？",
+        "source": "text",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent 架构",
+        "question": "（旅游预订 Agent 追问）怎样确定具体预订哪张机票、哪家酒店？如何满足题目要求的自动完成条件？",
+        "source": "text",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent 架构",
+        "question": "（旅游预订 Agent 追问）用户画像怎样获取，又怎样传给后续环节？",
+        "source": "text",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "HR/复盘",
+        "question": "反问环节：公司校招 Agent 开发岗位对本科生的要求大概怎样？后续招聘是否仍会考察手写或共享 IDE 编码？",
+        "source": "text",
+        "candidateNotes": ""
+      }
+    ],
+    "takeaways": "候选人评价这是至今体验最好的一场面试，面试官非常和善、会安抚情绪并主动引导思考。考察重心非常纯粹地聚焦于 Agent 工程能力：实习项目中的长期记忆（筛选策略、异步提取）与向量召回短板、日常 AI 编程实践经验，以及一道深入追问到工具划分、Schema 输入输出、接口接入、自动完成决策条件和用户画像透传的旅游预订 Agent 系统设计题。",
+    "isAuthenticInterview": true
+  },
+  {
+    "seq": 18,
+    "noteId": "6ae0b1040000000034028eeb",
+    "category": "AI 初创/独角兽",
+    "company": "智谱 AI",
+    "role": "AI Agent / Agent Harness 研发（一面）",
+    "outcome": "凉经",
+    "title": "智谱一面（已挂）",
+    "author": "失败总是贯穿人生始终",
+    "likes": "390",
+    "published_at": "2026-10-27",
+    "url": "https://www.xiaohongshu.com/search_result/6ae0b1040000000034028eeb?xsec_token=ABG_rXaGuIZVl6nDp7zYleFhRpCKsQ5C7vzto7xkSrU2U=&xsec_source=",
+    "imageCount": 2,
+    "noteBodyText": "dsh的原理，dsh的框架原理是否了解 pi的codemode的原理 介绍一下多种的压缩方案 如何保证前缀匹配，harness的设计是如何保证这一点的，kvcache pi的extensionapi的原理 对rsi的理解，我讲了harness2这个论文 面试官水平很高，整个面试三十分钟就解决了",
+    "imageTranscripts": [
+      {
+        "file": "6ae0b1040000000034028eeb_1.jpg",
+        "summary": "封面页，标题为“智谱一面”。",
+        "extractedText": "智谱一面\n右划查看全文"
+      },
+      {
+        "file": "6ae0b1040000000034028eeb_2.jpg",
+        "summary": "全文截图，列出智谱一面 6 个前沿 Agent Harness/Coding Agent 原理问题及 30 分钟结束面试的评价。",
+        "extractedText": "dsh的原理，dsh的框架原理是否了解\npi的codemode的原理\n介绍一下多种的压缩方案\n如何保证前缀匹配，harness的设计是如何保证这一点的，kvcache\npi的extensionapi的原理\n对rsi的理解，我讲了harness2这个论文\n\n面试官水平很高，整个面试三十分钟就解决了"
+      }
+    ],
+    "questions": [
+      {
+        "round": "一面",
+        "topic": "Agent 架构",
+        "question": "dsh 的原理，dsh 的框架原理是否了解？",
+        "source": "both",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent 架构",
+        "question": "pi 的 codemode 的原理是什么？",
+        "source": "both",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent 架构",
+        "question": "介绍一下多种上下文压缩方案。",
+        "source": "both",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent Infra",
+        "question": "如何保证前缀匹配（Prefix Caching）？Harness 的设计是如何保证 KV Cache 前缀命中的？",
+        "source": "both",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent 架构",
+        "question": "pi 的 extensionapi 的原理是什么？",
+        "source": "both",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent 架构",
+        "question": "对 RSI（递归自我改进）的理解是什么？",
+        "source": "both",
+        "candidateNotes": "候选人回答时讲了 harness2 这篇论文。"
+      }
+    ],
+    "takeaways": "智谱一面全程仅 30 分钟且已挂，问题极其硬核前沿，直接切入 Coding Agent / Agent Harness 底层实现与最新研究（包括 dsh 框架原理、pi 的 Code Mode 与 Extension API 原理、多种上下文压缩策略、Harness 层如何保证 Prefix Caching / KV Cache 前缀匹配，以及对 RSI 和 harness2 论文的理解）。候选人评价面试官水平很高。",
+    "isAuthenticInterview": true
+  },
+  {
+    "seq": 19,
+    "noteId": "6a844011000000002500522e",
+    "category": "AI 初创/独角兽",
+    "company": "某 AI 初创公司",
+    "role": "AI-Agent 开发岗（偏 Agent 工程与后端实现）",
+    "outcome": "未知",
+    "title": "某初创公司 | AI-Agent开发岗面经",
+    "author": "苏生",
+    "likes": "224",
+    "published_at": "2026-08-18",
+    "url": "https://www.xiaohongshu.com/search_result/6a844011000000002500522e?xsec_token=ABp8y4E-Q9GpH5zCijwi8GlAUFq-bXhOqEEDIV1uiCfOY=&xsec_source=",
+    "imageCount": 10,
+    "noteBodyText": "某初创公司 Agent 开发岗真实面经：CLI Agent 项目被连续拷打，Skills、MCP、Loop、Deep Agent、OPC 和 FDE 全问到了。#howto入门codex #面试经验howto #兼职面试howto #面经 #后端开发 #howto入门vibecoding #agent",
+    "imageTranscripts": [
+      {
+        "file": "6a844011000000002500522e_1.jpg",
+        "summary": "标题、面试背景（无八股、全程深挖 CLI Agent 项目工程可靠性）及 CLI Agent 项目拷打前 2 题。",
+        "extractedText": "某初创公司 | AI-Agent开发岗面经\n最近面了某初创公司的 Agent 开发岗，岗位偏 AI Agent 工程与后端实现。没有八股，面试官几乎全程围绕我的 CLI Agent 项目往下追，重点看我是否真正理解 Agent 的运行机制，以及能不能把一个 Demo 做成可靠的工程系统。\n把这次问到的问题整理一下，给准备 AI Agent、Go 后端转 Agent 开发方向的朋友参考。\nCLI Agent 项目拷打\n先介绍一下你的 CLI Agent，它解决了什么问题？\n为什么选择 CLI 形态，没有选择 Web 或 IDE 插件？"
+      },
+      {
+        "file": "6a844011000000002500522e_2.jpg",
+        "summary": "CLI Agent 项目拷打核心 10 题（执行链路分层、代码定位、日志防撑爆、错误工具处理、超时取消、回滚与权限限制、死循环检测、评测与 AI 辅助边界）。",
+        "extractedText": "从用户输入一条任务开始，整个执行链路怎么走？\n模型、提示词、工具注册、Agent Loop 和会话存储分别放在哪一层？\nAgent 怎样读取项目代码，又怎样判断哪些文件与任务相关？\n工具返回几千行日志时，你怎么避免上下文被撑爆？\n模型选择了错误工具，系统会怎样处理？\n命令执行超时、进程卡死或用户主动取消时，怎样停止任务？\nAgent 修改错文件以后，有没有回滚机制？\n怎样限制文件读取范围和 Shell 命令权限？\n如果模型连续重复同一个动作，系统如何判断它进入了死循环？\n项目做过哪些评测？怎么证明修改后效果真的提升了？\n这个项目里哪些代码由你独立完成，哪些部分使用了 AI 辅助？"
+      },
+      {
+        "file": "6a844011000000002500522e_3.jpg",
+        "summary": "CLI Agent 最后一题（换模型架构改动量）以及“Skills 怎么做”的连续追问与候选人回答前半部分。",
+        "extractedText": "如果明天更换模型，你的 Agent 架构需要修改多少？\nSkills 怎么做\n面试官：你用过 Skills 吗？有没有自己设计过 Skill?\n继续追问：一个 Skill 应该包含什么？模型什么时候加载？多个 Skill 同时命中怎么办？Skill 执行失败后怎么恢复？你怎样测试一个 Skill 是否有效？\n我的理解是，Skill 可以看成一份可按需加载的任务能力包。它至少需要包含清晰的名称与描述、适用和禁用场景、主体流程、输入输出约束、失败处理，以及完成任务所需的脚本、模板和参考资料。\nSkill 的价值在于把团队经验沉淀成可复用的执行流程。设计时最重要的部分是触发边界。如果描述过宽，很多无关任务也会加载；如果描述过窄，用户稍微换一种表达就无法命中。加载后还要有明确的验证标准，不能只告诉模型“应该怎样做”，还要规定完成后检查什么。\n我会采用渐进式加载：平时只向模型暴露名称和简"
+      },
+      {
+        "file": "6a844011000000002500522e_4.jpg",
+        "summary": "“Skills 怎么做”渐进式加载回答续，以及“MCP 怎么做”的连续追问与候选人工程实现思路。",
+        "extractedText": "短描述，命中后再加载完整流程，执行到具体环节时才读取脚本、模板或参考资料。这样可以控制上下文，也能减少不同 Skill 之间的干扰。\nMCP 怎么做\n面试官：你用过 MCP 吗？有没有自己开发过 MCP Server?\n继续追问：MCP Server 如何定义工具？客户端和服务端怎样通信？工具调用超时怎么办？权限放在哪一层控制？服务断开以后怎样恢复？为什么不用普通 HTTP API?\n回答这部分时，我会先讲清 MCP Client、MCP Server 和底层业务服务之间的关系。MCP Server 负责向 Agent 暴露工具、资源和提示能力，业务数据与真实操作仍然需要进入已有的数据库、内部 API 或服务系统。\n如果让我实现一个 MCP Server，我会重点处理工具 Schema、参数校验、身份认证、超时取消、错误分类、幂等、审计日志和权限隔离。模型产生工具调用只能代表调用意图，服务端仍然需要按照普通后端系统的安全标准重新校验。"
+      },
+      {
+        "file": "6a844011000000002500522e_5.jpg",
+        "summary": "“MCP 和 Skills 有什么区别”完整解答，以及“Agent Loop 有什么用”的提问与回答开头。",
+        "extractedText": "MCP 和 Skills 有什么区别\nSkills 更偏任务经验与执行方法，解决“遇到这类任务应该怎样完成”；MCP 更偏标准化能力连接，解决“Agent 怎样发现并调用外部工具或数据”。\n一个代码审查 Skill 可以规定先检查变更范围，再执行测试，随后分析安全风险并输出报告。真正读取仓库、运行测试和查询漏洞库的动作，可以由内置工具、CLI 或 MCP Server 完成。\n两者可以组合使用：Skill 负责流程编排和经验约束，MCP 负责连接外部能力。拥有很多 MCP 工具，并不代表 Agent 会正确完成任务；写了很长的 Skill，也无法凭空获得数据库和外部系统的操作能力。\nAgent Loop 有什么用\n面试官：Agent Loop 和普通模型调用有什么区别？什么时候结束？工具失败后是否继续？怎样避免无限循环？\nAgent Loop 的基本流程是模型观察当前状态，决"
+      },
+      {
+        "file": "6a844011000000002500522e_6.jpg",
+        "summary": "“Agent Loop 有什么用”工程难点解答，以及“什么是 Deep Agent”的提问与回答前半部分。",
+        "extractedText": "定下一步动作，系统执行工具，再把结果交回模型继续判断。这个过程会持续多轮，直到任务完成、达到最大步数、发生不可恢复错误，或者用户主动终止。\nLoop 的工程难点集中在退出条件、错误恢复、重复动作检测、Token 预算和人工审批。模型说“完成了”只能作为结束信号之一，系统还需要检查文件是否真的修改、命令是否成功、测试是否通过，以及当前目标是否已经满足。\n什么是 Deep Agent\n面试官：听说过 Deep Agent 吗？它和普通 Agent 有什么区别？\n我会先确认面试官指的是通用概念，还是 LangChain 的 Deep Agents 框架。在当前 Agent 语境里，Deep Agent 通常面向长周期、多步骤任务，强调任务规划、上下文管理、文件系统、子 Agent、长期记忆、沙箱和人工审批。\n普通 Agent 可以依靠一次简单的 ReAct Loop 完成短任务；Deep Agent 需要把复杂目标拆解成多个阶段，把大体量信息转移到文件或外部存储，并"
+      },
+      {
+        "file": "6a844011000000002500522e_7.jpg",
+        "summary": "“什么是 Deep Agent”回答续，以及“你知道 OPC 吗”的提问与候选人看法。",
+        "extractedText": "将独立子任务交给隔离上下文的子 Agent。这里的“Deep”更多表示任务执行深度和工程能力完整度，与单纯增加推理 Token 没有直接等号。\n你知道 OPC 吗\n面试官：知道 OPC 吗？有没有接触过？\n如果放在当前 AI 创业语境中，OPC 通常指 One Person Company，也就是由一名核心个体主导，通过 AI Agent、自动化工具、软件和内容杠杆完成过去需要小团队承担的工作。\n我对 OPC 的看法是，AI 可以显著降低产品开发、内容生产、客服和运营成本，但一个人仍然需要承担需求判断、获客、交付、风险和最终责任。OPC 真正考验的是能不能建立可重复运行的业务系统，而非同时打开很多 AI 工具。\n我目前更多是通过个人项目接触这种工作方式：用 AI 辅助需求拆解、写代码、测试、复盘和内容生产。它已经改变了个人的工作效率，但距离稳定经营一家公司，还要补齐客户、收入和持续交付能力。"
+      },
+      {
+        "file": "6a844011000000002500522e_8.jpg",
+        "summary": "“你知道 FDE 吗”的提问与回答（含对 Agent 开发岗两条演进路线的判断），以及反问环节第 1 题。",
+        "extractedText": "你知道 FDE 吗\n面试官：了解 FDE 吗？说说你的看法。\nFDE 通常指 Forward Deployed Engineer。这个角色会深入客户现场或业务环境，理解模糊需求，把模型、Agent、数据和现有系统连接起来，快速完成原型、部署和后续迭代。\nAI 产品演示越来越容易，真正困难的环节集中在业务理解、数据接入、权限、安全、评测和稳定交付。FDE 需要同时具备工程能力、产品判断、沟通能力和结果意识。对 Agent 公司来说，这类角色负责缩短模型能力与客户真实流程之间的距离。\n我觉得 Agent 开发岗未来会逐渐出现两条路线：一条深入平台、模型调用、工具系统和 Agent Runtime；另一条更接近 FDE，直接围绕客户问题完成端到端交付。Go 后端的工程基础在两条路线里都有价值。\n反问环节\n公司当前主要做通用 Agent，还是垂直业务 Agent?"
+      },
+      {
+        "file": "6a844011000000002500522e_9.jpg",
+        "summary": "反问环节其余 5 题，以及“今日求职复盘”前半部分。",
+        "extractedText": "开发岗需要直接参与客户需求和交付吗？\n团队如何评测 Agent 效果？有没有固定的 Evals 和回归集？\n项目中 Skills、MCP 和自研工具分别承担什么角色？\n公司内部使用哪些 AI 编程工具？生成代码怎样评审和进入生产环境？\n这个岗位未来更偏 Agent 平台工程，还是 FDE 式交付？\n今日求职复盘\n这场面试给我最大的感受是：求职是一场关于能力、信任、结果和分工效率的交易。公司关注的是把某项责任交给你以后，未来产生的价值能否覆盖工资、管理和失败成本。\n技术能力只是判断的一部分。公司还会观察你能否稳定交付、能否理解业务约束、出现问题时是否可信，以及需要投入多少管理成本。简历和面试的核心作用，就是用证据降低这些不确定性。"
+      },
+      {
+        "file": "6a844011000000002500522e_10.jpg",
+        "summary": "“今日求职复盘”后半部分，强调围绕清晰岗位簇准备可验证案例、避免无重点海投。",
+        "extractedText": "比“我熟悉 Agent、Skills 和 MCP”更有说服力的表达是：我处理过什么真实问题，当时有哪些限制，我采取了什么行动，得到了什么可验证结果，这套经验怎样迁移到你们的岗位。\n海投最大的问题，是同一份简历面对完全不同的岗位，项目表达也缺少重点。更有效的方式是选择一个清晰的岗位簇，围绕该岗位准备对应项目、案例和回答，让面试官快速看见你在当前问题上的比较优势。"
+      }
+    ],
+    "questions": [
+      {
+        "round": "通用",
+        "topic": "项目深挖",
+        "question": "先介绍一下你的 CLI Agent，它解决了什么问题？为什么选择 CLI 形态，没有选择 Web 或 IDE 插件？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "通用",
+        "topic": "项目深挖",
+        "question": "从用户输入一条任务开始，整个执行链路怎么走？模型、提示词、工具注册、Agent Loop 和会话存储分别放在哪一层？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "通用",
+        "topic": "Agent 架构",
+        "question": "Agent 怎样读取项目代码，又怎样判断哪些文件与任务相关？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "通用",
+        "topic": "Agent 架构",
+        "question": "工具返回几千行日志时，你怎么避免上下文被撑爆？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "通用",
+        "topic": "Agent 架构",
+        "question": "模型选择了错误工具，系统会怎样处理？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "通用",
+        "topic": "Agent Infra",
+        "question": "命令执行超时、进程卡死或用户主动取消时，怎样停止任务？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "通用",
+        "topic": "Agent Infra",
+        "question": "Agent 修改错文件以后，有没有回滚机制？怎样限制文件读取范围和 Shell 命令权限？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "通用",
+        "topic": "Agent 架构",
+        "question": "如果模型连续重复同一个动作，系统如何判断它进入了死循环？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "通用",
+        "topic": "LLM/RAG/评测",
+        "question": "项目做过哪些评测？怎么证明修改后效果真的提升了？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "通用",
+        "topic": "项目深挖",
+        "question": "这个项目里哪些代码由你独立完成，哪些部分使用了 AI 辅助？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "通用",
+        "topic": "Agent 架构",
+        "question": "如果明天更换模型，你的 Agent 架构需要修改多少？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "通用",
+        "topic": "Agent 架构",
+        "question": "你用过 Skills 吗？有没有自己设计过 Skill？追问：一个 Skill 应该包含什么？模型什么时候加载？多个 Skill 同时命中怎么办？Skill 执行失败后怎么恢复？你怎样测试一个 Skill 是否有效？",
+        "source": "both",
+        "candidateNotes": "参考回答：Skill 是可按需加载的任务能力包，至少包含清晰名称与描述、适用和禁用场景、主体流程、输入输出约束、失败处理及脚本/模板/参考资料；核心在触发边界（不能过宽或过窄）与明确验证标准；采用渐进式加载（平时仅暴露名称和简短描述，命中后加载完整流程，执行到具体环节才读脚本和参考资料）以控制上下文和减少干扰。"
+      },
+      {
+        "round": "通用",
+        "topic": "Agent 架构",
+        "question": "你用过 MCP 吗？有没有自己开发过 MCP Server？追问：MCP Server 如何定义工具？客户端和服务端怎样通信？工具调用超时怎么办？权限放在哪一层控制？服务断开以后怎样恢复？为什么不用普通 HTTP API？",
+        "source": "both",
+        "candidateNotes": "参考回答：先讲清 MCP Client、MCP Server 与底层业务服务的关系（Server 暴露工具/资源/提示，真实操作仍走既有 DB/内部 API）；实现 MCP Server 重点处理工具 Schema、参数校验、身份认证、超时取消、错误分类、幂等、审计日志和权限隔离；模型产生的工具调用仅代表调用意图，服务端须按普通后端安全标准重新校验。"
+      },
+      {
+        "round": "通用",
+        "topic": "Agent 架构",
+        "question": "MCP 和 Skills 有什么区别？如何组合使用？",
+        "source": "both",
+        "candidateNotes": "参考回答：Skills 偏任务经验与执行方法（解决“怎样完成”），MCP 偏标准化能力连接（解决“怎样发现并调用外部工具或数据”）；两者可组合使用，如代码审查 Skill 负责流程编排与经验约束，读取仓库/跑测试/查漏洞库由内置工具、CLI 或 MCP Server 完成。"
+      },
+      {
+        "round": "通用",
+        "topic": "Agent 架构",
+        "question": "Agent Loop 和普通模型调用有什么区别？什么时候结束？工具失败后是否继续？怎样避免无限循环？",
+        "source": "both",
+        "candidateNotes": "参考回答：基本流程是模型观察状态→决定动作→系统执行工具→结果交回模型多轮循环，直至任务完成、达最大步数、不可恢复错误或用户终止；工程难点在退出条件、错误恢复、重复动作检测、Token 预算和人工审批；模型说“完成了”只是信号之一，系统仍需检查文件是否真实修改、命令是否成功、测试是否通过及目标是否满足。"
+      },
+      {
+        "round": "通用",
+        "topic": "Agent 架构",
+        "question": "听说过 Deep Agent 吗？它和普通 Agent 有什么区别？",
+        "source": "both",
+        "candidateNotes": "参考回答：先确认是通用概念还是 LangChain 的 Deep Agents 框架；Deep Agent 面向长周期多步骤任务，强调任务规划、上下文管理、文件系统、子 Agent、长期记忆、沙箱和人工审批；普通 Agent 靠简单 ReAct Loop 做短任务，Deep Agent 将复杂目标拆阶段、大体积信息转移到文件/外部存储、独立子任务交给隔离上下文的子 Agent；“Deep”指任务执行深度和工程完整度而非单纯增加推理 Token。"
+      },
+      {
+        "round": "通用",
+        "topic": "HR/复盘",
+        "question": "知道 OPC 吗？有没有接触过？",
+        "source": "both",
+        "candidateNotes": "参考回答：AI 创业语境下指 One Person Company（一人公司），靠 AI Agent、自动化工具、软件和内容杠杆完成小团队工作；AI 降低研发/内容/客服/运营成本，但个人仍需承担需求判断、获客、交付、风险与最终责任，核心考验能否建立可重复运行的业务系统而非同时打开很多 AI 工具。"
+      },
+      {
+        "round": "通用",
+        "topic": "HR/复盘",
+        "question": "了解 FDE 吗？说说你的看法。",
+        "source": "both",
+        "candidateNotes": "参考回答：Forward Deployed Engineer，深入客户现场理解模糊需求，连接模型、Agent、数据与现有系统快速完成原型、部署与迭代；AI 演示容易而真正难点在业务理解、数据接入、权限、安全、评测和稳定交付；未来 Agent 开发岗将分化为平台/Runtime 路线与 FDE 端到端交付路线，Go 后端工程基础在两条路线均有价值。"
+      },
+      {
+        "round": "通用",
+        "topic": "HR/复盘",
+        "question": "反问环节：公司当前主要做通用 Agent 还是垂直业务 Agent？开发岗是否需要直接参与客户需求和交付？团队如何评测 Agent 效果、有没有固定的 Evals 和回归集？项目中 Skills、MCP 和自研工具分别承担什么角色？公司内部使用哪些 AI 编程工具、生成代码怎样评审和进入生产环境？岗位未来更偏 Agent 平台工程还是 FDE 式交付？",
+        "source": "image",
+        "candidateNotes": ""
+      }
+    ],
+    "takeaways": "某 AI 初创公司偏 Agent 工程与后端实现的面试，全程无八股，全部围绕 CLI Agent 项目做连续深挖，重点检验候选人是否真正理解 Agent 运行机制以及能否把 Demo 工程化为可靠系统（涵盖分层架构、上下文防撑爆、错误恢复、超时取消、文件回滚与权限隔离、死循环检测、评测、模型可替换性），并延伸考察 Skills、MCP、Agent Loop、Deep Agent 及 AI 行业角色概念（OPC、FDE）。求职复盘强调：面试是用可验证的“真实问题+约束+行动+结果+可迁移性”证据降低公司用人不确定性，应围绕清晰岗位簇深耕而非无重点海投。",
+    "isAuthenticInterview": true
+  },
+  {
+    "seq": 20,
+    "noteId": "6afb2196000000002a00d7c2",
+    "category": "后端开发",
+    "company": "字节跳动 - 中国交易与广告",
+    "role": "日常实习后端开发 - 一面",
+    "outcome": "凉经",
+    "title": "字节日常实习后端一面凉经",
+    "author": "VVVincent",
+    "likes": "244",
+    "published_at": "2026-11-16",
+    "url": "https://www.xiaohongshu.com/search_result/6afb2196000000002a00d7c2?xsec_token=ABfSWHGrLIoJDSyWUyNsE1LGOBzZWUmJjKvRIB4yk6pK0=&xsec_source=",
+    "imageCount": 5,
+    "noteBodyText": "好多没答出来，应该凉了 面试官挺好的，就是感觉有点疲劳 后续：已挂 #找实习 #后端开发 #面经",
+    "imageTranscripts": [
+      {
+        "file": "6afb2196000000002a00d7c2_1.jpg",
+        "summary": "面试基本信息（字节中国交易与广告部门、1小时）及项目相关问题 1-3",
+        "extractedText": "字节日常实习后端一面\n面试时间：2026.11.16\n部门：中国交易与广告\n面试时长：一小时\n一、项目相关\n1. 介绍一下项目，主要做了什么？遇到了哪些难点？\n2. 项目目前接入了哪些平台？数据如何获取？\n3. 为什么采用 Java + Python 双服务架构？"
+      },
+      {
+        "file": "6afb2196000000002a00d7c2_2.jpg",
+        "summary": "项目与 Agent、MySQL 表设计问题 4-8，以及 Java 基础问题 10-16（第16题跨页）",
+        "extractedText": "4. 为什么使用 Python 开发 Agent，而不是 Java?\n5. Agent 在项目中主要负责什么？\n6. Agent 任务如何触发？是定时任务还是手动触发？\n7. MySQL 主要存储哪些数据？涉及哪些表？\n8. 为什么这样设计数据库表结构？为什么不拆表？\n二、Java 基础\n10. String 和 StringBuilder 有什么区别？\n11. StringBuilder 和 StringBuffer 有什么区别？\n12. 面向对象的三大特性是什么？\n13. Java 是值传递还是引用传递？为什么？\n14. HashMap 的底层数据结构是什么？\n15. HashMap 为什么使用红黑树？为什么不用其他树？\n16. HashMap 是线程安全的吗？如何保证线程安"
+      },
+      {
+        "file": "6afb2196000000002a00d7c2_3.jpg",
+        "summary": "Java 基础续 16-18、并发与 JVM 19-22、Spring/Spring Boot 23-24、MySQL 25-27",
+        "extractedText": "全？\n17. ConcurrentHashMap 如何实现线程安全？\n18. 深拷贝和浅拷贝有什么区别？\n三、并发与 JVM\n19. Java 有哪些并发编程方式？\n20. 除了线程，还有哪些并发方式？\n21. synchronized、CAS、ReentrantLock 相关知识。\n22. Java 垃圾回收是怎么实现的？\n四、Spring / Spring Boot\n23. Spring IoC 是什么？\n24. Spring Bean 的生命周期是怎样的？\n五、MySQL\n25. MySQL 使用的存储引擎是什么？\n26. 除了 InnoDB，还知道哪些存储引擎？\n27. InnoDB 有什么特性？"
+      },
+      {
+        "file": "6afb2196000000002a00d7c2_4.jpg",
+        "summary": "MySQL 索引问题 28-29、算法手撕（送快递/打家劫舍）、开放性问题与 AI 追问 30-34、反问问题",
+        "extractedText": "28. MySQL 索引是什么？底层如何实现？\n29. 为什么 MySQL 索引采用 B+ 树？\n六、算法手撕\n送快递问题（LeetCode 198 打家劫舍）\n给定一排房子，每个房子有对应的配送报酬，相邻房子不能在同一天配送，求一天内能够获得的最大报酬。\n七、开放性问题\n30. 平时是怎么学习新技术的？\n31. 如何使用 AI 辅助学习？\n32. 平时如何学习 AI 相关知识？\n33. 最近学习了什么 AI 新技术？介绍一下。\n34. 追问deepseek Super Agent 相关。\n八、反问\n实习生入职后的主要工作内容是什么？"
+      },
+      {
+        "file": "6afb2196000000002a00d7c2_5.jpg",
+        "summary": "反问环节面试官回答（后端业务开发、架构与 AI 方向探索）",
+        "extractedText": "面试官回答：主要包括后端业务开发，以及架构相关技术工作和 AI 方向探索。"
+      }
+    ],
+    "questions": [
+      {
+        "round": "一面",
+        "topic": "项目深挖",
+        "question": "介绍一下项目，主要做了什么？遇到了哪些难点？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "项目深挖",
+        "question": "项目目前接入了哪些平台？数据如何获取？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "项目深挖",
+        "question": "为什么采用 Java + Python 双服务架构？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent 架构",
+        "question": "为什么使用 Python 开发 Agent，而不是 Java？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent 架构",
+        "question": "Agent 在项目中主要负责什么？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent 架构",
+        "question": "Agent 任务如何触发？是定时任务还是手动触发？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "项目深挖",
+        "question": "MySQL 主要存储哪些数据？涉及哪些表？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "项目深挖",
+        "question": "为什么这样设计数据库表结构？为什么不拆表？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "后端/中间件",
+        "question": "String 和 StringBuilder 有什么区别？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "后端/中间件",
+        "question": "StringBuilder 和 StringBuffer 有什么区别？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "后端/中间件",
+        "question": "面向对象的三大特性是什么？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "后端/中间件",
+        "question": "Java 是值传递还是引用传递？为什么？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "后端/中间件",
+        "question": "HashMap 的底层数据结构是什么？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "后端/中间件",
+        "question": "HashMap 为什么使用红黑树？为什么不用其他树？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "后端/中间件",
+        "question": "HashMap 是线程安全的吗？如何保证线程安全？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "后端/中间件",
+        "question": "ConcurrentHashMap 如何实现线程安全？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "后端/中间件",
+        "question": "深拷贝和浅拷贝有什么区别？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "后端/中间件",
+        "question": "Java 有哪些并发编程方式？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "后端/中间件",
+        "question": "除了线程，还有哪些并发方式？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "后端/中间件",
+        "question": "synchronized、CAS、ReentrantLock 相关知识。",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "后端/中间件",
+        "question": "Java 垃圾回收是怎么实现的？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "后端/中间件",
+        "question": "Spring IoC 是什么？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "后端/中间件",
+        "question": "Spring Bean 的生命周期是怎样的？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "后端/中间件",
+        "question": "MySQL 使用的存储引擎是什么？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "后端/中间件",
+        "question": "除了 InnoDB，还知道哪些存储引擎？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "后端/中间件",
+        "question": "InnoDB 有什么特性？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "后端/中间件",
+        "question": "MySQL 索引是什么？底层如何实现？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "后端/中间件",
+        "question": "为什么 MySQL 索引采用 B+ 树？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "算法手撕",
+        "question": "送快递问题（LeetCode 198 打家劫舍）：给定一排房子，每个房子有对应的配送报酬，相邻房子不能在同一天配送，求一天内能够获得的最大报酬。",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "HR/复盘",
+        "question": "平时是怎么学习新技术的？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "HR/复盘",
+        "question": "如何使用 AI 辅助学习？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "LLM/RAG/评测",
+        "question": "平时如何学习 AI 相关知识？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "LLM/RAG/评测",
+        "question": "最近学习了什么 AI 新技术？介绍一下。",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent 架构",
+        "question": "追问 DeepSeek Super Agent 相关。",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "HR/复盘",
+        "question": "（反问）实习生入职后的主要工作内容是什么？",
+        "source": "image",
+        "candidateNotes": "面试官回答：主要包括后端业务开发，以及架构相关技术工作和 AI 方向探索。"
+      }
+    ],
+    "takeaways": "字节中国交易与广告日常实习后端一面，时长 1 小时，整体覆盖项目架构（Java + Python 双服务、Agent 职责与触发、MySQL 表设计）、Java/JVM/Spring/MySQL 经典八股、一道中等偏简单 DP 手撕（打家劫舍），以及 AI 新技术与 DeepSeek Super Agent 开放追问。候选人反馈很多题没答出来，最终已挂；面试官人很好但显疲劳。反问确认团队工作含后端业务开发、架构及 AI 方向探索。",
+    "isAuthenticInterview": true
+  },
+  {
+    "seq": 21,
+    "noteId": "6afad15f000000002b0366e0",
+    "category": "后端开发",
+    "company": "小红书",
+    "role": "寒假实习后端开发（原投递岗位名称为 Agent 开发）- 一面",
+    "outcome": "凉经",
+    "title": "小红书后端开发一面凉经",
+    "author": "421hz",
+    "likes": "184",
+    "published_at": "2026-11-16",
+    "url": "https://www.xiaohongshu.com/search_result/6afad15f000000002b0366e0?xsec_token=ABhGin4f49LhEIGre0YBD-9rQxaRmshz6cZk3u508LsOw=&xsec_source=",
+    "imageCount": 11,
+    "noteBodyText": "岗位上写的是agent开发，导致我一直在看agent项目，结果面试官一进来说我们这个岗位是后端开发 归根结底还是我太菜了，要好好沉淀去了 虽然拷打了很多问题，但是面试官很善良！很耐心！看我不会，一直在引导我 收获很大 -------- 一直到月底都要复习期末了，只能抽空背背八股和算法了 #寒假实习 #大厂实习 #凉经 #面经",
+    "imageTranscripts": [
+      {
+        "file": "6afad15f000000002b0366e0_1.jpg",
+        "summary": "封面页：小红书后端开发一面凉经",
+        "extractedText": "小红书后端开发一面凉经\n右划查看全文"
+      },
+      {
+        "file": "6afad15f000000002b0366e0_2.jpg",
+        "summary": "Redis 与 MySQL 基础：自我介绍及 Q2-Q4（Redis 数据结构、Lua 脚本、事务 ACID）",
+        "extractedText": "Redis 与 MySQL 基础\nQ1.自我介绍\nQ2. Redis 有哪些常用数据结构和命令？\nQ2. 你在项目中实际使用过哪些 Redis 命令？分别用在什么场景？\nQ3. Lua 脚本与直接执行普通 Redis 命令有什么区别？\nQ4. 你如何理解事务？事务的 ACID 四个特性分别是什么？"
+      },
+      {
+        "file": "6afad15f000000002b0366e0_3.jpg",
+        "summary": "Redis Lua 回滚与 MySQL 事务可见性、索引原理及代价（Q5-Q9）",
+        "extractedText": "Q5. Redis Lua 脚本执行过程中，如果某条指令失败，前面已经执行的修改会整体回滚吗？\nQ6. 你使用过 MySQL 事务吗？同一事务内先 INSERT，再 SELECT，在 COMMIT 之前能读到刚插入的数据吗？\nQ7. 为什么建立 MySQL 索引能够加快查询？\nQ8. 给每个字段都建立索引，所有查询都会变快吗？应该给哪些字段建立索引？\nQ9. 建立索引有什么代价？除了占用内存，还会带来哪些空间和性能开销？"
+      },
+      {
+        "file": "6afad15f000000002b0366e0_4.jpg",
+        "summary": "秒杀项目与库存扣减（Q10-Q13）：防超卖流程、Redis 作用、纯 MySQL 方案、二次开发改动",
+        "extractedText": "秒杀项目与库存扣减\nQ10. 项目中的秒杀防超卖是怎么实现的？请说明完整处理流程。\nQ11. 秒杀流程为什么引入 Redis？主要解决的是防超卖问题，还是性能问题？\nQ12. 不考虑性能，只使用 MySQL，能否完成购买资格判断、库存扣减和防超卖？\nQ13. 这个项目是在开源项目基础上二次开发的吗？你改动了哪些部分？"
+      },
+      {
+        "file": "6afad15f000000002b0366e0_5.jpg",
+        "summary": "秒杀项目深挖（Q14-Q18）：数据库表设计、Redis/MySQL 双库存、MQ 异步削峰、读写分离与更新时机",
+        "extractedText": "Q14. 项目中有哪些核心数据库表？用户表、优惠券表和商户表分别有哪些字段？\nQ15. Redis 和 MySQL 是否各维护了一份库存？两边扣减库存的流程是什么？\nQ16. 使用消息队列异步处理后，为什么能降低 MySQL 的压力？哪些数据库操作被减少或转移了？\nQ17. 如果读操作放到 Redis，库存扣减仍然交给 MySQL，是否可行？\nQ18. Redis 库存什么时候初始化？请求进来后，Redis 与 MySQL 的库存分别在什么时机更新？"
+      },
+      {
+        "file": "6afad15f000000002b0366e0_6.jpg",
+        "summary": "高并发超卖推演（Q19-Q20）及多级缓存与数据一致性（Q21-Q22，第22题跨页）",
+        "extractedText": "Q19. 库存只有 100 件，同时来了 1000 个请求。如果 Redis 只判断库存大于零，等 MySQL 扣减后再同步库存，这些请求是否都会通过校验？最终会不会超卖？\nQ20. 如果发现上述库存更新流程存在问题，你会如何调整？\n多级缓存与数据一致性\nQ21. Caffeine 本地缓存与 Redis 缓存有什么区别？在数据共享、访问性能和适用场景上有什么不同？\nQ22. 数据库与缓存如何保持一致？先更新数据库、再删除缓存，后续请求一定能"
+      },
+      {
+        "file": "6afad15f000000002b0366e0_7.jpg",
+        "summary": "缓存一致性深挖（Q22续-Q25）与音乐 Feed 场景设计引入",
+        "extractedText": "读到最新数据吗？\nQ23. 如果数据库只更新一次，并且成功删除了缓存，在高并发读的情况下，后续请求还有可能读到旧值吗？\nQ24. 多级缓存的读取和回填流程是什么？本地缓存、Redis 和数据库分别在什么时候被访问？\nQ25. 如果旧的数据库查询结果在缓存删除后才回填，这份旧数据会保留多久？与 TTL 有什么关系？\n音乐 Feed 场景设计(代替手撕，如图)\n题设：按音乐查询关联笔记，支持排序"
+      },
+      {
+        "file": "6afad15f000000002b0366e0_8.jpg",
+        "summary": "音乐 Feed 场景题完整题设与追问截图（含 29-33 五条追问）",
+        "extractedText": "音乐 Feed 场景题\n题设：两个实体模型为音乐和笔记；一条笔记最多关联一首音乐。打开某音乐页面，按排序规则分页展示关联笔记，每首音乐最多 1,000 条；音乐数量为千万级，需考虑热点音乐访问与缓存击穿。无需编写完整业务代码，先定义接口并讨论存储设计。\n29. 设计音乐关联笔记列表：接口、存储与排序怎么做？\n30. 请求参数如何定义？为什么用音乐 URL？分页起始 ID 是什么？\n31. 客户端带上次笔记 ID，怎样在 Redis 取下一批？每次都要重新排序吗？\n32. 该用 Redis 的什么结构、什么命令？Hash 能保存有序列表吗？\n33. 热门音乐缓存过期导致缓存击穿，是什么？怎么避免？"
+      },
+      {
+        "file": "6afad15f000000002b0366e0_9.jpg",
+        "summary": "音乐 Feed 场景设计卡片细化问题（Q26-Q29，含 AI 辅助开发边界追问）",
+        "extractedText": "和分页，最多展示 1000 条。无需编写完整代码，先讨论接口与存储设计。\nQ26. 如何设计音乐关联笔记列表的接口与后端存储？整体查询流程是什么？\nQ27. 你实际编写、设计过哪些接口？使用 AI 开发时，哪些部分由你设计，哪些部分由 AI 实现？这道题的困难是没有思路，还是写不出代码？\nQ28. 接口应该接收哪些参数、返回哪些字段？一次请求返回的笔记列表应该是什么数据结构？\nQ29. 接口支持翻页时，分页参数应该"
+      },
+      {
+        "file": "6afad15f000000002b0366e0_10.jpg",
+        "summary": "音乐 Feed 存储结构选型（Q29续-Q31）与系统稳定性、日志和监控指标（Q32-Q33，第33题跨页）",
+        "extractedText": "怎样设计？页码和每页条数如何表达？\nQ30. 音乐与笔记的关联关系如何存储？如果 Redis 以音乐 ID 作为 key，value 应该保存什么？\nQ31. 为什么选择 ZSET 保存笔记列表？它与 List 有什么区别？需要按分数排序时，哪一种更合适？\n系统稳定性与监控\nQ32. 接口的系统稳定性如何保障？日志应该记录哪些信息，如何定位请求链路中的问题？\nQ33. 你实际记录过哪些监控指标？除"
+      },
+      {
+        "file": "6afad15f000000002b0366e0_11.jpg",
+        "summary": "监控指标续（Q33）及反问环节（Q34-Q35）",
+        "extractedText": "了成功率、失败率和空结果率，还应该关注哪些指标？\n反问\nQ34. MySQL 事务、索引等问题，在实际业务中通常如何处理？应该通过哪些实际场景补强这些能力？\nQ35. 团队日常开发如何使用 AI？需求评审、接口设计、实现和代码 Review 通常如何进行？"
+      }
+    ],
+    "questions": [
+      {
+        "round": "一面",
+        "topic": "HR/复盘",
+        "question": "自我介绍。",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "后端/中间件",
+        "question": "Redis 有哪些常用数据结构和命令？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "项目深挖",
+        "question": "你在项目中实际使用过哪些 Redis 命令？分别用在什么场景？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "后端/中间件",
+        "question": "Lua 脚本与直接执行普通 Redis 命令有什么区别？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "后端/中间件",
+        "question": "你如何理解事务？事务的 ACID 四个特性分别是什么？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "后端/中间件",
+        "question": "Redis Lua 脚本执行过程中，如果某条指令失败，前面已经执行的修改会整体回滚吗？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "后端/中间件",
+        "question": "你使用过 MySQL 事务吗？同一事务内先 INSERT，再 SELECT，在 COMMIT 之前能读到刚插入的数据吗？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "后端/中间件",
+        "question": "为什么建立 MySQL 索引能够加快查询？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "后端/中间件",
+        "question": "给每个字段都建立索引，所有查询都会变快吗？应该给哪些字段建立索引？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "后端/中间件",
+        "question": "建立索引有什么代价？除了占用内存，还会带来哪些空间和性能开销？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "项目深挖",
+        "question": "项目中的秒杀防超卖是怎么实现的？请说明完整处理流程。",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "项目深挖",
+        "question": "秒杀流程为什么引入 Redis？主要解决的是防超卖问题，还是性能问题？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "后端/中间件",
+        "question": "不考虑性能，只使用 MySQL，能否完成购买资格判断、库存扣减和防超卖？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "项目深挖",
+        "question": "这个项目是在开源项目基础上二次开发的吗？你改动了哪些部分？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "项目深挖",
+        "question": "项目中有哪些核心数据库表？用户表、优惠券表和商户表分别有哪些字段？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "项目深挖",
+        "question": "Redis 和 MySQL 是否各维护了一份库存？两边扣减库存的流程是什么？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "后端/中间件",
+        "question": "使用消息队列异步处理后，为什么能降低 MySQL 的压力？哪些数据库操作被减少或转移了？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "系统设计",
+        "question": "如果读操作放到 Redis，库存扣减仍然交给 MySQL，是否可行？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "项目深挖",
+        "question": "Redis 库存什么时候初始化？请求进来后，Redis 与 MySQL 的库存分别在什么时机更新？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "系统设计",
+        "question": "库存只有 100 件，同时来了 1000 个请求。如果 Redis 只判断库存大于零，等 MySQL 扣减后再同步库存，这些请求是否都会通过校验？最终会不会超卖？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "系统设计",
+        "question": "如果发现上述库存更新流程存在问题，你会如何调整？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "后端/中间件",
+        "question": "Caffeine 本地缓存与 Redis 缓存有什么区别？在数据共享、访问性能和适用场景上有什么不同？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "后端/中间件",
+        "question": "数据库与缓存如何保持一致？先更新数据库、再删除缓存，后续请求一定能读到最新数据吗？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "后端/中间件",
+        "question": "如果数据库只更新一次，并且成功删除了缓存，在高并发读的情况下，后续请求还有可能读到旧值吗？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "后端/中间件",
+        "question": "多级缓存的读取和回填流程是什么？本地缓存、Redis 和数据库分别在什么时候被访问？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "后端/中间件",
+        "question": "如果旧的数据库查询结果在缓存删除后才回填，这份旧数据会保留多久？与 TTL 有什么关系？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "系统设计",
+        "question": "【音乐 Feed 场景设计（代替手撕）】题设：两个实体模型为音乐和笔记；一条笔记最多关联一首音乐。打开某音乐页面，按排序规则分页展示关联笔记，每首音乐最多 1,000 条；音乐数量为千万级，需考虑热点音乐访问与缓存击穿。无需编写完整业务代码，先定义接口并讨论存储设计。问题：如何设计音乐关联笔记列表的接口、后端存储与排序？整体查询流程是什么？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "项目深挖",
+        "question": "你实际编写、设计过哪些接口？使用 AI 开发时，哪些部分由你设计，哪些部分由 AI 实现？这道场景题的困难是没有思路，还是写不出代码？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "系统设计",
+        "question": "接口应该接收哪些参数、返回哪些字段？一次请求返回的笔记列表应该是什么数据结构？（追问：为什么用音乐 URL？分页起始 ID 是什么？）",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "系统设计",
+        "question": "接口支持翻页时，分页参数应该怎样设计？页码和每页条数如何表达？（追问：客户端带上次笔记 ID，怎样在 Redis 取下一批？每次都要重新排序吗？）",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "系统设计",
+        "question": "音乐与笔记的关联关系如何存储？如果 Redis 以音乐 ID 作为 key，value 应该保存什么？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "系统设计",
+        "question": "为什么选择 ZSET 保存笔记列表？它与 List 有什么区别？需要按分数排序时，哪一种更合适？（追问：该用 Redis 的什么结构、什么命令？Hash 能保存有序列表吗？）",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "系统设计",
+        "question": "热门音乐缓存过期导致缓存击穿，是什么？怎么避免？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "系统设计",
+        "question": "接口的系统稳定性如何保障？日志应该记录哪些信息，如何定位请求链路中的问题？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "系统设计",
+        "question": "你实际记录过哪些监控指标？除了成功率、失败率和空结果率，还应该关注哪些指标？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "HR/复盘",
+        "question": "（反问）MySQL 事务、索引等问题，在实际业务中通常如何处理？应该通过哪些实际场景补强这些能力？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "HR/复盘",
+        "question": "（反问）团队日常开发如何使用 AI？需求评审、接口设计、实现和代码 Review 通常如何进行？",
+        "source": "image",
+        "candidateNotes": ""
+      }
+    ],
+    "takeaways": "岗位 JD 写着 Agent 开发，候选人赛前主攻 Agent 项目，进面才发现实际考纯后端开发，导致准备错位。面试全程从 Redis/MySQL 基础深挖到秒杀防超卖架构漏洞推演、多级缓存一致性并发竞态，再用“千万级音乐 Feed 关联笔记分页排序+热点防击穿”场景设计替代算法手撕，并追问日志链路排查、监控指标及 AI 辅助开发中的个人设计占比。面试官非常耐心友善、持续引导，候选人自评基础薄弱需回去沉淀八股和算法。",
+    "isAuthenticInterview": true
+  },
+  {
+    "seq": 22,
+    "noteId": "6afb16970000000026025fc7",
+    "category": "后端开发",
+    "company": "腾讯",
+    "role": "后端开发实习 - 一面",
+    "outcome": "凉经",
+    "title": "腾讯后端实习一面凉经",
+    "author": "黄毛哥布林",
+    "likes": "80",
+    "published_at": "2026-11-16",
+    "url": "https://www.xiaohongshu.com/search_result/6afb16970000000026025fc7?xsec_token=ABfSWHGrLIoJDSyWUyNsE1LAsoiX-2tqTskNrBPif-QAA=&xsec_source=",
+    "imageCount": 6,
+    "noteBodyText": "面了将近一小时，秒挂。 复盘，容易卡在“代码实际怎么跑”和“这个提升数字怎么算出来”这之类追问。还有技术选型这方面也得多关注一点。 #凉经 #面试复盘",
+    "imageTranscripts": [
+      {
+        "file": "6afb16970000000026025fc7_1.jpg",
+        "summary": "封面页：腾讯后端实习一面凉经",
+        "extractedText": "腾讯后端实习一面凉经\n右划查看全文"
+      },
+      {
+        "file": "6afb16970000000026025fc7_2.jpg",
+        "summary": "自我介绍、项目背景与记忆机制对比、记忆分层/存储选型/用户隔离/异步压缩触发（1-6）",
+        "extractedText": "1. 自我介绍。\n2. 你这两个项目是个人项目、课题组项目，还是实习项目？你独立完成了哪些部分，占比多少？实现或调研过程中最难的是哪一部分？\n3. 两个项目的记忆机制有什么区别？为什么没有共用一套方案？\n记忆分层、写入与压缩\n4. 为什么用 Redis 存工作记忆、用 ChromaDB 存长期记忆？用户画像存在哪里？\n5. 长期记忆里的内容如何按用户隔离？用的是会话 ID、用户 ID，还是两者一起用？\n6. 工作记忆是同步压缩还是异步压缩？压缩由什么触发？是通过异步任务监听 Redis 中的会话消息数吗？"
+      },
+      {
+        "file": "6afb16970000000026025fc7_3.jpg",
+        "summary": "记忆压缩边界条件与重启恢复、工作记忆/情景记忆/用户画像分层与抽取流程、写入时机（7-12）",
+        "extractedText": "7. 如果会话在达到压缩阈值前就结束了，消息怎么处理？多久没有新消息会触发压缩？\n8. 如果服务在等待压缩期间重启，会发生什么？有没有考虑恢复方案？\n9. 工作记忆、情景记忆和用户画像的边界是什么？给你一条信息，怎么判断该归入哪一层？\n10. 情景记忆和用户画像分别从什么内容抽取？用户画像的完整抽取流程怎么实现，是否异步？两者的抽取规则和系统 Prompt 有什么区别？\n11. 如果情景记忆已经包含了用户画像中的信息，为什么还要单独保留画像？\n12. 工作记忆在请求到达和模型回答完成时分别写入什么？为什么不在回答结束后把两者一次性写入？"
+      },
+      {
+        "file": "6afb16970000000026025fc7_4.jpg",
+        "summary": "记忆冲突检测与解决、按轮检索 vs 模型自主检索、Prompt 拼接与前缀缓存命中率（13-17）",
+        "extractedText": "记忆冲突、召回与 Prompt\n13. 如果用户原先住在北京，后来又说搬到了上海，系统怎么判断用户画像发生了冲突，又怎么处理？\n14. 情景记忆没有结构化字段时，怎么检测和处理冲突？假设召回了十条记忆，能在交给模型之前判断哪几条冲突吗？如果事实缺少明确的时间描述，模型怎么判断哪条更新？\n15. 记忆召回后会给模型多少条？把召回结果都交给模型判断，会带来怎样的 Token 开销和效率影响？如果重新设计，你会怎么解决记忆冲突？\n16. 记忆是每轮都检索，还是由模型判断要不要查？这两种做法各有什么优缺点？\n17. 召回记忆后，发给模型的 Prompt 怎么组织？为什么把记忆追加在末尾？这样做与前缀缓存命中率有什么关系？"
+      },
+      {
+        "file": "6afb16970000000026025fc7_5.jpg",
+        "summary": "上下文窗口溢出、记忆提示词注入安全、BM25+向量混合检索与相似度选型、Coding Agent 评测抽样与提升指标（18-23，第23题跨页）",
+        "extractedText": "18. 如果召回的内容太多，超过了上下文窗口，怎么处理？\n19. 如果恶意指令被存进记忆，会不会在后续问答中被召回并造成提示词注入？\n混合检索与项目评测\n20. BM25 关键词检索和向量检索的结果是怎么融合并排序的？\n21. 向量召回用什么方法计算距离或相似度？接口返回的分数范围是多少？为什么选余弦相似度，欧氏距离和内积分别适合什么场景？\n22. Coding Agent 评测用的十段对话是怎么从公开测试集中选出来的？抽样时有区分测试类别吗？如果测试集包含单跳、多跳、对话时序、跨会话等类型，你会选哪类来重新测试？\n23. 评测里提升了 8.96 个百分点，比较"
+      },
+      {
+        "file": "6afb16970000000026025fc7_6.jpg",
+        "summary": "评测基线追问（23续）、64GB 单机海量日志 Top 100 场景题（24）及最大连续子数组和（25）",
+        "extractedText": "用的基线是什么？是官方基线吗？\n场景题与手撕\n24. 每次用户请求都按用户 ID 记一条日志。只有一台 64 GB 的机器，怎么从海量日志中找出请求最多的 100 个用户？先说一个朴素方案。如果数据无法全部装入内存，怎么做？如果要分片，按什么规则切分？\n25. 最大连续子数组和，请讲一下解题思路和时间复杂度。"
+      }
+    ],
+    "questions": [
+      {
+        "round": "一面",
+        "topic": "HR/复盘",
+        "question": "自我介绍。",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "项目深挖",
+        "question": "你这两个项目是个人项目、课题组项目，还是实习项目？你独立完成了哪些部分，占比多少？实现或调研过程中最难的是哪一部分？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent 架构",
+        "question": "两个项目的记忆机制有什么区别？为什么没有共用一套方案？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent 架构",
+        "question": "为什么用 Redis 存工作记忆、用 ChromaDB 存长期记忆？用户画像存在哪里？",
+        "source": "image",
+        "candidateNotes": "复盘提到技术选型方面需要更多关注。"
+      },
+      {
+        "round": "一面",
+        "topic": "Agent Infra",
+        "question": "长期记忆里的内容如何按用户隔离？用的是会话 ID、用户 ID，还是两者一起用？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent Infra",
+        "question": "工作记忆是同步压缩还是异步压缩？压缩由什么触发？是通过异步任务监听 Redis 中的会话消息数吗？",
+        "source": "image",
+        "candidateNotes": "复盘提到容易卡在“代码实际怎么跑”的追问。"
+      },
+      {
+        "round": "一面",
+        "topic": "Agent Infra",
+        "question": "如果会话在达到压缩阈值前就结束了，消息怎么处理？多久没有新消息会触发压缩？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent Infra",
+        "question": "如果服务在等待压缩期间重启，会发生什么？有没有考虑恢复方案？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent 架构",
+        "question": "工作记忆、情景记忆和用户画像的边界是什么？给你一条信息，怎么判断该归入哪一层？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent 架构",
+        "question": "情景记忆和用户画像分别从什么内容抽取？用户画像的完整抽取流程怎么实现，是否异步？两者的抽取规则和系统 Prompt 有什么区别？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent 架构",
+        "question": "如果情景记忆已经包含了用户画像中的信息，为什么还要单独保留画像？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent Infra",
+        "question": "工作记忆在请求到达和模型回答完成时分别写入什么？为什么不在回答结束后把两者一次性写入？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent 架构",
+        "question": "如果用户原先住在北京，后来又说搬到了上海，系统怎么判断用户画像发生了冲突，又怎么处理？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent 架构",
+        "question": "情景记忆没有结构化字段时，怎么检测和处理冲突？假设召回了十条记忆，能在交给模型之前判断哪几条冲突吗？如果事实缺少明确的时间描述，模型怎么判断哪条更新？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent 架构",
+        "question": "记忆召回后会给模型多少条？把召回结果都交给模型判断，会带来怎样的 Token 开销和效率影响？如果重新设计，你会怎么解决记忆冲突？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent 架构",
+        "question": "记忆是每轮都检索，还是由模型判断要不要查？这两种做法各有什么优缺点？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent Infra",
+        "question": "召回记忆后，发给模型的 Prompt 怎么组织？为什么把记忆追加在末尾？这样做与前缀缓存命中率有什么关系？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent 架构",
+        "question": "如果召回的内容太多，超过了上下文窗口，怎么处理？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent Infra",
+        "question": "如果恶意指令被存进记忆，会不会在后续问答中被召回并造成提示词注入？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "LLM/RAG/评测",
+        "question": "BM25 关键词检索和向量检索的结果是怎么融合并排序的？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "LLM/RAG/评测",
+        "question": "向量召回用什么方法计算距离或相似度？接口返回的分数范围是多少？为什么选余弦相似度，欧氏距离和内积分别适合什么场景？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "LLM/RAG/评测",
+        "question": "Coding Agent 评测用的十段对话是怎么从公开测试集中选出来的？抽样时有区分测试类别吗？如果测试集包含单跳、多跳、对话时序、跨会话等类型，你会选哪类来重新测试？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "LLM/RAG/评测",
+        "question": "评测里提升了 8.96 个百分点，比较用的基线是什么？是官方基线吗？",
+        "source": "both",
+        "candidateNotes": "复盘明确提到容易卡在“这个提升数字怎么算出来”的追问。"
+      },
+      {
+        "round": "一面",
+        "topic": "系统设计",
+        "question": "每次用户请求都按用户 ID 记一条日志。只有一台 64 GB 的机器，怎么从海量日志中找出请求最多的 100 个用户？先说一个朴素方案。如果数据无法全部装入内存，怎么做？如果要分片，按什么规则切分？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "算法手撕",
+        "question": "最大连续子数组和，请讲一下解题思路和时间复杂度。",
+        "source": "image",
+        "candidateNotes": ""
+      }
+    ],
+    "takeaways": "腾讯后端实习一面持续近一小时后秒挂。全程极具深度地拷打 Agent 记忆系统工程落地细节：涵盖记忆分层边界（工作记忆/情景记忆/用户画像）、Redis/ChromaDB 选型、异步压缩触发与重启容灾、结构化与非结构化记忆冲突解决、Prompt 排布与 KV Prefix Cache 命中率、记忆投毒导致 Prompt Injection、混合检索与相似度选型、以及 Coding Agent 评测抽样与 8.96% 指标基线核验；末尾考 64GB 单机海量日志 Top 100 场景题与最大连续子数组和。候选人复盘三大挂因：容易卡在“代码实际怎么跑”、卡在“提升数字怎么算出来”、以及技术选型依据准备不足。",
+    "isAuthenticInterview": true
+  },
+  {
+    "seq": 23,
+    "noteId": "69dcac070000000023010a18",
+    "category": "后端开发",
+    "company": "腾讯 - WXG 微信支付",
+    "role": "暑期实习后台开发（C++ / Python）- 一面",
+    "outcome": "凉经",
+    "title": "WXG微信支付后台开发一面凉经",
+    "author": "SomeBottle",
+    "likes": "64",
+    "published_at": "2026-04-13",
+    "url": "https://www.xiaohongshu.com/search_result/69dcac070000000023010a18?xsec_token=ABW-UN8GKE7Zcoe4VTEdX1zTRFbgZHhkA19XZ3Sk0hCio=&xsec_source=",
+    "imageCount": 2,
+    "noteBodyText": "第一次参加实习面试。 3 月 31 日投的简历，4 月 9 日早上被捞了，面试官打电话介绍了一下团队以及技术栈。一看是微信支付团队，自知难以战胜，不过还是决定来试试。 （PS: 我其实是想往 Go + Python 技术栈走，但这个团队主要是 C++ 和 Python，不知道为什么捞了我） 因为是第一次，刚开始还真挺紧张，自我介绍都卡壳了一下，有些尴尬 (ᵕ—ᴗ—) 1. 主要是问了我第一个项目的内容，Agent、RAG 相关，不过面试官说他也不是很懂这些，简单挖了一些细节就继续了（10 分钟左右）。 2. 给了一个在线文档，有 4 道题，选两道做，直接在文档里写（没有用面呗）。选了螺旋矩阵和实现大根堆（30 分钟）。写题这里感觉自己也挺紧张的。第二题我写了个插入法建堆，快到时间的时候想起来了自底向上建堆的写法。 3. 最后针对代码进行了讨论，第一题螺旋矩阵有一句写错地方了，立马纠正了；第二题则问了两种建堆方法的复杂度，结果咱有点紧张，脑袋过热把自底向上建堆的复杂度分析错了，应该是 O(n).... 4. 最后反问了一下公司里 AI 编码的使用情况。 总时长 40-50 分钟左右，面完后 10 分钟左右就挂了，意料之中。不如说这几天一直很心累，这样挂了我还挺如释重负的，WXG 果然很严格，个人能力还是差了 (ᵕ • ᴗ •)。 #面试 #面经 #腾讯 #WXG #大厂 #后端开发 #暑期实习",
+    "imageTranscripts": [
+      {
+        "file": "69dcac070000000023010a18_1.jpg",
+        "summary": "封面页：WXG微信支付后台开发一面凉经",
+        "extractedText": "WXG微信支付后台开发一面凉经"
+      },
+      {
+        "file": "69dcac070000000023010a18_2.jpg",
+        "summary": "腾讯校园招聘流程结束（挂面）通知截图",
+        "extractedText": "前序流程已结束，期待新流程再会\n腾讯校园招聘不设投递和面试次数上限，我们鼓励每一次勇敢的尝试。\n前序流程结束后，简历已回到简历库供面试官重新筛选。同时，前序流程的结束，不会影响后续新流程的发起，欢迎持续关注。你也可以在完善、更新简历后重新投递心仪岗位，期待你的加入！"
+      }
+    ],
+    "questions": [
+      {
+        "round": "一面",
+        "topic": "HR/复盘",
+        "question": "自我介绍。",
+        "source": "text",
+        "candidateNotes": "第一次参加实习面试比较紧张，自我介绍卡壳了一下。"
+      },
+      {
+        "round": "一面",
+        "topic": "项目深挖",
+        "question": "深挖简历中第一个 Agent、RAG 相关项目的内容与实现细节（约 10 分钟）。",
+        "source": "text",
+        "candidateNotes": "面试官表示自己也不是很懂 Agent/RAG，简单挖了一些细节后进入手撕环节。"
+      },
+      {
+        "round": "一面",
+        "topic": "算法手撕",
+        "question": "在线文档 4 选 2 手撕（30 分钟，直接在在线文档写，无 IDE/面呗）：第一题——螺旋矩阵，并针对代码进行复盘讨论。",
+        "source": "text",
+        "candidateNotes": "写题时紧张，代码讨论环节发现有一句写错地方了，当场立马纠正。"
+      },
+      {
+        "round": "一面",
+        "topic": "算法手撕",
+        "question": "在线文档 4 选 2 手撕：第二题——实现大根堆；代码讨论追问插入法建堆与自底向上建堆两种方法的时间复杂度。",
+        "source": "text",
+        "candidateNotes": "先写了插入法建堆，快到时间时想起自底向上建堆；讨论复杂度时因紧张脑袋过热，把自底向上建堆的复杂度分析错了（正确应为 O(n)）。"
+      },
+      {
+        "round": "一面",
+        "topic": "HR/复盘",
+        "question": "（反问）公司里 AI 编码的使用情况。",
+        "source": "text",
+        "candidateNotes": ""
+      }
+    ],
+    "takeaways": "腾讯 WXG 微信支付后台开发（C++ + Python）暑期实习一面，时长 40-50 分钟，面后约 10 分钟即挂。团队面试重编码与数据结构基础（在纯在线文档无补全环境下 30 分钟完成 4 选 2 手撕并严格审查代码与复杂度）。挂因集中在首次面试高度紧张（自我介绍卡壳）、手撕螺旋矩阵存在语句位置错误，以及大根堆自底向上建堆 O(n) 复杂度分析失误，外加技术栈（候选人偏向 Go+Python，团队为 C+++Python）与 Agent 项目方向和面试官背景存在错位。",
+    "isAuthenticInterview": true
+  },
+  {
+    "seq": 24,
+    "noteId": "69ccae74000000001f003e07",
+    "category": "后端开发",
+    "company": "美团",
+    "role": "AI 后端开发实习（Java）- 一面",
+    "outcome": "凉经",
+    "title": "美团AI后端开发实习一面凉经",
+    "author": "古法编程的笑",
+    "likes": "137",
+    "published_at": "2026-04-01",
+    "url": "https://www.xiaohongshu.com/search_result/69ccae74000000001f003e07?xsec_token=AB39xN-62vzfa-0iH__M7YpwsC6M37Ph8P8vtSxUoe1D8=&xsec_source=",
+    "imageCount": 2,
+    "noteBodyText": "难度好大啊 八股有点忘了，undolog和redolog记反了 怎么设计一个点外卖Agent答的也不好 #美团 #美团面试 #面经 #实习 #大厂 #ai #agent面经 #美团一面 #校招 #实习面经",
+    "imageTranscripts": [
+      {
+        "file": "69ccae74000000001f003e07_1.jpg",
+        "summary": "美团 AI 后端开发实习一面复盘笔记第 1 页：基本信息、项目难点、Redis 缓存与一致性、Go vs Java、MySQL 隔离级别与幻读（1-8）",
+        "extractedText": "美团 AI 后端开发实习一面\n2026/4/1 13:27 | 449字 | 面试总结复盘\n1、自我介绍\n2、每周能实习多久？什么时候能来？\n3、讲讲整个项目最有技术难点或最能展现实力的一个点\n4、用 Redis 做缓存，具体针对什么热点数据？什么是热点数据？\n5、引入缓存后，怎么解决缓存和 DB 之间的一致性？\n6、看你之前实习用的是 go，我们这是 Java，你能说说这两个语言的区别吗？\n7、MySQL 的隔离级别有哪几种？区别是什么？\n8、可重复读隔离级别可以彻底解决幻读问题吗？"
+      },
+      {
+        "file": "69ccae74000000001f003e07_2.jpg",
+        "summary": "美团 AI 后端开发实习一面复盘笔记第 2 页：Undo/Redo log、浏览器回车全流程、TCP 滑动窗口、MCP vs Function Call、点外卖 Agent 设计、RAG 幻觉与二分查找算法题（9-17）",
+        "extractedText": "9、了解过 Undolog 和 Redolog 吗？\n10、在浏览器输入，从敲回车到看到搜索框，中间发生了哪些事情？\n11、TCP 请求头里的滑动窗口字段是干嘛用的？\n12、了解 MCP 吗？那 Function call 呢？\n13、举一个具体的 Case 来说明 Function call 和 MCP 的差异\n14、手机里有个 Chatbot，我和他说帮我点一份外卖，那么这个时候只有 Function call 是怎样的？\n15、如果让你设计一个点外卖 Agent，你会怎么设计？\n16、RAG 里怎么解决幻觉的问题？\n17、算法题：从升序数组中找到 target 的开始位置和结束位置"
+      }
+    ],
+    "questions": [
+      {
+        "round": "一面",
+        "topic": "HR/复盘",
+        "question": "自我介绍。",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "HR/复盘",
+        "question": "每周能实习多久？什么时候能来？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "项目深挖",
+        "question": "讲讲整个项目最有技术难点或最能展现实力的一个点。",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "后端/中间件",
+        "question": "用 Redis 做缓存，具体针对什么热点数据？什么是热点数据？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "后端/中间件",
+        "question": "引入缓存后，怎么解决缓存和 DB 之间的一致性？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "后端/中间件",
+        "question": "看你之前实习用的是 Go，我们这是 Java，你能说说这两个语言的区别吗？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "后端/中间件",
+        "question": "MySQL 的隔离级别有哪几种？区别是什么？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "后端/中间件",
+        "question": "可重复读隔离级别可以彻底解决幻读问题吗？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "后端/中间件",
+        "question": "了解过 Undolog 和 Redolog 吗？",
+        "source": "both",
+        "candidateNotes": "八股有点忘了，把 undo log 和 redo log 记反了。"
+      },
+      {
+        "round": "一面",
+        "topic": "OS/网络",
+        "question": "在浏览器输入，从敲回车到看到搜索框，中间发生了哪些事情？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "OS/网络",
+        "question": "TCP 请求头里的滑动窗口字段是干嘛用的？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent 架构",
+        "question": "了解 MCP 吗？那 Function call 呢？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent 架构",
+        "question": "举一个具体的 Case 来说明 Function call 和 MCP 的差异。",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent 架构",
+        "question": "手机里有个 Chatbot，我和他说帮我点一份外卖，那么这个时候只有 Function call 是怎样的？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "Agent 架构",
+        "question": "如果让你设计一个点外卖 Agent，你会怎么设计？",
+        "source": "both",
+        "candidateNotes": "候选人表示这道题答得不好。"
+      },
+      {
+        "round": "一面",
+        "topic": "LLM/RAG/评测",
+        "question": "RAG 里怎么解决幻觉的问题？",
+        "source": "image",
+        "candidateNotes": ""
+      },
+      {
+        "round": "一面",
+        "topic": "算法手撕",
+        "question": "从升序数组中找到 target 的开始位置和结束位置。",
+        "source": "image",
+        "candidateNotes": ""
+      }
+    ],
+    "takeaways": "美团 AI 后端开发（Java）实习一面，题型横跨传统后端核心（Redis 热点与缓存一致性、Go vs Java 对比、MySQL 隔离级别/幻读/undo & redo log、浏览器回车全链路与 TCP 滑动窗口）、AI Agent 业务场景（MCP vs Function Call 对比、仅用 Function Call 点外卖的局限、点外卖 Agent 端到端设计、RAG 幻觉治理）以及经典二分算法题。候选人复盘挂因是整体难度大、八股生疏（把 undo log 和 redo log 记反），以及核心场景题“点外卖 Agent 设计”回答不佳。",
+    "isAuthenticInterview": true
+  }
+]

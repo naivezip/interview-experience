@@ -1,0 +1,69 @@
+{
+  "seq": 24,
+  "noteId": "69ccae74000000001f003e07",
+  "category": "后端开发",
+  "companyHint": "美团 AI 后端",
+  "isReject": true,
+  "title": "美团AI后端开发实习一面凉经",
+  "author": "古法编程的笑",
+  "likes": "137",
+  "published_at": "2026-04-01",
+  "url": "https://www.xiaohongshu.com/search_result/69ccae74000000001f003e07?xsec_token=AB39xN-62vzfa-0iH__M7YpwsC6M37Ph8P8vtSxUoe1D8=&xsec_source=",
+  "noteDir": "d:\\TalkToLearn\\xhs-interviews\\notes\\24_69ccae74000000001f003e07",
+  "noteDetail": {
+    "ok": true,
+    "data": [
+      {
+        "field": "title",
+        "value": "美团AI后端开发实习一面凉经"
+      },
+      {
+        "field": "author",
+        "value": "古法编程的笑"
+      },
+      {
+        "field": "content",
+        "value": "难度好大啊 八股有点忘了，undolog和redolog记反了 怎么设计一个点外卖Agent答的也不好 #美团 #美团面试 #面经 #实习 #大厂 #ai #agent面经 #美团一面 #校招 #实习面经"
+      },
+      {
+        "field": "likes",
+        "value": "137"
+      },
+      {
+        "field": "collects",
+        "value": "288"
+      },
+      {
+        "field": "comments",
+        "value": "8"
+      },
+      {
+        "field": "tags",
+        "value": "#美团, #美团面试, #面经, #实习, #大厂, #ai, #agent面经, #美团一面, #校招, #实习面经"
+      }
+    ]
+  },
+  "noteErr": null,
+  "dlResult": {
+    "ok": true,
+    "data": [
+      {
+        "index": 1,
+        "type": "image",
+        "status": "success",
+        "size": "88.3 KB"
+      },
+      {
+        "index": 2,
+        "type": "image",
+        "status": "success",
+        "size": "89.6 KB"
+      }
+    ]
+  },
+  "dlErr": null,
+  "imageFiles": [
+    "d:\\TalkToLearn\\xhs-interviews\\notes\\24_69ccae74000000001f003e07\\images\\69ccae74000000001f003e07\\69ccae74000000001f003e07_1.jpg",
+    "d:\\TalkToLearn\\xhs-interviews\\notes\\24_69ccae74000000001f003e07\\images\\69ccae74000000001f003e07\\69ccae74000000001f003e07_2.jpg"
+  ]
+}

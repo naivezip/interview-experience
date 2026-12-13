@@ -1,0 +1,83 @@
+{
+  "seq": 16,
+  "noteId": "6a96ecfe000000000b00d192",
+  "category": "AI 初创/独角兽",
+  "companyHint": "MiniMax",
+  "isReject": false,
+  "title": "✨ 秋招第一面 | minimax公司面经分享",
+  "author": "托马斯回旋",
+  "likes": "28",
+  "published_at": "2026-09-01",
+  "url": "https://www.xiaohongshu.com/search_result/6a96ecfe000000000b00d192?xsec_token=AB3cXNPESVT0jvgaE7H8IcMfSvKKHZGl8hRON53J5mTRo=&xsec_source=",
+  "noteDir": "d:\\TalkToLearn\\xhs-interviews\\notes\\16_6a96ecfe000000000b00d192",
+  "noteDetail": {
+    "ok": true,
+    "data": [
+      {
+        "field": "title",
+        "value": "✨ 秋招第一面 | minimax公司面经分享"
+      },
+      {
+        "field": "author",
+        "value": "托马斯回旋"
+      },
+      {
+        "field": "content",
+        "value": "哈喽大家好呀👋 秋招第一面投了大模型公司minimax，网上经验比较少。没想到面试体验超级好！面试官很尊重人，全程和我的实习经历高度对口，来记录和分享一下～ 🎯 📌 我的背景：有蚂蚁agent infra开发和腾讯后端开发相关实习，主投agent infra/Agent应用后端 👇 面试流程全记录（9个环节）👇 1️⃣ 自我介绍 🎤 简单说下学校+实习+技术栈，1-2分钟快速开场 2️⃣ 深挖蚂蚁实习全链路 🐜 被问在蚂蚁做的agent infra的内容，从输入到输出的完整流程，这里建议大家提前梳理自己项目的\"端到端链路图\"，说到细节面试官会追问 3️⃣ agent数据采集 & 防丢失 💾 这个和我实习完全对口！问了采集方案、如何确保大规模场景下数据不丢失？ 4️⃣ 数据不丢失：有没有更优方案？🤔 面试官给了几种方案后反问我有没有更好的思路，考察方案设计和权衡能力，建议从\"可靠性 + 性能 + 复杂度\"三个维度分析 5️⃣ Agent探索进化的全流程 🤖 从数据→策略→迭代→上线，一步步被拆解询问，和我筑波的实习强相关，这里能讲得很细 6️⃣ 如何判断Agent用户反馈的有效性？📊 考察指标设计能力，需要做过相关的内容 7️⃣ Go八股：GMP模型 🏗️ 经典中的经典，直接背诵GMP调度流程，注意讲清楚M、G、P各自职责以及调度时机 8️⃣ 手撕代码：LRU缓存 💻 哈希表+双向链表实现，注意边界条件 9️⃣ 反问环节 🙋 问了业务方向和团队技术栈，面试官详细解答，感觉团队氛围不错 #互联网大厂 #面经 #minimax校招 #面试问题"
+      },
+      {
+        "field": "likes",
+        "value": "28"
+      },
+      {
+        "field": "collects",
+        "value": "57"
+      },
+      {
+        "field": "comments",
+        "value": "3"
+      },
+      {
+        "field": "tags",
+        "value": "#互联网大厂, #面经, #minimax校招, #面试问题"
+      }
+    ]
+  },
+  "noteErr": null,
+  "dlResult": {
+    "ok": true,
+    "data": [
+      {
+        "index": 1,
+        "type": "image",
+        "status": "success",
+        "size": "35.3 KB"
+      },
+      {
+        "index": 2,
+        "type": "image",
+        "status": "success",
+        "size": "193.1 KB"
+      },
+      {
+        "index": 3,
+        "type": "image",
+        "status": "success",
+        "size": "155.3 KB"
+      },
+      {
+        "index": 4,
+        "type": "image",
+        "status": "success",
+        "size": "172.2 KB"
+      }
+    ]
+  },
+  "dlErr": null,
+  "imageFiles": [
+    "d:\\TalkToLearn\\xhs-interviews\\notes\\16_6a96ecfe000000000b00d192\\images\\6a96ecfe000000000b00d192\\6a96ecfe000000000b00d192_1.jpg",
+    "d:\\TalkToLearn\\xhs-interviews\\notes\\16_6a96ecfe000000000b00d192\\images\\6a96ecfe000000000b00d192\\6a96ecfe000000000b00d192_2.jpg",
+    "d:\\TalkToLearn\\xhs-interviews\\notes\\16_6a96ecfe000000000b00d192\\images\\6a96ecfe000000000b00d192\\6a96ecfe000000000b00d192_3.jpg",
+    "d:\\TalkToLearn\\xhs-interviews\\notes\\16_6a96ecfe000000000b00d192\\images\\6a96ecfe000000000b00d192\\6a96ecfe000000000b00d192_4.jpg"
+  ]
+}

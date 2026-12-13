@@ -1,0 +1,62 @@
+{
+  "seq": 15,
+  "noteId": "69fd74f9000000002003835f",
+  "category": "AI 初创/独角兽",
+  "companyHint": "MiniMax",
+  "isReject": true,
+  "title": "二战Minimax（已挂版",
+  "author": "久经考验的五月花号船员",
+  "likes": "87",
+  "published_at": "2026-05-08",
+  "url": "https://www.xiaohongshu.com/search_result/69fd74f9000000002003835f?xsec_token=ABiJQvsTqppygPV4_TYJ7SRoow_UaWfVmMgGJYcNkZfIE=&xsec_source=",
+  "noteDir": "d:\\TalkToLearn\\xhs-interviews\\notes\\15_69fd74f9000000002003835f",
+  "noteDetail": {
+    "ok": true,
+    "data": [
+      {
+        "field": "title",
+        "value": "二战Minimax（已挂版"
+      },
+      {
+        "field": "author",
+        "value": "久经考验的五月花号船员"
+      },
+      {
+        "field": "content",
+        "value": "两年前面过一次Minimax ，当时被一道模拟的矩阵旋转挂掉了……这次有猎头connect ，所以再试了一下，依旧高攀了 以下为面经部分 ———————————— 自我介绍、离职原因 讲一下项目 追问1：apollo动态配置的热更新流程、K8s有状态部署的时候如何确保流量会被转发到对应的主从服务上、如何实现蓝绿部署、项目中的非常多的细节（包括数据面的一致性、使用到的数据库选型）….. 追问2：观测了哪些GPU指标、如何获取这些指标、具体的GPU部署形态、请求形状及优化策略、碰到的常见的问题及排查过程….. Coding：按字典序返回范围[1,n]内所有整数（DFS即可，A了） Review： 感觉面试官是非常扎实的一线工程师，提问的内容不仅仅是八股，而是围绕着你负责的业务非常细节地去了解，对于hands-on的要求比较高，强调工程能力，同时对知识面的广度要求比较高。反问环节了解到这个组主要是负责算法服务和推理平台的稳定性，主包不太清楚minimax底层具体部署的GPU集群的形态，但是聊下来感觉是自己有购买机房以及做一些优化。 #nus #26fall #面经 #LLM #留学生找工作 #求职辅导"
+      },
+      {
+        "field": "likes",
+        "value": "87"
+      },
+      {
+        "field": "collects",
+        "value": "92"
+      },
+      {
+        "field": "comments",
+        "value": "16"
+      },
+      {
+        "field": "tags",
+        "value": "#nus, #26fall, #面经, #LLM, #留学生找工作, #求职辅导"
+      }
+    ]
+  },
+  "noteErr": null,
+  "dlResult": {
+    "ok": true,
+    "data": [
+      {
+        "index": 1,
+        "type": "image",
+        "status": "success",
+        "size": "80.5 KB"
+      }
+    ]
+  },
+  "dlErr": null,
+  "imageFiles": [
+    "d:\\TalkToLearn\\xhs-interviews\\notes\\15_69fd74f9000000002003835f\\images\\69fd74f9000000002003835f\\69fd74f9000000002003835f_1.jpg"
+  ]
+}

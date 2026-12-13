@@ -1,0 +1,62 @@
+{
+  "seq": 17,
+  "noteId": "6ad07ce0000000001c01f697",
+  "category": "AI 初创/独角兽",
+  "companyHint": "月之暗面 (Kimi)",
+  "isReject": false,
+  "title": "月之暗面面经",
+  "author": "烧灯续昼",
+  "likes": "167",
+  "published_at": "2026-10-15",
+  "url": "https://www.xiaohongshu.com/search_result/6ad07ce0000000001c01f697?xsec_token=ABkdJcHTlmQpy8P9eJ4vZov9F0L7aBn_3rRAztFfaGaxQ=&xsec_source=",
+  "noteDir": "d:\\TalkToLearn\\xhs-interviews\\notes\\17_6ad07ce0000000001c01f697",
+  "noteDetail": {
+    "ok": true,
+    "data": [
+      {
+        "field": "title",
+        "value": "月之暗面面经"
+      },
+      {
+        "field": "author",
+        "value": "烧灯续昼"
+      },
+      {
+        "field": "content",
+        "value": "面到现在体验感最好的一集🥹 面试官非常和善叫我别紧张而且也会引导回答问题 1. 请做自我介绍。 2. 实习项目具体做什么？ 3. 长期记忆怎样实现？ 4. 哪些内容值得写入长期记忆，怎样筛选？ 5. 记忆提取是否异步执行？ 6. 向量召回有哪些问题？ 7. 项目的来源与性质是什么？ 8. 平时 AI 编程用得多吗？ 9. 如果学弟学妹请你分享 AI 编程经验，请讲三个技巧。 10. 在旅游app场景中，怎样设计一个完成旅行预订的 Agent？ 11. 短信通知环节怎样接入？为什么需要你提到的接口？ 12. 你定义的tool的输入是什么，输出是什么？ 13. 怎样确定具体预订哪张机票、哪家酒店？ 14. 如何满足题目要求的自动完成条件？ 15. 用户画像怎样获取，又怎样传给后续环节？ 16. 最终需要几个工具，各自叫什么？ 17. 各个工具具体承担什么职责？ 我的反问 18. 公司校招 Agent 开发岗位对本科生的要求大概怎样？ 19. 后续招聘是否仍会考察手写或共享 IDE 编码？ #24h新鲜面经 #面试经验howto #面经 #互联网大厂实习 #互联网大厂 #月之暗面 #kimi"
+      },
+      {
+        "field": "likes",
+        "value": "167"
+      },
+      {
+        "field": "collects",
+        "value": "216"
+      },
+      {
+        "field": "comments",
+        "value": "31"
+      },
+      {
+        "field": "tags",
+        "value": "#24h新鲜面经, #面试经验howto, #面经, #互联网大厂实习, #互联网大厂, #月之暗面, #kimi"
+      }
+    ]
+  },
+  "noteErr": null,
+  "dlResult": {
+    "ok": true,
+    "data": [
+      {
+        "index": 1,
+        "type": "image",
+        "status": "success",
+        "size": "43.9 KB"
+      }
+    ]
+  },
+  "dlErr": null,
+  "imageFiles": [
+    "d:\\TalkToLearn\\xhs-interviews\\notes\\17_6ad07ce0000000001c01f697\\images\\6ad07ce0000000001c01f697\\6ad07ce0000000001c01f697_1.jpg"
+  ]
+}

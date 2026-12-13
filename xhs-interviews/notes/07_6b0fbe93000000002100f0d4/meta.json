@@ -1,0 +1,76 @@
+{
+  "seq": 7,
+  "noteId": "6b0fbe93000000002100f0d4",
+  "category": "Agent 开发",
+  "companyHint": "字节跳动",
+  "isReject": false,
+  "title": "字节Agent一面面经分享",
+  "author": "史迪仔博",
+  "likes": "298",
+  "published_at": "2026-12-02",
+  "url": "https://www.xiaohongshu.com/search_result/6b0fbe93000000002100f0d4?xsec_token=ABgs5NAV8XeR7on4nhB8rIWHjKGxePrEv68WWvpZnSNek=&xsec_source=",
+  "noteDir": "d:\\TalkToLearn\\xhs-interviews\\notes\\07_6b0fbe93000000002100f0d4",
+  "noteDetail": {
+    "ok": true,
+    "data": [
+      {
+        "field": "title",
+        "value": "字节Agent一面面经分享"
+      },
+      {
+        "field": "author",
+        "value": "史迪仔博"
+      },
+      {
+        "field": "content",
+        "value": "#面试经验howto #大模型应用开发 #AI大模型 #AI新手村 #程序员 #计算机专业 #面试 #互联网大厂实习 #agent"
+      },
+      {
+        "field": "likes",
+        "value": "298"
+      },
+      {
+        "field": "collects",
+        "value": "553"
+      },
+      {
+        "field": "comments",
+        "value": "16"
+      },
+      {
+        "field": "tags",
+        "value": "#面试经验howto, #大模型应用开发, #AI大模型, #AI新手村, #程序员, #计算机专业, #面试, #互联网大厂实习, #agent"
+      }
+    ]
+  },
+  "noteErr": null,
+  "dlResult": {
+    "ok": true,
+    "data": [
+      {
+        "index": 1,
+        "type": "image",
+        "status": "success",
+        "size": "89.2 KB"
+      },
+      {
+        "index": 2,
+        "type": "image",
+        "status": "success",
+        "size": "100.9 KB"
+      },
+      {
+        "index": 3,
+        "type": "image",
+        "status": "success",
+        "size": "49.4 KB"
+      }
+    ]
+  },
+  "dlErr": null,
+  "imageFiles": [
+    "d:\\TalkToLearn\\xhs-interviews\\notes\\07_6b0fbe93000000002100f0d4\\images\\6b0fbe93000000002100f0d4\\6b0fbe93000000002100f0d4_1.jpg",
+    "d:\\TalkToLearn\\xhs-interviews\\notes\\07_6b0fbe93000000002100f0d4\\images\\6b0fbe93000000002100f0d4\\6b0fbe93000000002100f0d4_2.jpg",
+    "d:\\TalkToLearn\\xhs-interviews\\notes\\07_6b0fbe93000000002100f0d4\\images\\6b0fbe93000000002100f0d4\\6b0fbe93000000002100f0d4_3.jpg"
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "seq": 3,
+  "noteId": "6a087141000000000702f05f",
+  "category": "Agent Infra",
+  "companyHint": "阿里云",
+  "isReject": false,
+  "title": "阿里云agentinfra暑期实习二面＆hrg面面经",
+  "author": "Aloha",
+  "likes": "36",
+  "published_at": "2026-05-16",
+  "url": "https://www.xiaohongshu.com/search_result/6a087141000000000702f05f?xsec_token=ABuJInJmlZxQ-zm0DoFkwcmOjJAdPr34SFsH0Xsj2VFgU=&xsec_source=",
+  "noteDir": "d:\\TalkToLearn\\xhs-interviews\\notes\\03_6a087141000000000702f05f",
+  "noteDetail": {
+    "ok": true,
+    "data": [
+      {
+        "field": "title",
+        "value": "阿里云agentinfra暑期实习二面＆hrg面面经"
+      },
+      {
+        "field": "author",
+        "value": "Aloha"
+      },
+      {
+        "field": "content",
+        "value": "二面 自我介绍 5min bg、实习经历和项目。 实习 & 项目拷打 25min 1. 广告引擎架构和链路，以及召回、过滤、排序的流程。 2. 缓存层设计与优化，为什么要把黑白名单逻辑从在线服务抽离到独立的离线缓存层？ 3. 倒排表与 BitSet 优化，这种优化对 CPU 和内存的具体收益是什么？ 4. 全量更新和增量更新的策略设计。 5. 简单问了一下横向和苍穹外卖，没有深挖 技术视野 20min 聊天形式没有固定问你答案就是说你的了解 1. 谈谈对 AI Agent 发展的理解（从纯 LM 到引入 Tools/MCP，思维链思维树，fewshot,rag，多agent，skill）。 2. 场景：如何用 AI Agent 实现系统的智能运维？（日志分析、系统状态。切分代码结构存入向量库，用于异常检索， MCP 自动查询配置是否异常，长期记忆总结经验形成知识库） 八股 & 基础设施 20min 1. 容器原理 ， 容器与虚拟机的区别。2.Namespace和 Cgroups机制。 3. K8s 架构Master/Node 节点组件。 4.Pod 的概念及生命周期。 5. kube-proxy 的负载均衡机制。 Service 的网络模型。 6. 容器网络模型 ，存储卷挂载。 7. K8s 的横向扩展能力，自定义资源 （这部分如果没答好，面试官会引导）。 手撕15min 二分查找变种，给你一个数组，输出任意一个峰值，峰值定定义为a[x]＞a[x-1]且a[x]＞a[x+1]，要求时间复杂度logn * 题目描述：在一个数组中寻找满足特定条件的点（如局部峰值或非严格单调序列中的特定值）。 反问 5min ————————————————— hrg面 1.你未来规划，对大厂的意向 2.问实习相关，相处方式，离职原因 3.本科竞赛经历，任务分配，队友合作 4.保研相关经历 5.研究生期间经历 6.性格相关，平常做决定的方式之类的 #互联网大厂 #面经 #互联网大厂实习 #找实习 #阿里 #阿里巴巴 #阿里云 #大厂 #agent #AI"
+      },
+      {
+        "field": "likes",
+        "value": "36"
+      },
+      {
+        "field": "collects",
+        "value": "54"
+      },
+      {
+        "field": "comments",
+        "value": "6"
+      },
+      {
+        "field": "tags",
+        "value": "#互联网大厂, #面经, #互联网大厂实习, #找实习, #阿里, #阿里巴巴, #阿里云, #大厂, #agent, #AI"
+      }
+    ]
+  },
+  "noteErr": null,
+  "dlResult": {
+    "ok": true,
+    "data": [
+      {
+        "index": 1,
+        "type": "image",
+        "status": "success",
+        "size": "14.9 KB"
+      }
+    ]
+  },
+  "dlErr": null,
+  "imageFiles": [
+    "d:\\TalkToLearn\\xhs-interviews\\notes\\03_6a087141000000000702f05f\\images\\6a087141000000000702f05f\\6a087141000000000702f05f_1.jpg"
+  ]
+}

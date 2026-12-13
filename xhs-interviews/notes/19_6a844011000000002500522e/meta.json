@@ -1,0 +1,125 @@
+{
+  "seq": 19,
+  "noteId": "6a844011000000002500522e",
+  "category": "AI 初创/独角兽",
+  "companyHint": "AI 初创公司",
+  "isReject": false,
+  "title": "某初创公司 | AI-Agent开发岗面经",
+  "author": "苏生",
+  "likes": "224",
+  "published_at": "2026-08-18",
+  "url": "https://www.xiaohongshu.com/search_result/6a844011000000002500522e?xsec_token=ABp8y4E-Q9GpH5zCijwi8GlAUFq-bXhOqEEDIV1uiCfOY=&xsec_source=",
+  "noteDir": "d:\\TalkToLearn\\xhs-interviews\\notes\\19_6a844011000000002500522e",
+  "noteDetail": {
+    "ok": true,
+    "data": [
+      {
+        "field": "title",
+        "value": "某初创公司 | AI-Agent开发岗面经"
+      },
+      {
+        "field": "author",
+        "value": "苏生"
+      },
+      {
+        "field": "content",
+        "value": "某初创公司 Agent 开发岗真实面经：CLI Agent 项目被连续拷打，Skills、MCP、Loop、Deep Agent、OPC 和 FDE 全问到了。#howto入门codex #面试经验howto #兼职面试howto #面经 #后端开发 #howto入门vibecoding #agent"
+      },
+      {
+        "field": "likes",
+        "value": "224"
+      },
+      {
+        "field": "collects",
+        "value": "350"
+      },
+      {
+        "field": "comments",
+        "value": "11"
+      },
+      {
+        "field": "tags",
+        "value": "#howto入门codex, #面试经验howto, #兼职面试howto, #面经, #后端开发, #howto入门vibecoding, #agent"
+      }
+    ]
+  },
+  "noteErr": null,
+  "dlResult": {
+    "ok": true,
+    "data": [
+      {
+        "index": 1,
+        "type": "image",
+        "status": "success",
+        "size": "91.1 KB"
+      },
+      {
+        "index": 2,
+        "type": "image",
+        "status": "success",
+        "size": "108.2 KB"
+      },
+      {
+        "index": 3,
+        "type": "image",
+        "status": "success",
+        "size": "167.1 KB"
+      },
+      {
+        "index": 4,
+        "type": "image",
+        "status": "success",
+        "size": "172.1 KB"
+      },
+      {
+        "index": 5,
+        "type": "image",
+        "status": "success",
+        "size": "157.3 KB"
+      },
+      {
+        "index": 6,
+        "type": "image",
+        "status": "success",
+        "size": "171.0 KB"
+      },
+      {
+        "index": 7,
+        "type": "image",
+        "status": "success",
+        "size": "160.7 KB"
+      },
+      {
+        "index": 8,
+        "type": "image",
+        "status": "success",
+        "size": "156.9 KB"
+      },
+      {
+        "index": 9,
+        "type": "image",
+        "status": "success",
+        "size": "136.8 KB"
+      },
+      {
+        "index": 10,
+        "type": "image",
+        "status": "success",
+        "size": "82.5 KB"
+      }
+    ]
+  },
+  "dlErr": null,
+  "imageFiles": [
+    "d:\\TalkToLearn\\xhs-interviews\\notes\\19_6a844011000000002500522e\\images\\6a844011000000002500522e\\6a844011000000002500522e_1.jpg",
+    "d:\\TalkToLearn\\xhs-interviews\\notes\\19_6a844011000000002500522e\\images\\6a844011000000002500522e\\6a844011000000002500522e_10.jpg",
+    "d:\\TalkToLearn\\xhs-interviews\\notes\\19_6a844011000000002500522e\\images\\6a844011000000002500522e\\6a844011000000002500522e_2.jpg",
+    "d:\\TalkToLearn\\xhs-interviews\\notes\\19_6a844011000000002500522e\\images\\6a844011000000002500522e\\6a844011000000002500522e_3.jpg",
+    "d:\\TalkToLearn\\xhs-interviews\\notes\\19_6a844011000000002500522e\\images\\6a844011000000002500522e\\6a844011000000002500522e_4.jpg",
+    "d:\\TalkToLearn\\xhs-interviews\\notes\\19_6a844011000000002500522e\\images\\6a844011000000002500522e\\6a844011000000002500522e_5.jpg",
+    "d:\\TalkToLearn\\xhs-interviews\\notes\\19_6a844011000000002500522e\\images\\6a844011000000002500522e\\6a844011000000002500522e_6.jpg",
+    "d:\\TalkToLearn\\xhs-interviews\\notes\\19_6a844011000000002500522e\\images\\6a844011000000002500522e\\6a844011000000002500522e_7.jpg",
+    "d:\\TalkToLearn\\xhs-interviews\\notes\\19_6a844011000000002500522e\\images\\6a844011000000002500522e\\6a844011000000002500522e_8.jpg",
+    "d:\\TalkToLearn\\xhs-interviews\\notes\\19_6a844011000000002500522e\\images\\6a844011000000002500522e\\6a844011000000002500522e_9.jpg"
+  ]
+}

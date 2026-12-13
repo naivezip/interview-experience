@@ -1,0 +1,83 @@
+{
+  "seq": 5,
+  "noteId": "6ae1bfcb000000002802b664",
+  "category": "Agent Infra",
+  "companyHint": "阿里",
+  "isReject": false,
+  "title": "阿里 Agent Infra 二面：一面挖三段，二面",
+  "author": "托马斯回旋",
+  "likes": "18",
+  "published_at": "2026-10-28",
+  "url": "https://www.xiaohongshu.com/search_result/6ae1bfcb000000002802b664?xsec_token=ABn6AtjOUPpnhd2G0eHl9EAUY7IVxuU_U45qfOJ-87zqE=&xsec_source=",
+  "noteDir": "d:\\TalkToLearn\\xhs-interviews\\notes\\05_6ae1bfcb000000002802b664",
+  "noteDetail": {
+    "ok": true,
+    "data": [
+      {
+        "field": "title",
+        "value": "阿里 Agent Infra 二面：一面挖三段，二面"
+      },
+      {
+        "field": "author",
+        "value": "托马斯回旋"
+      },
+      {
+        "field": "content",
+        "value": "上一面（一面）我复盘出个规律： 三段经历，面试官三种问法，最相关的那段会被追到死 二面验证了它，而且比我预想的还极端。面试内容见图片。 为啥要问这些，因为二面基本上是你未来的主管在面试，这个时候就要看你对于项目的理解程度和讲一些比较大的“故事”，还有你的一些思考（阿里系很喜欢这个），然后还要说到一些未来的设想。这一面基础基本上问的比较少，基本上围绕你和部门最相关的经验来展开的！建议重点准备！ #秋招每周复盘 #面试经验howto #面经 #阿里巴巴"
+      },
+      {
+        "field": "likes",
+        "value": "18"
+      },
+      {
+        "field": "collects",
+        "value": "18"
+      },
+      {
+        "field": "comments",
+        "value": "3"
+      },
+      {
+        "field": "tags",
+        "value": "#秋招每周复盘, #面试经验howto, #面经, #阿里巴巴"
+      }
+    ]
+  },
+  "noteErr": null,
+  "dlResult": {
+    "ok": true,
+    "data": [
+      {
+        "index": 1,
+        "type": "image",
+        "status": "success",
+        "size": "125.5 KB"
+      },
+      {
+        "index": 2,
+        "type": "image",
+        "status": "success",
+        "size": "149.9 KB"
+      },
+      {
+        "index": 3,
+        "type": "image",
+        "status": "success",
+        "size": "125.2 KB"
+      },
+      {
+        "index": 4,
+        "type": "image",
+        "status": "success",
+        "size": "36.1 KB"
+      }
+    ]
+  },
+  "dlErr": null,
+  "imageFiles": [
+    "d:\\TalkToLearn\\xhs-interviews\\notes\\05_6ae1bfcb000000002802b664\\images\\6ae1bfcb000000002802b664\\6ae1bfcb000000002802b664_1.jpg",
+    "d:\\TalkToLearn\\xhs-interviews\\notes\\05_6ae1bfcb000000002802b664\\images\\6ae1bfcb000000002802b664\\6ae1bfcb000000002802b664_2.jpg",
+    "d:\\TalkToLearn\\xhs-interviews\\notes\\05_6ae1bfcb000000002802b664\\images\\6ae1bfcb000000002802b664\\6ae1bfcb000000002802b664_3.jpg",
+    "d:\\TalkToLearn\\xhs-interviews\\notes\\05_6ae1bfcb000000002802b664\\images\\6ae1bfcb000000002802b664\\6ae1bfcb000000002802b664_4.jpg"
+  ]
+}

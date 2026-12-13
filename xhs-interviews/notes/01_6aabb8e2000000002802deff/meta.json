@@ -1,0 +1,83 @@
+{
+  "seq": 1,
+  "noteId": "6aabb8e2000000002802deff",
+  "category": "Agent Infra",
+  "companyHint": "字节跳动",
+  "isReject": false,
+  "title": "字节跳动Agent研发工程师基础设施27面经",
+  "author": "孤飞",
+  "likes": "104",
+  "published_at": "2026-09-17",
+  "url": "https://www.xiaohongshu.com/search_result/6aabb8e2000000002802deff?xsec_token=ABMD2Zpwqi3e1qqwJeeaVcUCsyfD3IWFlpml9sW70WfFM=&xsec_source=",
+  "noteDir": "d:\\TalkToLearn\\xhs-interviews\\notes\\01_6aabb8e2000000002802deff",
+  "noteDetail": {
+    "ok": true,
+    "data": [
+      {
+        "field": "title",
+        "value": "字节跳动Agent研发工程师基础设施27面经"
+      },
+      {
+        "field": "author",
+        "value": "孤飞"
+      },
+      {
+        "field": "content",
+        "value": "整体面试偏 Agent Infra + 后端基础，Agent 相关的问题问得比较系统，后面又集中考察了 MySQL，最后一道手撕 LRU。 整体流程大概是： 自我介绍 → 项目经历 → Agent Infra / Runtime → 后端基础 → MySQL → 手撕算法 → 反问 个人感觉这一轮对 Agent 方向的考察还是比较成体系的，不是简单问「用没用过 LangChain」，而是会继续往下追： Agent Loop 怎么跑 → Runtime 提供什么能力 → Harness 解决什么问题 → Memory 怎么设计 → MCP / Skill 怎么接入 → Sandbox 怎么提供执行环境。 如果准备类似的 Agent Infra / Agent Runtime / AI 基础设施 岗位，除了传统后端八股之外，建议把 Agent 的完整运行链路真正串起来理解一遍。 MySQL 和算法也不能完全放掉，这轮后半段基本就是比较标准的后端基础考察。 #字节跳动 #秋招 #27秋招 #面经 #AgentInfra #AgentRuntime #AIInfra #后端开发#面试经验howto #24h新鲜面经"
+      },
+      {
+        "field": "likes",
+        "value": "104"
+      },
+      {
+        "field": "collects",
+        "value": "181"
+      },
+      {
+        "field": "comments",
+        "value": "11"
+      },
+      {
+        "field": "tags",
+        "value": "#字节跳动, #秋招, #27秋招, #面经, #AgentInfra, #AgentRuntime, #AIInfra, #后端开发, #面试经验howto, #24h新鲜面经"
+      }
+    ]
+  },
+  "noteErr": null,
+  "dlResult": {
+    "ok": true,
+    "data": [
+      {
+        "index": 1,
+        "type": "image",
+        "status": "success",
+        "size": "109.0 KB"
+      },
+      {
+        "index": 2,
+        "type": "image",
+        "status": "success",
+        "size": "90.7 KB"
+      },
+      {
+        "index": 3,
+        "type": "image",
+        "status": "success",
+        "size": "129.4 KB"
+      },
+      {
+        "index": 4,
+        "type": "image",
+        "status": "success",
+        "size": "125.7 KB"
+      }
+    ]
+  },
+  "dlErr": null,
+  "imageFiles": [
+    "d:\\TalkToLearn\\xhs-interviews\\notes\\01_6aabb8e2000000002802deff\\images\\6aabb8e2000000002802deff\\6aabb8e2000000002802deff_1.jpg",
+    "d:\\TalkToLearn\\xhs-interviews\\notes\\01_6aabb8e2000000002802deff\\images\\6aabb8e2000000002802deff\\6aabb8e2000000002802deff_2.jpg",
+    "d:\\TalkToLearn\\xhs-interviews\\notes\\01_6aabb8e2000000002802deff\\images\\6aabb8e2000000002802deff\\6aabb8e2000000002802deff_3.jpg",
+    "d:\\TalkToLearn\\xhs-interviews\\notes\\01_6aabb8e2000000002802deff\\images\\6aabb8e2000000002802deff\\6aabb8e2000000002802deff_4.jpg"
+  ]
+}

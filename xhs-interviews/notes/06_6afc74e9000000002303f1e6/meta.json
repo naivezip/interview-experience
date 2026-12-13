@@ -1,0 +1,62 @@
+{
+  "seq": 6,
+  "noteId": "6afc74e9000000002303f1e6",
+  "category": "Agent Infra",
+  "companyHint": "小红书",
+  "isReject": false,
+  "title": "小红书 ai infra 一面",
+  "author": "十月海",
+  "likes": "164",
+  "published_at": "2026-11-17",
+  "url": "https://www.xiaohongshu.com/search_result/6afc74e9000000002303f1e6?xsec_token=ABZFgF0xLeA2_u5ZtLVMqxKR2Fv9NFx8tL7nwvlZHRCzQ=&xsec_source=",
+  "noteDir": "d:\\TalkToLearn\\xhs-interviews\\notes\\06_6afc74e9000000002303f1e6",
+  "noteDetail": {
+    "ok": true,
+    "data": [
+      {
+        "field": "title",
+        "value": "小红书 ai infra 一面"
+      },
+      {
+        "field": "author",
+        "value": "十月海"
+      },
+      {
+        "field": "content",
+        "value": "1.自我介绍 2.实习 介绍all gather和ring attention的区别 ring环状为什么导致ttft降低 pcp4的话 计算一次变成了四次 额外开销是多少 耗时上all gather通信和计算占比多少 ring呢 ds模型为什么要选cpp作为初始拓扑逻辑呢 为什么选择pp而不是pcp 你这个256k是长序列 你是如何取舍pp与pcp的 pp16吗 lm head是放在最后一个pp的rank上吗 pp16这样的复杂场景 如何做到负载均衡 可以详细说说吗 模型启动时候的动态调度策略怎么适配于后续的输入呢 举个例子解释一下 这个函数具于真实场景吗 有排除lmhead mtphead这样的影响吗 lmsys上关于动态cpp的方案和你的什么区别 dcp与mtp出现了什么问题 怎么理解mask形状不一致 kv为什么间隔存储 异构怎么理解 做计算的时候 这个不是走all gather吗 讲一下dcp的推理路径 mtp的影响是什么 这和softmax上加mask什么区别 讲一下kvcache管理这块做了什么 3.手撕 最大连续和 4.反问 业务 主干ai搜索业务点点 mass平台卖api类似百炼 要求 有基础大模型实践经验 有独立思考能力 做事主动性 建议 问题表达上卡壳 专有名词堆砌太多 #24h新鲜面经 #小红书校招 #AINEXT #小红书科技AMA #各行各业有mentor #小红书LINK创作伙伴周 #大模型 #面试求职 #群面 #面经"
+      },
+      {
+        "field": "likes",
+        "value": "164"
+      },
+      {
+        "field": "collects",
+        "value": "273"
+      },
+      {
+        "field": "comments",
+        "value": "27"
+      },
+      {
+        "field": "tags",
+        "value": "#24h新鲜面经, #小红书校招, #AINEXT, #小红书科技AMA, #各行各业有mentor, #小红书LINK创作伙伴周, #大模型, #面试求职, #群面, #面经"
+      }
+    ]
+  },
+  "noteErr": null,
+  "dlResult": {
+    "ok": true,
+    "data": [
+      {
+        "index": 1,
+        "type": "image",
+        "status": "success",
+        "size": "45.3 KB"
+      }
+    ]
+  },
+  "dlErr": null,
+  "imageFiles": [
+    "d:\\TalkToLearn\\xhs-interviews\\notes\\06_6afc74e9000000002303f1e6\\images\\6afc74e9000000002303f1e6\\6afc74e9000000002303f1e6_1.jpg"
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "seq": 18,
+  "noteId": "6ae0b1040000000034028eeb",
+  "category": "AI 初创/独角兽",
+  "companyHint": "智谱 AI",
+  "isReject": true,
+  "title": "智谱一面（已挂）",
+  "author": "失败总是贯穿人生始终",
+  "likes": "390",
+  "published_at": "2026-10-27",
+  "url": "https://www.xiaohongshu.com/search_result/6ae0b1040000000034028eeb?xsec_token=ABG_rXaGuIZVl6nDp7zYleFhRpCKsQ5C7vzto7xkSrU2U=&xsec_source=",
+  "noteDir": "d:\\TalkToLearn\\xhs-interviews\\notes\\18_6ae0b1040000000034028eeb",
+  "noteDetail": {
+    "ok": true,
+    "data": [
+      {
+        "field": "title",
+        "value": "智谱一面（已挂）"
+      },
+      {
+        "field": "author",
+        "value": "失败总是贯穿人生始终"
+      },
+      {
+        "field": "content",
+        "value": "dsh的原理，dsh的框架原理是否了解 pi的codemode的原理 介绍一下多种的压缩方案 如何保证前缀匹配，harness的设计是如何保证这一点的，kvcache pi的extensionapi的原理 对rsi的理解，我讲了harness2这个论文 面试官水平很高，整个面试三十分钟就解决了"
+      },
+      {
+        "field": "likes",
+        "value": "390"
+      },
+      {
+        "field": "collects",
+        "value": "519"
+      },
+      {
+        "field": "comments",
+        "value": "41"
+      }
+    ]
+  },
+  "noteErr": null,
+  "dlResult": {
+    "ok": true,
+    "data": [
+      {
+        "index": 1,
+        "type": "image",
+        "status": "success",
+        "size": "10.7 KB"
+      },
+      {
+        "index": 2,
+        "type": "image",
+        "status": "success",
+        "size": "65.1 KB"
+      }
+    ]
+  },
+  "dlErr": null,
+  "imageFiles": [
+    "d:\\TalkToLearn\\xhs-interviews\\notes\\18_6ae0b1040000000034028eeb\\images\\6ae0b1040000000034028eeb\\6ae0b1040000000034028eeb_1.jpg",
+    "d:\\TalkToLearn\\xhs-interviews\\notes\\18_6ae0b1040000000034028eeb\\images\\6ae0b1040000000034028eeb\\6ae0b1040000000034028eeb_2.jpg"
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "seq": 21,
+  "noteId": "6afad15f000000002b0366e0",
+  "category": "后端开发",
+  "companyHint": "小红书",
+  "isReject": true,
+  "title": "小红书后端开发一面凉经",
+  "author": "421hz",
+  "likes": "184",
+  "published_at": "2026-11-16",
+  "url": "https://www.xiaohongshu.com/search_result/6afad15f000000002b0366e0?xsec_token=ABhGin4f49LhEIGre0YBD-9rQxaRmshz6cZk3u508LsOw=&xsec_source=",
+  "noteDir": "d:\\TalkToLearn\\xhs-interviews\\notes\\21_6afad15f000000002b0366e0",
+  "noteDetail": {
+    "ok": true,
+    "data": [
+      {
+        "field": "title",
+        "value": "小红书后端开发一面凉经"
+      },
+      {
+        "field": "author",
+        "value": "421hz"
+      },
+      {
+        "field": "content",
+        "value": "岗位上写的是agent开发，导致我一直在看agent项目，结果面试官一进来说我们这个岗位是后端开发 归根结底还是我太菜了，要好好沉淀去了 虽然拷打了很多问题，但是面试官很善良！很耐心！看我不会，一直在引导我 收获很大 -------- 一直到月底都要复习期末了，只能抽空背背八股和算法了 #寒假实习 #大厂实习 #凉经 #面经"
+      },
+      {
+        "field": "likes",
+        "value": "184"
+      },
+      {
+        "field": "collects",
+        "value": "235"
+      },
+      {
+        "field": "comments",
+        "value": "29"
+      },
+      {
+        "field": "tags",
+        "value": "#寒假实习, #大厂实习, #凉经, #面经"
+      }
+    ]
+  },
+  "noteErr": null,
+  "dlResult": {
+    "ok": true,
+    "data": [
+      {
+        "index": 1,
+        "type": "image",
+        "status": "success",
+        "size": "34.2 KB"
+      },
+      {
+        "index": 2,
+        "type": "image",
+        "status": "success",
+        "size": "81.2 KB"
+      },
+      {
+        "index": 3,
+        "type": "image",
+        "status": "success",
+        "size": "127.9 KB"
+      },
+      {
+        "index": 4,
+        "type": "image",
+        "status": "success",
+        "size": "102.6 KB"
+      },
+      {
+        "index": 5,
+        "type": "image",
+        "status": "success",
+        "size": "134.9 KB"
+      },
+      {
+        "index": 6,
+        "type": "image",
+        "status": "success",
+        "size": "107.0 KB"
+      },
+      {
+        "index": 7,
+        "type": "image",
+        "status": "success",
+        "size": "129.3 KB"
+      },
+      {
+        "index": 8,
+        "type": "image",
+        "status": "success",
+        "size": "65.0 KB"
+      },
+      {
+        "index": 9,
+        "type": "image",
+        "status": "success",
+        "size": "138.9 KB"
+      },
+      {
+        "index": 10,
+        "type": "image",
+        "status": "success",
+        "size": "121.3 KB"
+      },
+      {
+        "index": 11,
+        "type": "image",
+        "status": "success",
+        "size": "81.7 KB"
+      }
+    ]
+  },
+  "dlErr": null,
+  "imageFiles": [
+    "d:\\TalkToLearn\\xhs-interviews\\notes\\21_6afad15f000000002b0366e0\\images\\6afad15f000000002b0366e0\\6afad15f000000002b0366e0_1.jpg",
+    "d:\\TalkToLearn\\xhs-interviews\\notes\\21_6afad15f000000002b0366e0\\images\\6afad15f000000002b0366e0\\6afad15f000000002b0366e0_10.jpg",
+    "d:\\TalkToLearn\\xhs-interviews\\notes\\21_6afad15f000000002b0366e0\\images\\6afad15f000000002b0366e0\\6afad15f000000002b0366e0_11.jpg",
+    "d:\\TalkToLearn\\xhs-interviews\\notes\\21_6afad15f000000002b0366e0\\images\\6afad15f000000002b0366e0\\6afad15f000000002b0366e0_2.jpg",
+    "d:\\TalkToLearn\\xhs-interviews\\notes\\21_6afad15f000000002b0366e0\\images\\6afad15f000000002b0366e0\\6afad15f000000002b0366e0_3.jpg",
+    "d:\\TalkToLearn\\xhs-interviews\\notes\\21_6afad15f000000002b0366e0\\images\\6afad15f000000002b0366e0\\6afad15f000000002b0366e0_4.jpg",
+    "d:\\TalkToLearn\\xhs-interviews\\notes\\21_6afad15f000000002b0366e0\\images\\6afad15f000000002b0366e0\\6afad15f000000002b0366e0_5.jpg",
+    "d:\\TalkToLearn\\xhs-interviews\\notes\\21_6afad15f000000002b0366e0\\images\\6afad15f000000002b0366e0\\6afad15f000000002b0366e0_6.jpg",
+    "d:\\TalkToLearn\\xhs-interviews\\notes\\21_6afad15f000000002b0366e0\\images\\6afad15f000000002b0366e0\\6afad15f000000002b0366e0_7.jpg",
+    "d:\\TalkToLearn\\xhs-interviews\\notes\\21_6afad15f000000002b0366e0\\images\\6afad15f000000002b0366e0\\6afad15f000000002b0366e0_8.jpg",
+    "d:\\TalkToLearn\\xhs-interviews\\notes\\21_6afad15f000000002b0366e0\\images\\6afad15f000000002b0366e0\\6afad15f000000002b0366e0_9.jpg"
+  ]
+}

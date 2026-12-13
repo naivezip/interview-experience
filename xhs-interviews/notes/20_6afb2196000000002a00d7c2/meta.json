@@ -1,0 +1,90 @@
+{
+  "seq": 20,
+  "noteId": "6afb2196000000002a00d7c2",
+  "category": "后端开发",
+  "companyHint": "字节跳动",
+  "isReject": true,
+  "title": "字节日常实习后端一面凉经",
+  "author": "VVVincent",
+  "likes": "244",
+  "published_at": "2026-11-16",
+  "url": "https://www.xiaohongshu.com/search_result/6afb2196000000002a00d7c2?xsec_token=ABfSWHGrLIoJDSyWUyNsE1LGOBzZWUmJjKvRIB4yk6pK0=&xsec_source=",
+  "noteDir": "d:\\TalkToLearn\\xhs-interviews\\notes\\20_6afb2196000000002a00d7c2",
+  "noteDetail": {
+    "ok": true,
+    "data": [
+      {
+        "field": "title",
+        "value": "字节日常实习后端一面凉经"
+      },
+      {
+        "field": "author",
+        "value": "VVVincent"
+      },
+      {
+        "field": "content",
+        "value": "好多没答出来，应该凉了 面试官挺好的，就是感觉有点疲劳 后续：已挂 #找实习 #后端开发 #面经"
+      },
+      {
+        "field": "likes",
+        "value": "244"
+      },
+      {
+        "field": "collects",
+        "value": "311"
+      },
+      {
+        "field": "comments",
+        "value": "41"
+      },
+      {
+        "field": "tags",
+        "value": "#找实习, #后端开发, #面经"
+      }
+    ]
+  },
+  "noteErr": null,
+  "dlResult": {
+    "ok": true,
+    "data": [
+      {
+        "index": 1,
+        "type": "image",
+        "status": "success",
+        "size": "58.1 KB"
+      },
+      {
+        "index": 2,
+        "type": "image",
+        "status": "success",
+        "size": "114.3 KB"
+      },
+      {
+        "index": 3,
+        "type": "image",
+        "status": "success",
+        "size": "93.4 KB"
+      },
+      {
+        "index": 4,
+        "type": "image",
+        "status": "success",
+        "size": "96.7 KB"
+      },
+      {
+        "index": 5,
+        "type": "image",
+        "status": "success",
+        "size": "18.9 KB"
+      }
+    ]
+  },
+  "dlErr": null,
+  "imageFiles": [
+    "d:\\TalkToLearn\\xhs-interviews\\notes\\20_6afb2196000000002a00d7c2\\images\\6afb2196000000002a00d7c2\\6afb2196000000002a00d7c2_1.jpg",
+    "d:\\TalkToLearn\\xhs-interviews\\notes\\20_6afb2196000000002a00d7c2\\images\\6afb2196000000002a00d7c2\\6afb2196000000002a00d7c2_2.jpg",
+    "d:\\TalkToLearn\\xhs-interviews\\notes\\20_6afb2196000000002a00d7c2\\images\\6afb2196000000002a00d7c2\\6afb2196000000002a00d7c2_3.jpg",
+    "d:\\TalkToLearn\\xhs-interviews\\notes\\20_6afb2196000000002a00d7c2\\images\\6afb2196000000002a00d7c2\\6afb2196000000002a00d7c2_4.jpg",
+    "d:\\TalkToLearn\\xhs-interviews\\notes\\20_6afb2196000000002a00d7c2\\images\\6afb2196000000002a00d7c2\\6afb2196000000002a00d7c2_5.jpg"
+  ]
+}

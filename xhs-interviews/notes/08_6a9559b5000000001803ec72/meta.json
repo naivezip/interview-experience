@@ -1,0 +1,62 @@
+{
+  "seq": 8,
+  "noteId": "6a9559b5000000001803ec72",
+  "category": "Agent 开发",
+  "companyHint": "字节跳动",
+  "isReject": true,
+  "title": "字节AI Agent研发一面凉经",
+  "author": "用户已注销",
+  "likes": "133",
+  "published_at": "2026-08-31",
+  "url": "https://www.xiaohongshu.com/search_result/6a9559b5000000001803ec72?xsec_token=ABjN6LtROzWM7dH9XxGROKWt1QG0vVsM1l5r5I-xXb9lc=&xsec_source=",
+  "noteDir": "d:\\TalkToLearn\\xhs-interviews\\notes\\08_6a9559b5000000001803ec72",
+  "noteDetail": {
+    "ok": true,
+    "data": [
+      {
+        "field": "title",
+        "value": "字节AI Agent研发一面凉经"
+      },
+      {
+        "field": "author",
+        "value": "用户已注销"
+      },
+      {
+        "field": "content",
+        "value": "1.自我介绍 2.面试官介绍部门大概业务情况 3.实习介绍，因为部门有业务在做测评，所以重点问了benchmark构建思路，指标 4.MySQL索引 5.Redis缓存过期策略和更新策略 6.分布式锁 7.操作系统中栈和堆的区别 8.TCP和UDP协议区别 9.了解哪些Agent的Benchmark 10.如果让你从0到1去构建一个缺陷修复的Benchmark你的思路是什么样的 11.代码最长回文子串 12.反问：建议多了解一些通用类的Benchmark 中间几个八股没答上来，面试官和我都笑了，问我是不是没去背这些八股，Benchmark我只知道SWE，面试官问其中的一些指标也不太清楚，劳累了￼#互联网大厂 #大模型面试 #面经 #字节跳动"
+      },
+      {
+        "field": "likes",
+        "value": "133"
+      },
+      {
+        "field": "collects",
+        "value": "198"
+      },
+      {
+        "field": "comments",
+        "value": "33"
+      },
+      {
+        "field": "tags",
+        "value": "#互联网大厂, #大模型面试, #面经, #字节跳动"
+      }
+    ]
+  },
+  "noteErr": null,
+  "dlResult": {
+    "ok": true,
+    "data": [
+      {
+        "index": 1,
+        "type": "image",
+        "status": "success",
+        "size": "22.0 KB"
+      }
+    ]
+  },
+  "dlErr": null,
+  "imageFiles": [
+    "d:\\TalkToLearn\\xhs-interviews\\notes\\08_6a9559b5000000001803ec72\\images\\6a9559b5000000001803ec72\\6a9559b5000000001803ec72_1.jpg"
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "seq": 23,
+  "noteId": "69dcac070000000023010a18",
+  "category": "后端开发",
+  "companyHint": "腾讯 WXG 微信支付",
+  "isReject": true,
+  "title": "WXG微信支付后台开发一面凉经",
+  "author": "SomeBottle",
+  "likes": "64",
+  "published_at": "2026-04-13",
+  "url": "https://www.xiaohongshu.com/search_result/69dcac070000000023010a18?xsec_token=ABW-UN8GKE7Zcoe4VTEdX1zTRFbgZHhkA19XZ3Sk0hCio=&xsec_source=",
+  "noteDir": "d:\\TalkToLearn\\xhs-interviews\\notes\\23_69dcac070000000023010a18",
+  "noteDetail": {
+    "ok": true,
+    "data": [
+      {
+        "field": "title",
+        "value": "WXG微信支付后台开发一面凉经"
+      },
+      {
+        "field": "author",
+        "value": "SomeBottle"
+      },
+      {
+        "field": "content",
+        "value": "第一次参加实习面试。 3 月 31 日投的简历，4 月 9 日早上被捞了，面试官打电话介绍了一下团队以及技术栈。一看是微信支付团队，自知难以战胜，不过还是决定来试试。 （PS: 我其实是想往 Go + Python 技术栈走，但这个团队主要是 C++ 和 Python，不知道为什么捞了我） 因为是第一次，刚开始还真挺紧张，自我介绍都卡壳了一下，有些尴尬 (ᵕ—ᴗ—) 1. 主要是问了我第一个项目的内容，Agent、RAG 相关，不过面试官说他也不是很懂这些，简单挖了一些细节就继续了（10 分钟左右）。 2. 给了一个在线文档，有 4 道题，选两道做，直接在文档里写（没有用面呗）。选了螺旋矩阵和实现大根堆（30 分钟）。写题这里感觉自己也挺紧张的。第二题我写了个插入法建堆，快到时间的时候想起来了自底向上建堆的写法。 3. 最后针对代码进行了讨论，第一题螺旋矩阵有一句写错地方了，立马纠正了；第二题则问了两种建堆方法的复杂度，结果咱有点紧张，脑袋过热把自底向上建堆的复杂度分析错了，应该是 O(n).... 4. 最后反问了一下公司里 AI 编码的使用情况。 总时长 40-50 分钟左右，面完后 10 分钟左右就挂了，意料之中。不如说这几天一直很心累，这样挂了我还挺如释重负的，WXG 果然很严格，个人能力还是差了 (ᵕ • ᴗ •)。 #面试 #面经 #腾讯 #WXG #大厂 #后端开发 #暑期实习"
+      },
+      {
+        "field": "likes",
+        "value": "64"
+      },
+      {
+        "field": "collects",
+        "value": "121"
+      },
+      {
+        "field": "comments",
+        "value": "39"
+      },
+      {
+        "field": "tags",
+        "value": "#面试, #面经, #腾讯, #WXG, #大厂, #后端开发, #暑期实习"
+      }
+    ]
+  },
+  "noteErr": null,
+  "dlResult": {
+    "ok": true,
+    "data": [
+      {
+        "index": 1,
+        "type": "image",
+        "status": "success",
+        "size": "28.6 KB"
+      },
+      {
+        "index": 2,
+        "type": "image",
+        "status": "success",
+        "size": "32.5 KB"
+      }
+    ]
+  },
+  "dlErr": null,
+  "imageFiles": [
+    "d:\\TalkToLearn\\xhs-interviews\\notes\\23_69dcac070000000023010a18\\images\\69dcac070000000023010a18\\69dcac070000000023010a18_1.jpg",
+    "d:\\TalkToLearn\\xhs-interviews\\notes\\23_69dcac070000000023010a18\\images\\69dcac070000000023010a18\\69dcac070000000023010a18_2.jpg"
+  ]
+}

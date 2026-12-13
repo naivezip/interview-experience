@@ -1,0 +1,83 @@
+{
+  "seq": 11,
+  "noteId": "6af321cd000000002a00e63c",
+  "category": "Agent 开发",
+  "companyHint": "腾讯 WXG",
+  "isReject": true,
+  "title": "腾讯wxg agent开发实习，三面凉经",
+  "author": "AI Love",
+  "likes": "115",
+  "published_at": "2026-11-10",
+  "url": "https://www.xiaohongshu.com/search_result/6af321cd000000002a00e63c?xsec_token=ABh-2oaI9ZPsBAVybaC8-goR4xa8NfXd8BPPxn15fSLu4=&xsec_source=",
+  "noteDir": "d:\\TalkToLearn\\xhs-interviews\\notes\\11_6af321cd000000002a00e63c",
+  "noteDetail": {
+    "ok": true,
+    "data": [
+      {
+        "field": "title",
+        "value": "腾讯wxg agent开发实习，三面凉经"
+      },
+      {
+        "field": "author",
+        "value": "AI Love"
+      },
+      {
+        "field": "content",
+        "value": "如图凉两#面试经验howto #秋招邪修版 #24h新鲜面经"
+      },
+      {
+        "field": "likes",
+        "value": "115"
+      },
+      {
+        "field": "collects",
+        "value": "192"
+      },
+      {
+        "field": "comments",
+        "value": "9"
+      },
+      {
+        "field": "tags",
+        "value": "#面试经验howto, #秋招邪修版, #24h新鲜面经"
+      }
+    ]
+  },
+  "noteErr": null,
+  "dlResult": {
+    "ok": true,
+    "data": [
+      {
+        "index": 1,
+        "type": "image",
+        "status": "success",
+        "size": "70.5 KB"
+      },
+      {
+        "index": 2,
+        "type": "image",
+        "status": "success",
+        "size": "99.4 KB"
+      },
+      {
+        "index": 3,
+        "type": "image",
+        "status": "success",
+        "size": "96.8 KB"
+      },
+      {
+        "index": 4,
+        "type": "image",
+        "status": "success",
+        "size": "70.7 KB"
+      }
+    ]
+  },
+  "dlErr": null,
+  "imageFiles": [
+    "d:\\TalkToLearn\\xhs-interviews\\notes\\11_6af321cd000000002a00e63c\\images\\6af321cd000000002a00e63c\\6af321cd000000002a00e63c_1.jpg",
+    "d:\\TalkToLearn\\xhs-interviews\\notes\\11_6af321cd000000002a00e63c\\images\\6af321cd000000002a00e63c\\6af321cd000000002a00e63c_2.jpg",
+    "d:\\TalkToLearn\\xhs-interviews\\notes\\11_6af321cd000000002a00e63c\\images\\6af321cd000000002a00e63c\\6af321cd000000002a00e63c_3.jpg",
+    "d:\\TalkToLearn\\xhs-interviews\\notes\\11_6af321cd000000002a00e63c\\images\\6af321cd000000002a00e63c\\6af321cd000000002a00e63c_4.jpg"
+  ]
+}

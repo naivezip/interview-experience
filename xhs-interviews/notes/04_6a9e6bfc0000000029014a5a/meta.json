@@ -1,0 +1,58 @@
+{
+  "seq": 4,
+  "noteId": "6a9e6bfc0000000029014a5a",
+  "category": "Agent Infra",
+  "companyHint": "阿里智能引擎",
+  "isReject": false,
+  "title": "阿里智能引擎AgentInfra岗一面",
+  "author": "十年踪迹十年心",
+  "likes": "35",
+  "published_at": "2026-09-07",
+  "url": "https://www.xiaohongshu.com/search_result/6a9e6bfc0000000029014a5a?xsec_token=ABRbpwbYurhex-5JyiYxLziwAFD9tYVdzRAibhCnyAUWc=&xsec_source=",
+  "noteDir": "d:\\TalkToLearn\\xhs-interviews\\notes\\04_6a9e6bfc0000000029014a5a",
+  "noteDetail": {
+    "ok": true,
+    "data": [
+      {
+        "field": "title",
+        "value": "阿里智能引擎AgentInfra岗一面"
+      },
+      {
+        "field": "author",
+        "value": "十年踪迹十年心"
+      },
+      {
+        "field": "content",
+        "value": "社招"
+      },
+      {
+        "field": "likes",
+        "value": "35"
+      },
+      {
+        "field": "collects",
+        "value": "56"
+      },
+      {
+        "field": "comments",
+        "value": "8"
+      }
+    ]
+  },
+  "noteErr": null,
+  "dlResult": {
+    "ok": true,
+    "data": [
+      {
+        "index": 1,
+        "type": "image",
+        "status": "success",
+        "size": "134.0 KB"
+      }
+    ]
+  },
+  "dlErr": null,
+  "imageFiles": [
+    "d:\\TalkToLearn\\xhs-interviews\\notes\\04_6a9e6bfc0000000029014a5a\\images\\6a9e6bfc0000000029014a5a\\6a9e6bfc0000000029014a5a_1.jpg"
+  ]
+}
