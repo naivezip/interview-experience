@@ -34,6 +34,7 @@ function loadScript(rel, { required = true } = {}) {
 }
 
 loadScript('data/schema.js', { required: true });
+loadScript('data/resources.js', { required: true });
 loadScript('data/interviews.js', { required: true });
 
 if (errors.length > 0) {
@@ -42,8 +43,13 @@ if (errors.length > 0) {
 }
 
 const schema = sandbox.STUDY_SCHEMA;
+const resourceApi = sandbox.STUDY_RESOURCES;
 if (!schema || !Array.isArray(schema.TOPICS) || !Array.isArray(schema.TOPIC_FILES)) {
   console.error('STUDY_SCHEMA missing TOPICS or TOPIC_FILES');
+  process.exit(1);
+}
+if (!resourceApi || typeof resourceApi.resolveQuestionResources !== 'function') {
+  console.error('STUDY_RESOURCES missing resolveQuestionResources');
   process.exit(1);
 }
 
@@ -69,6 +75,33 @@ const validSources = new Set(['xhs', 'hikarilan']);
 const validTracks = new Set(['agent', 'backend', 'qa', 'frontend']);
 const validOutcomes = new Set(['pass', 'reject', 'other']);
 const validDiffs = new Set(['high', 'medium', 'basic']);
+const validResKinds = new Set(Object.keys(resourceApi.RESOURCE_KINDS || {}));
+
+let totalResources = 0;
+for (const t of TOPICS) {
+  const list = resourceApi.TOPIC_RESOURCES?.[t.id];
+  if (!Array.isArray(list) || list.length < 3) {
+    errors.push(`Topic "${t.id}": expected >= 3 curated resources in data/resources.js`);
+    continue;
+  }
+  const seenUrls = new Set();
+  list.forEach((r, idx) => {
+    totalResources++;
+    const rTag = `resources[${t.id}][${idx}]`;
+    if (!r.title || typeof r.title !== 'string') errors.push(`${rTag}: missing title`);
+    if (!r.url || typeof r.url !== 'string' || !/^https:\/\//.test(r.url)) {
+      errors.push(`${rTag}: url must start with https://`);
+    } else if (seenUrls.has(r.url)) {
+      errors.push(`${rTag}: duplicate url ${r.url}`);
+    } else {
+      seenUrls.add(r.url);
+    }
+    if (!validResKinds.has(r.kind)) errors.push(`${rTag}: invalid kind "${r.kind}"`);
+    if (!r.why || typeof r.why !== 'string' || r.why.trim().length < 8) {
+      errors.push(`${rTag}: missing or too short why`);
+    }
+  });
+}
 
 const interviewById = new Map();
 const interviewCountBySource = { xhs: 0, hikarilan: 0 };
@@ -153,6 +186,8 @@ const countByTopic = Object.fromEntries(TOPICS.map(t => [t.id, 0]));
 const coveredPostIds = new Set();
 let cardsWithValidAnswer = 0;
 let cardsMissingAnswer = 0;
+let cardsWithResources = 0;
+let emDashViolations = 0;
 
 for (const q of questions) {
   const tag = q && q.id ? q.id : '(missing id)';
@@ -223,6 +258,28 @@ for (const q of questions) {
       errors.push(`${tag}: knowledgePoints.codeOrDiagram must be a string`);
     }
   }
+
+  const resolvedResources = resourceApi.resolveQuestionResources(q);
+  if (resolvedResources.length >= 3) {
+    cardsWithResources++;
+  } else {
+    errors.push(`${tag}: resolved only ${resolvedResources.length} learning resources (expected >= 3)`);
+  }
+
+  const proseFields = [
+    q.question,
+    q.answer?.directAnswer,
+    ...(q.answer?.steps || []),
+    q.answer?.example,
+    kp?.summary,
+    ...(kp?.keyPoints || []),
+    ...(kp?.followUps || []),
+    ...(kp?.pitfalls || [])
+  ].filter(Boolean);
+  if (proseFields.some(s => /[—]/.test(s))) {
+    emDashViolations++;
+    warnings.push(`${tag}: prose contains em-dash (run node scripts/unslop-topics.mjs)`);
+  }
 }
 
 for (const t of TOPICS) {
@@ -259,8 +316,11 @@ if (uncoveredXhs.length > 0 || uncoveredHl.length > 0) {
 console.log(`Mode: ${allowPartial ? 'PARTIAL (--allow-partial)' : 'STRICT'}`);
 console.log(`Total interviews: ${interviews.length} (xhs: ${interviewCountBySource.xhs}, hikarilan: ${interviewCountBySource.hikarilan})`);
 console.log(`Loaded topic files: ${loadedTopicFiles}/${schema.TOPIC_FILES.length}` + (missingTopicFiles.length ? ` (missing: ${missingTopicFiles.join(', ')})` : ''));
+console.log(`Curated learning resources: ${totalResources} across ${TOPICS.length} topics`);
 console.log(`Total knowledge cards: ${questions.length}`);
 console.log(`Cards with full valid answer: ${cardsWithValidAnswer}/${questions.length}` + (cardsMissingAnswer ? ` (${cardsMissingAnswer} missing answer)` : ''));
+console.log(`Cards with >= 3 learning resources: ${cardsWithResources}/${questions.length}`);
+console.log(`Cards with banned em-dashes: ${emDashViolations}`);
 console.log('Cards per topic:');
 for (const t of TOPICS) {
   console.log(`  - ${t.id.padEnd(20)} ${String(countByTopic[t.id]).padStart(3)} (${t.name})`);
