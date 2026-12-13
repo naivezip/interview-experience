@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>面经深度学习台</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <div id="sidebar-backdrop" class="sidebar-backdrop" hidden></div>
+
+    <aside id="sidebar" class="sidebar" aria-label="专题导航与学习进度">
+      <div class="sidebar-header">
+        <div class="brand-row">
+          <div class="brand-mark" aria-hidden="true">TL</div>
+          <div class="brand-copy">
+            <h1 class="brand-title">面经深度学习台</h1>
+            <p class="brand-subtitle">61 场真实面经 · 题目 / 具体回答 / 相关知识</p>
+          </div>
+          <button id="sidebar-close-btn" class="icon-btn mobile-only" type="button" aria-label="关闭侧边栏">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+          </button>
+        </div>
+
+        <div id="sidebar-stats" class="progress-summary-card"></div>
+      </div>
+
+      <nav class="sidebar-nav" aria-label="按专题筛选">
+        <div class="sidebar-section-label">知识专题</div>
+        <div id="sidebar-topics" class="topic-list"></div>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="sidebar-section-label">进度管理</div>
+        <div class="progress-actions">
+          <button id="btn-export-progress" class="btn btn-ghost btn-sm" type="button">导出进度</button>
+          <button id="btn-import-progress" class="btn btn-ghost btn-sm" type="button">导入进度</button>
+          <button id="btn-reset-progress" class="btn btn-ghost btn-sm btn-danger-text" type="button">清空进度</button>
+          <input id="import-progress-input" type="file" accept="application/json,.json" hidden>
+        </div>
+      </div>
+    </aside>
+
+    <div class="workspace">
+      <header class="topbar">
+        <div class="topbar-row topbar-primary">
+          <div class="topbar-left">
+            <button id="sidebar-open-btn" class="icon-btn mobile-only" type="button" aria-label="打开导航">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+            </button>
+            <div id="mode-tabs" class="mode-tabs" role="tablist" aria-label="学习模式"></div>
+          </div>
+
+          <div class="topbar-right">
+            <div class="search-box">
+              <svg class="search-icon" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+              <input id="search-input" class="search-input" type="search" placeholder="搜索题目、具体回答、知识点、公司或复盘..." autocomplete="off" aria-label="搜索题目、具体回答、知识点、公司或复盘">
+              <kbd class="search-kbd" aria-hidden="true">/</kbd>
+            </div>
+
+            <button id="theme-toggle-btn" class="btn btn-subtle btn-sm theme-btn" type="button" aria-label="切换主题"></button>
+          </div>
+        </div>
+
+        <div id="filter-bar" class="topbar-row topbar-filters">
+          <div class="filter-group">
+            <span class="filter-label">来源</span>
+            <div id="source-pills" class="pill-group" role="group" aria-label="来源筛选"></div>
+          </div>
+
+          <div class="filter-group">
+            <span class="filter-label">方向</span>
+            <div id="track-pills" class="pill-group" role="group" aria-label="岗位方向筛选"></div>
+          </div>
+
+          <div id="mastery-filter-group" class="filter-group">
+            <span class="filter-label">掌握度</span>
+            <div id="mastery-pills" class="pill-group" role="group" aria-label="掌握度筛选"></div>
+          </div>
+
+          <div class="filter-selects">
+            <label id="difficulty-select-wrap" class="select-wrap">
+              <span class="sr-only">难度筛选</span>
+              <select id="difficulty-select" class="select-input" aria-label="难度筛选">
+                <option value="all">全部难度</option>
+                <option value="high">高频核心</option>
+                <option value="medium">进阶</option>
+                <option value="basic">基础</option>
+              </select>
+            </label>
+
+            <label class="select-wrap">
+              <span class="sr-only">公司筛选</span>
+              <select id="company-select" class="select-input" aria-label="公司筛选"></select>
+            </label>
+
+            <button id="btn-clear-filters" class="btn btn-ghost btn-sm" type="button" hidden>重置筛选</button>
+          </div>
+
+          <div class="filter-meta">
+            <span id="result-count" class="result-count"></span>
+            <button id="btn-toggle-all-reveal" class="btn btn-subtle btn-sm" type="button"></button>
+          </div>
+        </div>
+      </header>
+
+      <main id="main-content" class="main-content" tabindex="-1"></main>
+    </div>
+  </div>
+
+  <div id="drawer-backdrop" class="drawer-backdrop" hidden></div>
+  <aside id="detail-drawer" class="detail-drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title" hidden>
+    <div id="drawer-content" class="drawer-content"></div>
+  </aside>
+
+  <div id="toast-container" class="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="./data/schema.js"></script>
+  <script src="./data/interviews.js"></script>
+  <script src="./data/topics/agent-arch.js"></script>
+  <script src="./data/topics/agent-infra.js"></script>
+  <script src="./data/topics/rag-eval.js"></script>
+  <script src="./data/topics/xhs-backend-cs.js"></script>
+  <script src="./data/topics/xhs-system-algo-hr.js"></script>
+  <script src="./data/topics/algorithms.js"></script>
+  <script src="./data/topics/network.js"></script>
+  <script src="./data/topics/database.js"></script>
+  <script src="./data/topics/redis-mq.js"></script>
+  <script src="./data/topics/java.js"></script>
+  <script src="./data/topics/languages-frontend.js"></script>
+  <script src="./data/topics/os-linux.js"></script>
+  <script src="./data/topics/qa-testing.js"></script>
+  <script src="./data/topics/system-design.js"></script>
+  <script src="./data/topics/behavioral.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
